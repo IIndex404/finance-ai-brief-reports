@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-11-30",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "腾讯混元与港科大开源Rosetta多模态预训练方法",
+      "summary": "腾讯混元多模态基模组与香港科技大学联合提出Rosetta组合式原生多模态预训练方法，从架构与优化机制上缓解基模新增图像生成能力时对语言能力的灾难性遗忘。该工作已被NeurIPS 2026接收，预训练、推理、评测代码及模型权重均已开源。据论文，加入文生图任务后其MMLU稳在49.2、BBH 46.8，MBPP由36.2升至42.4。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
+      "source": "机器之心(公众号)",
+      "company": "腾讯混元",
+      "published_at": "2026-11-27 17:00"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开源数学推理模型DeepSeekMath-V2",
+      "summary": "DeepSeek开源DeepSeekMath-V2，采用Apache 2.0许可，以DeepSeek-V3.2-Exp-Base为基础，模型同步发布在Hugging Face和GitHub。该模型将证明生成器与基于LLM的验证器结合，把验证器作为强化学习奖励信号，使模型在提交前批判并修正推理步骤。官方称其在数学推理基准测试中达到IMO金牌级表现，为首个达到该级别的开放权重模型。",
+      "url": "https://www.gate.com/zh-tw/news/detail/deepseek-releases-deepseekmath-v2-imo-gold-model-under-apache-20-25935010",
+      "source": "Gate.com",
+      "company": "深度求索",
+      "published_at": "2026-11-27"
+    },
+    {
+      "category": "technology",
+      "title": "MiniMax称模型逆向工程可复刻复杂闭源软件",
+      "summary": "MiniMax披露对内部最智能模型的逆向工程能力评估，称其已能自主编排多个智能体对复杂闭源软件做端到端功能复刻。测试中模型累计编写约200万行Rust代码、调度2000个子智能体会话，重编译的核心共享库与原版程序实现二进制级接口兼容。在100个虚拟化与混淆样本上单次自主还原成功率70%，结合验证器反馈进行8次采样后综合还原率提升至94%。",
+      "url": "https://www.ithome.com/1/034/158.htm",
+      "source": "IT之家",
+      "company": "MiniMax",
+      "published_at": "2026-11-28"
+    }
+  ]
+}

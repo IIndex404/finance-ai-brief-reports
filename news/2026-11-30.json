@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-11-30",
+  "events": [
+    {
+      "category": "market",
+      "title": "恒丰银行启动全行统一AI数字员工系统磋商",
+      "summary": "恒丰银行发布AI数字员工项目竞争性磋商公告，拟搭建全行统一AI数字员工系统，为全行员工提供通用AI应用服务，以化解基础资源与智能体平台零散、使用管理不便、资源无法协同的痛点。项目要求供应商自接到通知起5个工作日内进场，自进场起3个月内具备投产条件，并要求所投产品具备数字员工或智能办公、写作助手相关案例。",
+      "url": "http://sdjk.ygcgfw.com/gggs/001002/001002001/20261127/bc96b3cf-2a41-49e6-9bdd-5a2a4321acc8.html",
+      "source": "阳光采购服务平台",
+      "company": "恒丰银行",
+      "published_at": "2026-11-27"
+    },
+    {
+      "category": "market",
+      "title": "兴业消费金融征集AI应用开发工具供应商",
+      "summary": "兴业消费金融股份公司发布AI应用开发工具项目供应商征集调研公告，拟采购覆盖产品原型生成、项目级代码理解、智能代码生成与补全、单元测试生成、代码审查与诊断、智能体与知识库管理等功能的AI原生研发工具，并要求提供AI coding陪跑服务。项目要求供应商具备与国内金融机构合作的同类编码辅助产品案例。",
+      "url": "https://m.chinabidding.cn/zbgg/U-vzRoreJ.html",
+      "source": "chinabidding.cn",
+      "company": "兴业消费金融",
+      "published_at": "2026-11-27 00:00"
+    },
+    {
+      "category": "market",
+      "title": "泰康在医疗健康等三类场景上线3500余个智能体",
+      "summary": "泰康保险集团已在医疗健康、风控合规、销售运营三类核心场景上线3500多个智能体，日均词元调用量达200亿。相关能力由百度智能云提供定制智能体，交付方式为前沿部署工程师团队驻场、与业务部门把需求拆成可验收模块。报道未披露各场景的调用量、成本及其他供应商。",
+      "url": "https://clawpk.net/articles/2299-taikang-3500-agents-200b-tokens-fde-beijing",
+      "source": "龙虾智能体",
+      "company": "泰康保险集团",
+      "published_at": "2026-11-26"
+    },
+    {
+      "category": "industry",
+      "title": "华为云Stack与先进数通发布金融AI原生软件工厂",
+      "summary": "华为云Stack与北京先进数通联合推出面向金融行业的金融AI原生软件工厂解决方案，基于华为云Stack混合云底座与openJiuwen智能体平台。方案兼容Qwen、DeepSeek、GLM等主流模型，据华为云称较传统研发模式整体交付效率提升3倍、产品迭代周期缩短60%。方案在应用层提供金融领域知识工程、研发全流程工具链与工程化治理能力。",
+      "url": "https://www.guandian.hk/article/20261127/10080709.html",
+      "source": "觀點網",
+      "company": "华为云Stack",
+      "published_at": "2026-11-27 20:58"
+    },
+    {
+      "category": "industry",
+      "title": "浙江云融中标晋商银行风控模型平台优化项目",
+      "summary": "浙江云融创新科技有限公司以82万元中标晋商银行风控模型及管理平台开发优化项目，服务内容为智能风控平台升级改造。晋商银行11月26日以单一来源谈判方式完成采购，11月27日公示成交结果，含税总价82万元，公示期至11月30日。",
+      "url": "https://esp.jshbank.com/epp-esp/notice/toNoticeDetails?newsId=ff808081a1ca13a901a21c443ed00765",
+      "source": "晋商银行",
+      "company": "晋商银行",
+      "published_at": "2026-11-27 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "神州鲲泰与人保签署8662万元鲲鹏服务器合同",
+      "summary": "神州数码控股子公司神州鲲泰与中国人民财产保险签署采购合同，标的为人保集团核心设备采购项目二路机架服务器，合计160台、总价8662.4万元（含税）。其中鲲鹏配置3为40台、3161.6万元，配置4为120台、5500.8万元，神州数码11月27日公告。该批服务器进入承保、理赔等核心系统。",
+      "url": "https://news.10jqka.com.cn/20261127/c682312823.shtml",
+      "source": "同花顺",
+      "company": "神州数码",
+      "published_at": "2026-11-27"
+    },
+    {
+      "category": "technology",
+      "title": "腾讯混元与港科大开源Rosetta多模态预训练方法",
+      "summary": "腾讯混元多模态基模组与香港科技大学联合提出Rosetta组合式原生多模态预训练方法，从架构与优化机制上缓解基模新增图像生成能力时对语言能力的灾难性遗忘。该工作已被NeurIPS 2026接收，预训练、推理、评测代码及模型权重均已开源。据论文，加入文生图任务后其MMLU稳在49.2、BBH 46.8，MBPP由36.2升至42.4。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
+      "source": "机器之心(公众号)",
+      "company": "腾讯混元",
+      "published_at": "2026-11-27 17:00"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开源数学推理模型DeepSeekMath-V2",
+      "summary": "DeepSeek开源DeepSeekMath-V2，采用Apache 2.0许可，以DeepSeek-V3.2-Exp-Base为基础，模型同步发布在Hugging Face和GitHub。该模型将证明生成器与基于LLM的验证器结合，把验证器作为强化学习奖励信号，使模型在提交前批判并修正推理步骤。官方称其在数学推理基准测试中达到IMO金牌级表现，为首个达到该级别的开放权重模型。",
+      "url": "https://www.gate.com/zh-tw/news/detail/deepseek-releases-deepseekmath-v2-imo-gold-model-under-apache-20-25935010",
+      "source": "Gate.com",
+      "company": "深度求索",
+      "published_at": "2026-11-27"
+    },
+    {
+      "category": "technology",
+      "title": "MiniMax称模型逆向工程可复刻复杂闭源软件",
+      "summary": "MiniMax披露对内部最智能模型的逆向工程能力评估，称其已能自主编排多个智能体对复杂闭源软件做端到端功能复刻。测试中模型累计编写约200万行Rust代码、调度2000个子智能体会话，重编译的核心共享库与原版程序实现二进制级接口兼容。在100个虚拟化与混淆样本上单次自主还原成功率70%，结合验证器反馈进行8次采样后综合还原率提升至94%。",
+      "url": "https://www.ithome.com/1/034/158.htm",
+      "source": "IT之家",
+      "company": "MiniMax",
+      "published_at": "2026-11-28"
+    }
+  ],
+  "sources": [
+    {
+      "title": "恒丰银行启动全行统一AI数字员工系统磋商",
+      "url": "http://sdjk.ygcgfw.com/gggs/001002/001002001/20261127/bc96b3cf-2a41-49e6-9bdd-5a2a4321acc8.html"
+    },
+    {
+      "title": "兴业消费金融征集AI应用开发工具供应商",
+      "url": "https://m.chinabidding.cn/zbgg/U-vzRoreJ.html"
+    },
+    {
+      "title": "泰康在医疗健康等三类场景上线3500余个智能体",
+      "url": "https://clawpk.net/articles/2299-taikang-3500-agents-200b-tokens-fde-beijing"
+    },
+    {
+      "title": "华为云Stack与先进数通发布金融AI原生软件工厂",
+      "url": "https://www.guandian.hk/article/20261127/10080709.html"
+    },
+    {
+      "title": "浙江云融中标晋商银行风控模型平台优化项目",
+      "url": "https://esp.jshbank.com/epp-esp/notice/toNoticeDetails?newsId=ff808081a1ca13a901a21c443ed00765"
+    },
+    {
+      "title": "神州鲲泰与人保签署8662万元鲲鹏服务器合同",
+      "url": "https://news.10jqka.com.cn/20261127/c682312823.shtml"
+    },
+    {
+      "title": "腾讯混元与港科大开源Rosetta多模态预训练方法",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd"
+    },
+    {
+      "title": "DeepSeek开源数学推理模型DeepSeekMath-V2",
+      "url": "https://www.gate.com/zh-tw/news/detail/deepseek-releases-deepseekmath-v2-imo-gold-model-under-apache-20-25935010"
+    },
+    {
+      "title": "MiniMax称模型逆向工程可复刻复杂闭源软件",
+      "url": "https://www.ithome.com/1/034/158.htm"
+    }
+  ],
+  "confirmed_sent_events": []
+}

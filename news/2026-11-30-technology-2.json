@@ -1,0 +1,29 @@
+{
+  "found": true,
+  "title": "DeepSeek开源数学推理模型DeepSeekMath-V2",
+  "url": "https://www.gate.com/zh-tw/news/detail/deepseek-releases-deepseekmath-v2-imo-gold-model-under-apache-20-25935010",
+  "source": "Gate.com",
+  "facts": [
+    "DeepSeek于11月27日在Hugging Face和GitHub两个平台发布DeepSeekMath-V2。",
+    "该模型采用Apache 2.0许可发布；该许可允许商业和非商业使用、修改和分发，但要求保留许可条款。",
+    "DeepSeekMath-V2以DeepSeek-V3.2-Exp-Base为基础模型。",
+    "模型架构把证明生成器与以LLM为基础的验证器结合，并把验证器作为强化学习的奖励信号。",
+    "模型在提交前能够批判并修正自身的推理步骤。",
+    "证明生成器负责创建数学证明和解答。",
+    "以LLM为基础的验证器会评估生成内容是否正确、逻辑是否连贯，并提出批判。",
+    "验证器向强化学习流程提供反馈，使模型能找出并修正推理缺陷，反复改进，直到最终提交。",
+    "DeepSeekMath-V2在数学推理基准测试中达到IMO金牌级表现。",
+    "文章将该模型列为首个达到IMO金牌级数学推理表现的开放权重模型。",
+    "模型同时发布在Hugging Face和GitHub上，全球研究人员、开发者和组织可立即获取。",
+    "在Hugging Face和GitHub这两个平台同时发布，降低了采用门槛。",
+    "在遵守Apache 2.0许可的前提下，更广泛的AI社区可整合、评测并基于该模型开发，不受其他许可限制。",
+    "IMO金牌级表示模型解答水平相当于国际数学奥林匹克金牌等级。"
+  ],
+  "retrieved_at": "2026-11-29T17:25:21.585920+00:00",
+  "source_title": "DeepSeek 以 Apache 2.0 授權發布 DeepSeekMath-V2 IMO 金牌模型",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-11-30",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. DeepSeek于11月27日在Hugging Face和GitHub两个平台发布DeepSeekMath-V2。\n2. 该模型采用Apache 2.0许可发布；该许可允许商业和非商业使用、修改和分发，但要求保留许可条款。\n3. DeepSeekMath-V2以DeepSeek-V3.2-Exp-Base为基础模型。\n4. 模型架构把证明生成器与以LLM为基础的验证器结合，并把验证器作为强化学习的奖励信号。\n5. 模型在提交前能够批判并修正自身的推理步骤。\n6. 证明生成器负责创建数学证明和解答。\n7. 以LLM为基础的验证器会评估生成内容是否正确、逻辑是否连贯，并提出批判。\n8. 验证器向强化学习流程提供反馈，使模型能找出并修正推理缺陷，反复改进，直到最终提交。\n9. DeepSeekMath-V2在数学推理基准测试中达到IMO金牌级表现。\n10. 文章将该模型列为首个达到IMO金牌级数学推理表现的开放权重模型。\n11. 模型同时发布在Hugging Face和GitHub上，全球研究人员、开发者和组织可立即获取。\n12. 在Hugging Face和GitHub这两个平台同时发布，降低了采用门槛。\n13. 在遵守Apache 2.0许可的前提下，更广泛的AI社区可整合、评测并基于该模型开发，不受其他许可限制。\n14. IMO金牌级表示模型解答水平相当于国际数学奥林匹克金牌等级。"
+}

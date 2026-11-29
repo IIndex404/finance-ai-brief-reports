@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-11-30",
+  "category": "market",
+  "count": 3,
+  "events": [
+    {
+      "category": "market",
+      "title": "恒丰银行启动全行统一AI数字员工系统磋商",
+      "summary": "恒丰银行发布AI数字员工项目竞争性磋商公告，拟搭建全行统一AI数字员工系统，为全行员工提供通用AI应用服务，以化解基础资源与智能体平台零散、使用管理不便、资源无法协同的痛点。项目要求供应商自接到通知起5个工作日内进场，自进场起3个月内具备投产条件，并要求所投产品具备数字员工或智能办公、写作助手相关案例。",
+      "url": "http://sdjk.ygcgfw.com/gggs/001002/001002001/20261127/bc96b3cf-2a41-49e6-9bdd-5a2a4321acc8.html",
+      "source": "阳光采购服务平台",
+      "company": "恒丰银行",
+      "published_at": "2026-11-27"
+    },
+    {
+      "category": "market",
+      "title": "兴业消费金融征集AI应用开发工具供应商",
+      "summary": "兴业消费金融股份公司发布AI应用开发工具项目供应商征集调研公告，拟采购覆盖产品原型生成、项目级代码理解、智能代码生成与补全、单元测试生成、代码审查与诊断、智能体与知识库管理等功能的AI原生研发工具，并要求提供AI coding陪跑服务。项目要求供应商具备与国内金融机构合作的同类编码辅助产品案例。",
+      "url": "https://m.chinabidding.cn/zbgg/U-vzRoreJ.html",
+      "source": "chinabidding.cn",
+      "company": "兴业消费金融",
+      "published_at": "2026-11-27 00:00"
+    },
+    {
+      "category": "market",
+      "title": "泰康在医疗健康等三类场景上线3500余个智能体",
+      "summary": "泰康保险集团已在医疗健康、风控合规、销售运营三类核心场景上线3500多个智能体，日均词元调用量达200亿。相关能力由百度智能云提供定制智能体，交付方式为前沿部署工程师团队驻场、与业务部门把需求拆成可验收模块。报道未披露各场景的调用量、成本及其他供应商。",
+      "url": "https://clawpk.net/articles/2299-taikang-3500-agents-200b-tokens-fde-beijing",
+      "source": "龙虾智能体",
+      "company": "泰康保险集团",
+      "published_at": "2026-11-26"
+    }
+  ]
+}

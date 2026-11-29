@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-11-30",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "华为云Stack与先进数通发布金融AI原生软件工厂",
+      "summary": "华为云Stack与北京先进数通联合推出面向金融行业的金融AI原生软件工厂解决方案，基于华为云Stack混合云底座与openJiuwen智能体平台。方案兼容Qwen、DeepSeek、GLM等主流模型，据华为云称较传统研发模式整体交付效率提升3倍、产品迭代周期缩短60%。方案在应用层提供金融领域知识工程、研发全流程工具链与工程化治理能力。",
+      "url": "https://www.guandian.hk/article/20261127/10080709.html",
+      "source": "觀點網",
+      "company": "华为云Stack",
+      "published_at": "2026-11-27 20:58"
+    },
+    {
+      "category": "industry",
+      "title": "浙江云融中标晋商银行风控模型平台优化项目",
+      "summary": "浙江云融创新科技有限公司以82万元中标晋商银行风控模型及管理平台开发优化项目，服务内容为智能风控平台升级改造。晋商银行11月26日以单一来源谈判方式完成采购，11月27日公示成交结果，含税总价82万元，公示期至11月30日。",
+      "url": "https://esp.jshbank.com/epp-esp/notice/toNoticeDetails?newsId=ff808081a1ca13a901a21c443ed00765",
+      "source": "晋商银行",
+      "company": "晋商银行",
+      "published_at": "2026-11-27 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "神州鲲泰与人保签署8662万元鲲鹏服务器合同",
+      "summary": "神州数码控股子公司神州鲲泰与中国人民财产保险签署采购合同，标的为人保集团核心设备采购项目二路机架服务器，合计160台、总价8662.4万元（含税）。其中鲲鹏配置3为40台、3161.6万元，配置4为120台、5500.8万元，神州数码11月27日公告。该批服务器进入承保、理赔等核心系统。",
+      "url": "https://news.10jqka.com.cn/20261127/c682312823.shtml",
+      "source": "同花顺",
+      "company": "神州数码",
+      "published_at": "2026-11-27"
+    }
+  ]
+}

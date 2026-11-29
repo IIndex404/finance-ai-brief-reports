@@ -1,8 +1,69 @@
 {
   "schema_version": 1,
-  "latest_report_date": "2026-11-27",
-  "latest_sent_date": "2026-11-26",
+  "latest_report_date": "2026-11-30",
+  "latest_sent_date": "2026-11-27",
   "reports": [
+    {
+      "report_date": "2026-11-30",
+      "report_json": "reports/2026-11-30.json",
+      "report_markdown": "reports/2026-11-30.md",
+      "counts": {
+        "market": 3,
+        "industry": 3,
+        "technology": 3
+      },
+      "all_parts_sent": false,
+      "exact_sent_copy": false,
+      "sent_json": null,
+      "headlines": [
+        {
+          "category": "market",
+          "title": "恒丰银行启动全行统一AI数字员工系统磋商",
+          "url": "http://sdjk.ygcgfw.com/gggs/001002/001002001/20261127/bc96b3cf-2a41-49e6-9bdd-5a2a4321acc8.html"
+        },
+        {
+          "category": "market",
+          "title": "兴业消费金融征集AI应用开发工具供应商",
+          "url": "https://m.chinabidding.cn/zbgg/U-vzRoreJ.html"
+        },
+        {
+          "category": "market",
+          "title": "泰康在医疗健康等三类场景上线3500余个智能体",
+          "url": "https://clawpk.net/articles/2299-taikang-3500-agents-200b-tokens-fde-beijing"
+        },
+        {
+          "category": "industry",
+          "title": "华为云Stack与先进数通发布金融AI原生软件工厂",
+          "url": "https://www.guandian.hk/article/20261127/10080709.html"
+        },
+        {
+          "category": "industry",
+          "title": "浙江云融中标晋商银行风控模型平台优化项目",
+          "url": "https://esp.jshbank.com/epp-esp/notice/toNoticeDetails?newsId=ff808081a1ca13a901a21c443ed00765"
+        },
+        {
+          "category": "industry",
+          "title": "神州鲲泰与人保签署8662万元鲲鹏服务器合同",
+          "url": "https://news.10jqka.com.cn/20261127/c682312823.shtml"
+        },
+        {
+          "category": "technology",
+          "title": "腾讯混元与港科大开源Rosetta多模态预训练方法",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd"
+        },
+        {
+          "category": "technology",
+          "title": "DeepSeek开源数学推理模型DeepSeekMath-V2",
+          "url": "https://www.gate.com/zh-tw/news/detail/deepseek-releases-deepseekmath-v2-imo-gold-model-under-apache-20-25935010"
+        },
+        {
+          "category": "technology",
+          "title": "MiniMax称模型逆向工程可复刻复杂闭源软件",
+          "url": "https://www.ithome.com/1/034/158.htm"
+        }
+      ],
+      "confirmed_sent_events": []
+    },
     {
       "report_date": "2026-11-27",
       "report_json": "reports/2026-11-27.json",
@@ -12,9 +73,9 @@
         "industry": 3,
         "technology": 3
       },
-      "all_parts_sent": false,
-      "exact_sent_copy": false,
-      "sent_json": null,
+      "all_parts_sent": true,
+      "exact_sent_copy": true,
+      "sent_json": "sent/2026-11-27.json",
       "headlines": [
         {
           "category": "market",
@@ -62,7 +123,62 @@
           "url": "https://www.newseekai.com/ai-news/5187"
         }
       ],
-      "confirmed_sent_events": []
+      "confirmed_sent_events": [
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "广电运通中标广州农商银行智能厅堂机器人项目",
+          "url": "https://m.21jingji.com/timeline/c807f0bfd3d9660595944668c0fab07d.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "恒生电子中标华夏银行财私智能资配大模型项目",
+          "url": "https://bj.zhiliaobiaoxun.com/article/120825237"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "兴业银行征集客户运营数据应用二期供应商，含智能体接口",
+          "url": "https://cg.cib.com.cn/cms/default/webfile/gyszj/20261126/2125842348900200450.html"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "永赢金融租赁征集大数据AI核心系统供应商，含流水分析智能体",
+          "url": "https://m.chinabidding.cn/cgxx/wfeBeI98s.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "Savana发布银行操作智能体Acta，覆盖139项操作",
+          "url": "https://disrupts.disruptsmedia.com/fintech/savana-launches-acta-give-banks-ai-acts-not-just-advises"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "谷歌开源生产环境智能体诊断工具AQuA",
+          "url": "https://www.newseekai.com/ai-news/5187"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "Sand.ai发布480B视频模型MAGI-2并计划开源",
+          "url": "https://www.qbitai.com/2026/11/512916.html"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "Pydantic发布编码智能体Pax，Harness进beta",
+          "url": "https://theainews.cc/articles/2026-11-26-pax-harness-beta/"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "宝武财务公司累计建成141个智能体，司库风控智能体投运",
+          "url": "https://www.toutiao.com/article/7712291849980953129/?wid=1795677883618"
+        }
+      ]
     },
     {
       "report_date": "2026-11-26",

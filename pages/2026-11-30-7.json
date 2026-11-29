@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-30",
+  "page": 7,
+  "total_pages": 11,
+  "text1": "预训练、推理、评测代码及模型权重均已开源。据论文，加入文生图任务后其MMLU稳在49.2、BBH 46.8，MBPP由36.2升至42.4。\n- **新闻链接：",
+  "text2": "**[机器之心（公众号）](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&i",
+  "text3": "dx=2&sn=d375259d0dfaea462ea23093a9ae08bd)\n\n### 2. DeepSeek开源数学推理模型DeepSeekMath-V",
+  "text4": "2\n- **新闻概要：**11月27日，DeepSeek开源DeepSeekMath-V2，采用Apache 2.0许可，以DeepSeek-V3.2-Exp-"
+}
