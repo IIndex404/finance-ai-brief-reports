@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-01",
+  "page": 8,
+  "total_pages": 11,
+  "text1": "阿里巴巴千问发布全双工实时语音模型Qwen-Audio-3.1-Live，面向实时通话与任务协作，支持用户在模型回答时继续补充信息，模型据新内容实时调整回应。据",
+  "text2": "披露，其在FDB-V3基准上pass@1为58.0、Tool F1为92.1，流畅话轮交接场景接管率0.9916。模型已在千问AI平台上线并提供API，仍处于P",
+  "text3": "review阶段。\n- **新闻链接：**[凤凰网](https://ishare.ifeng.com/c/s/8yTTUL8a0VS)\n\n### 3. 浙大等",
+  "text4": "提出STEPQuant，循环状态量化至6-bit\n- **新闻概要：**11月30日，浙江大学、中科院自动化所等机构提出STEPQuant，对Delta规则线性"
+}

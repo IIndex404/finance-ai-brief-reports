@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-01",
+  "category": "market",
+  "count": 3,
+  "events": [
+    {
+      "category": "market",
+      "title": "湖北银行公示对公信贷智能体化报告平台中标候选人",
+      "summary": "湖北银行对公信贷智能体化报告平台建设项目完成评审并公示中标候选人，上海安硕信息以276万元报价列第一，信雅达报价200万元、深圳准数科技报价195万元分列第二、第三。项目采用公开招标方式，公示期3天，平台用于对公信贷报告的智能化生成。",
+      "url": "https://www.mpaypass.com.cn/news/202611/30095727.html",
+      "source": "移动支付网",
+      "company": "湖北银行",
+      "published_at": "2026-11-30 09:48"
+    },
+    {
+      "category": "market",
+      "title": "华西证券招标AI智能体平台及辅助能力建设项目",
+      "summary": "华西证券公开招标AI智能体平台及辅助能力建设项目，最高限价249.7万元，含智能体平台、配套实施服务及次年维护费。项目要求提供企业级智能体构建与运行平台，须完全私有化部署于公司信创资源池，供应商近三年须有至少1个合同金额不低于100万元的金融行业企业级平台或智能体/AI平台项目业绩，合同签订后4个月内分阶段完成部署验证、投产与首批场景上线。",
+      "url": "https://www.hx168.com.cn/main/a/20261130/99518.shtml",
+      "source": "华西证券",
+      "company": "华西证券",
+      "published_at": "2026-11-30 00:00"
+    },
+    {
+      "category": "market",
+      "title": "韩国农协银行企业网银上线生成式AI Agent",
+      "summary": "NH农协银行（NH NongHyup Bank）在企业网银上线生成式AI Agent服务，该行称这是韩国银行业首个在企业网银引入生成式AI的服务。企业客户可用自然语言查询存款、贷款、交易明细等信息，系统结合上下文回答追问，并提供资金状况、交易明细与到期安排的汇总分析；初期以账户信息查询为主，计划年内扩展至金融信息交叉比对分析。",
+      "url": "https://www.digitaltoday.co.kr/cn/view/132464/nh-nonghyup-bank-introduces-first-generative-ai-agent-for-corporate-banking",
+      "source": "디지털투데이",
+      "company": "NH农协银行",
+      "published_at": "2026-11-30 10:12"
+    }
+  ]
+}

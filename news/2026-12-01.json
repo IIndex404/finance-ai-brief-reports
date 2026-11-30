@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-01",
+  "events": [
+    {
+      "category": "market",
+      "title": "湖北银行公示对公信贷智能体化报告平台中标候选人",
+      "summary": "湖北银行对公信贷智能体化报告平台建设项目完成评审并公示中标候选人，上海安硕信息以276万元报价列第一，信雅达报价200万元、深圳准数科技报价195万元分列第二、第三。项目采用公开招标方式，公示期3天，平台用于对公信贷报告的智能化生成。",
+      "url": "https://www.mpaypass.com.cn/news/202611/30095727.html",
+      "source": "移动支付网",
+      "company": "湖北银行",
+      "published_at": "2026-11-30 09:48"
+    },
+    {
+      "category": "market",
+      "title": "华西证券招标AI智能体平台及辅助能力建设项目",
+      "summary": "华西证券公开招标AI智能体平台及辅助能力建设项目，最高限价249.7万元，含智能体平台、配套实施服务及次年维护费。项目要求提供企业级智能体构建与运行平台，须完全私有化部署于公司信创资源池，供应商近三年须有至少1个合同金额不低于100万元的金融行业企业级平台或智能体/AI平台项目业绩，合同签订后4个月内分阶段完成部署验证、投产与首批场景上线。",
+      "url": "https://www.hx168.com.cn/main/a/20261130/99518.shtml",
+      "source": "华西证券",
+      "company": "华西证券",
+      "published_at": "2026-11-30 00:00"
+    },
+    {
+      "category": "market",
+      "title": "韩国农协银行企业网银上线生成式AI Agent",
+      "summary": "NH农协银行（NH NongHyup Bank）在企业网银上线生成式AI Agent服务，该行称这是韩国银行业首个在企业网银引入生成式AI的服务。企业客户可用自然语言查询存款、贷款、交易明细等信息，系统结合上下文回答追问，并提供资金状况、交易明细与到期安排的汇总分析；初期以账户信息查询为主，计划年内扩展至金融信息交叉比对分析。",
+      "url": "https://www.digitaltoday.co.kr/cn/view/132464/nh-nonghyup-bank-introduces-first-generative-ai-agent-for-corporate-banking",
+      "source": "디지털투데이",
+      "company": "NH农协银行",
+      "published_at": "2026-11-30 10:12"
+    },
+    {
+      "category": "industry",
+      "title": "openJiuwen企业版蜂群架构在邮储银行大范围上线",
+      "summary": "openJiuwen社区完成企业级分布式蜂群架构JiuwenSwarm的新一轮演进，并与邮储银行联创智能体执行引擎，该引擎已在邮储银行生产环境大范围上线，支撑会议预约、定时任务、会议纪要整理等智慧办公场景。企业版实现资源池化管理、三层身份门禁与工具调用沙箱隔离，会话状态持久化写入量降低76%，并坚持昇腾＋鲲鹏算力亲和；据社区方面介绍，企业版已开放试用并提供部署指南与POC支持。",
+      "url": "http://www.china.com.cn/mts/2026-11/30/content_118794704.htm",
+      "source": "中国网",
+      "company": "openJiuwen社区",
+      "published_at": "2026-11-30"
+    },
+    {
+      "category": "industry",
+      "title": "腾讯云发布多模态文档智能产品，已在十余领域落地",
+      "summary": "腾讯云推出多模态文档智能产品，融合多模态大模型做复杂文档解析与结构化抽取，已在金融保险、交通物流、医疗、法律、K12教育等十余个领域落地。产品含多模态文档解析与三档文档抽取，单次调用支持300页、150MB文件；保险理赔单据处理时效从人工审核超24小时缩短至分钟级，金融法律场景可提取借款合同、征信报告的金额、利率与违约条款。相关能力已在官网开放Demo，支持私有化部署。",
+      "url": "https://www.bjnews.com.cn/detail/1796031458129953.html",
+      "source": "新京报",
+      "company": "腾讯云",
+      "published_at": "2026-11-30"
+    },
+    {
+      "category": "industry",
+      "title": "白鸽在线签3.2亿元MaaS与风控AI意向采购协议",
+      "summary": "白鸽在线公告与一家专注金融行业数字化服务的国家高新技术企业签订三年战略合作协议，后者拟采购其MaaS服务与风控相关AI应用，三年意向采购规模约3.2亿元。公告明确该金额为初步估计，不构成采购义务、最低采购量或付款承诺，实际以双方另行签署的业务合同为准。白鸽在线称，合作将助其拓展证券、银行、基金等持牌金融机构客户覆盖。",
+      "url": "https://www.guandian.hk/article/20261130/10081926.html",
+      "source": "觀點網",
+      "company": "白鸽在线",
+      "published_at": "2026-11-30 08:35"
+    },
+    {
+      "category": "technology",
+      "title": "中国电信开源285B模型Xing4.1，全程昇腾训练",
+      "summary": "中国电信星辰AGI实验室开源主力模型Xing4.1-Preview，总参数2850亿、单Token激活170亿，全程在8192张昇腾芯片与MindSpore框架上完成预训练。模型采用MoE+MLA+DSA与做宽做浅设计，长上下文场景下预填充吞吐较纯MLA基线最高提速4.68倍；SuperCLUE 11月智能体榜96.2分、代码榜73.3分均列第三，模型已开源并提供API。",
+      "url": "https://www.zhidx.com/p/615281.html",
+      "source": "智东西",
+      "company": "中国电信",
+      "published_at": "2026-11-30 18:35"
+    },
+    {
+      "category": "technology",
+      "title": "千问发布全双工语音模型，支持边听边说边办",
+      "summary": "阿里巴巴千问发布全双工实时语音模型Qwen-Audio-3.1-Live，面向实时通话与任务协作，支持用户在模型回答时继续补充信息，模型据新内容实时调整回应。据披露，其在FDB-V3基准上pass@1为58.0、Tool F1为92.1，流畅话轮交接场景接管率0.9916。模型已在千问AI平台上线并提供API，仍处于Preview阶段。",
+      "url": "https://ishare.ifeng.com/c/s/8yTTUL8a0VS",
+      "source": "凤凰网",
+      "company": "阿里巴巴",
+      "published_at": "2026-11-30 14:52"
+    },
+    {
+      "category": "technology",
+      "title": "浙大等提出STEPQuant，循环状态量化至6-bit",
+      "summary": "浙江大学、中科院自动化所等机构提出STEPQuant，对Delta规则线性注意力的循环状态做时空联合后训练量化。据论文披露，6-bit配置下长推理任务平均准确率与FP32相差不到0.1个百分点，循环状态显存压缩5.03倍，512并发时总服务显存从419.73GiB降至131.18GiB。融合kernel已接入SGLang，代码在GitHub开源。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44",
+      "source": "机器之心(公众号)",
+      "company": "浙江大学",
+      "published_at": "2026-11-30 12:05"
+    }
+  ],
+  "sources": [
+    {
+      "title": "湖北银行公示对公信贷智能体化报告平台中标候选人",
+      "url": "https://www.mpaypass.com.cn/news/202611/30095727.html"
+    },
+    {
+      "title": "华西证券招标AI智能体平台及辅助能力建设项目",
+      "url": "https://www.hx168.com.cn/main/a/20261130/99518.shtml"
+    },
+    {
+      "title": "韩国农协银行企业网银上线生成式AI Agent",
+      "url": "https://www.digitaltoday.co.kr/cn/view/132464/nh-nonghyup-bank-introduces-first-generative-ai-agent-for-corporate-banking"
+    },
+    {
+      "title": "openJiuwen企业版蜂群架构在邮储银行大范围上线",
+      "url": "http://www.china.com.cn/mts/2026-11/30/content_118794704.htm"
+    },
+    {
+      "title": "腾讯云发布多模态文档智能产品，已在十余领域落地",
+      "url": "https://www.bjnews.com.cn/detail/1796031458129953.html"
+    },
+    {
+      "title": "白鸽在线签3.2亿元MaaS与风控AI意向采购协议",
+      "url": "https://www.guandian.hk/article/20261130/10081926.html"
+    },
+    {
+      "title": "中国电信开源285B模型Xing4.1，全程昇腾训练",
+      "url": "https://www.zhidx.com/p/615281.html"
+    },
+    {
+      "title": "千问发布全双工语音模型，支持边听边说边办",
+      "url": "https://ishare.ifeng.com/c/s/8yTTUL8a0VS"
+    },
+    {
+      "title": "浙大等提出STEPQuant，循环状态量化至6-bit",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44"
+    }
+  ],
+  "confirmed_sent_events": []
+}

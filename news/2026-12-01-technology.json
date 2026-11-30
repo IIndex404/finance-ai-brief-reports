@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-01",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "中国电信开源285B模型Xing4.1，全程昇腾训练",
+      "summary": "中国电信星辰AGI实验室开源主力模型Xing4.1-Preview，总参数2850亿、单Token激活170亿，全程在8192张昇腾芯片与MindSpore框架上完成预训练。模型采用MoE+MLA+DSA与做宽做浅设计，长上下文场景下预填充吞吐较纯MLA基线最高提速4.68倍；SuperCLUE 11月智能体榜96.2分、代码榜73.3分均列第三，模型已开源并提供API。",
+      "url": "https://www.zhidx.com/p/615281.html",
+      "source": "智东西",
+      "company": "中国电信",
+      "published_at": "2026-11-30 18:35"
+    },
+    {
+      "category": "technology",
+      "title": "千问发布全双工语音模型，支持边听边说边办",
+      "summary": "阿里巴巴千问发布全双工实时语音模型Qwen-Audio-3.1-Live，面向实时通话与任务协作，支持用户在模型回答时继续补充信息，模型据新内容实时调整回应。据披露，其在FDB-V3基准上pass@1为58.0、Tool F1为92.1，流畅话轮交接场景接管率0.9916。模型已在千问AI平台上线并提供API，仍处于Preview阶段。",
+      "url": "https://ishare.ifeng.com/c/s/8yTTUL8a0VS",
+      "source": "凤凰网",
+      "company": "阿里巴巴",
+      "published_at": "2026-11-30 14:52"
+    },
+    {
+      "category": "technology",
+      "title": "浙大等提出STEPQuant，循环状态量化至6-bit",
+      "summary": "浙江大学、中科院自动化所等机构提出STEPQuant，对Delta规则线性注意力的循环状态做时空联合后训练量化。据论文披露，6-bit配置下长推理任务平均准确率与FP32相差不到0.1个百分点，循环状态显存压缩5.03倍，512并发时总服务显存从419.73GiB降至131.18GiB。融合kernel已接入SGLang，代码在GitHub开源。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44",
+      "source": "机器之心(公众号)",
+      "company": "浙江大学",
+      "published_at": "2026-11-30 12:05"
+    }
+  ]
+}
