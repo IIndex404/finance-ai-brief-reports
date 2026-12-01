@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-02",
+  "events": [
+    {
+      "category": "market",
+      "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+      "summary": "人民银行厦门市分行印发《厦门市金融支持词元经济发展的若干措施》，围绕词元供给、服务、应用、出海提出三十条措施，并配套编制收录18家银行55项产品的金融产品手册。措施提出将词元消耗、算力合约、业务订单等纳入授信评价，开发“词元贷”，探索“券贷联动”“见投即贷”，并支持算力设备租贷联动和数字人民币跨境结算。",
+      "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html",
+      "source": "中国金融新闻网",
+      "company": "人民银行厦门市分行",
+      "published_at": "2026-12-01 00:00"
+    },
+    {
+      "category": "market",
+      "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+      "summary": "金融科技创新应用声明书显示，工商银行河北雄安分行与国网征信共同研发“金融+电力”双大模型协同的智能信贷风控服务，融合行内客户信息、账户结算与信贷档案数据和用电规模、缴费记录、能耗画像等电力数据，生成贷后检查报告、企业用能画像、经营异动与还款预警。应用运用AI大模型、Agent智能体、RAG与可信空间技术，由双方负责研发运维。",
+      "url": "https://www.mpaypass.com.cn/download/202612/01174153.html",
+      "source": "移动支付网",
+      "company": "工商银行",
+      "published_at": "2026-12-01 17:41"
+    },
+    {
+      "category": "market",
+      "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+      "summary": "平安集团CTO王晓航介绍，集团日均AI Token用量自2025年底增长逾十倍，2026年9月达3300亿，同期算力规模增长不到一倍，单Token成本下降81%。据其称，约80%新增代码由AI生成；集团通过统一算力平台细粒度调度、预填与解码分离、vGPU切分及按需错峰调度压降单位算力成本，单加速器吞吐提升430%，预填缓存命中率超过90%。",
+      "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang",
+      "source": "Evident Insights",
+      "company": "中国平安",
+      "published_at": "2026-11-30"
+    },
+    {
+      "category": "industry",
+      "title": "联易融推出beedo必辦",
+      "summary": "联易融推出beedo必辦，面向银行对公客户经理、中后台审批与风控、集中运营等岗位，覆盖智能尽调与企业网查、专业方案撰写、复杂对公业务与多维审核、自动化贷后管理与巡检、智能数据洞察与填报五类能力。据联易融介绍，产品支持PC与移动端，输出结论建议与依据定位，可导出带防篡改水印的正式报告归档，最终信贷判断仍由专业人员把关。",
+      "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html",
+      "source": "HKcna.hk",
+      "company": "联易融",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "艾融软件称国有大行股份行AI订单占比超10%",
+      "summary": "据艾融软件投资者关系活动记录表披露，目前公司与国有大行、股份行AI直接相关的订单占比已超过10%，其AI辅助编程能力获大行认可，部分大行数据中心相关工作也与银行AI进一步应用相关。艾融软件称，金融AI、AI智能体是公司重点战略方向，将持续提升AI项目在研发费用中的比例。",
+      "url": "https://www.laoyaoba.com/n/1149843",
+      "source": "爱集微",
+      "company": "艾融软件",
+      "published_at": "2026-12-01 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "Lama AI与Finastra打通AI贷款发放文档",
+      "summary": "Lama AI与金融软件商Finastra宣布合作，将其AI原生贷款发放平台与Finastra的LaserPro云文档系统直连，使获批贷款从Lama AI直接进入LaserPro生成贷款文件。据双方称，该集成可减少审批到放款之间的人工交接、将贷款文件处理速度提升20倍，目前已通过官方渠道和认证市场向共同客户开放。",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm",
+      "source": "TMCnet",
+      "company": "Finastra",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+      "summary": "DeepSeek宣布开源DeepInfer在华为昇腾平台上的生产级推理代码，开源版本优化核心算子、通信与内存管理、推理流程与任务调度。官方称该框架在生产环境承接DeepSeek V4.1 Flash的大规模流量；在昇腾950DT-PC16 UBL128上，平均98K Tokens输入下P50首字时延277ms、单流输出138 Tokens/s，按闲时价格折合每卡每小时收入118元。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml",
+      "source": "新浪财经",
+      "company": "DeepSeek",
+      "published_at": "2026-12-01 20:44"
+    },
+    {
+      "category": "technology",
+      "title": "JetSpec++将投机解码草稿移出关键路径",
+      "summary": "JetSpec团队发布JetSpec++，把投机解码的草稿生成移出关键路径，由前瞻模块预测目标模型验证结果、草稿模型在验证窗口内预生成并多轮修正下一轮候选。论文称在Qwen3-8B与MATH-500上单请求解码达1361 Tokens/s，为自回归解码的7.45倍，比双卡DSpark快1.46倍；换用NVFP4后达4117 Tokens/s，所有输出均经目标模型验证。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe",
+      "source": "机器之心(公众号)",
+      "company": "JetSpec团队",
+      "published_at": "2026-12-01 11:36"
+    },
+    {
+      "category": "technology",
+      "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+      "summary": "InfiX团队发布InfiX-V1系列MoE基座模型，总参数209B、激活参数14B，称单次从零预训练的算力成本从千万美元级降至百万美元级。该模型在23项中英文基准统一评测中平均80.59分，仅次于1.57T参数的DeepSeek-V4-Pro-base；团队同时提出PACE渐进式自适应认知扩展训练范式，并开源基础模型权重与技术报告。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f",
+      "source": "机器之心(公众号)",
+      "company": "InfiX团队",
+      "published_at": "2026-12-01 11:36"
+    }
+  ],
+  "sources": [
+    {
+      "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+      "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html"
+    },
+    {
+      "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+      "url": "https://www.mpaypass.com.cn/download/202612/01174153.html"
+    },
+    {
+      "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+      "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang"
+    },
+    {
+      "title": "联易融推出beedo必辦",
+      "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html"
+    },
+    {
+      "title": "艾融软件称国有大行股份行AI订单占比超10%",
+      "url": "https://www.laoyaoba.com/n/1149843"
+    },
+    {
+      "title": "Lama AI与Finastra打通AI贷款发放文档",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm"
+    },
+    {
+      "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml"
+    },
+    {
+      "title": "JetSpec++将投机解码草稿移出关键路径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe"
+    },
+    {
+      "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f"
+    }
+  ],
+  "confirmed_sent_events": []
+}

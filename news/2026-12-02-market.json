@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-02",
+  "category": "market",
+  "count": 3,
+  "events": [
+    {
+      "category": "market",
+      "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+      "summary": "人民银行厦门市分行印发《厦门市金融支持词元经济发展的若干措施》，围绕词元供给、服务、应用、出海提出三十条措施，并配套编制收录18家银行55项产品的金融产品手册。措施提出将词元消耗、算力合约、业务订单等纳入授信评价，开发“词元贷”，探索“券贷联动”“见投即贷”，并支持算力设备租贷联动和数字人民币跨境结算。",
+      "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html",
+      "source": "中国金融新闻网",
+      "company": "人民银行厦门市分行",
+      "published_at": "2026-12-01 00:00"
+    },
+    {
+      "category": "market",
+      "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+      "summary": "金融科技创新应用声明书显示，工商银行河北雄安分行与国网征信共同研发“金融+电力”双大模型协同的智能信贷风控服务，融合行内客户信息、账户结算与信贷档案数据和用电规模、缴费记录、能耗画像等电力数据，生成贷后检查报告、企业用能画像、经营异动与还款预警。应用运用AI大模型、Agent智能体、RAG与可信空间技术，由双方负责研发运维。",
+      "url": "https://www.mpaypass.com.cn/download/202612/01174153.html",
+      "source": "移动支付网",
+      "company": "工商银行",
+      "published_at": "2026-12-01 17:41"
+    },
+    {
+      "category": "market",
+      "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+      "summary": "平安集团CTO王晓航介绍，集团日均AI Token用量自2025年底增长逾十倍，2026年9月达3300亿，同期算力规模增长不到一倍，单Token成本下降81%。据其称，约80%新增代码由AI生成；集团通过统一算力平台细粒度调度、预填与解码分离、vGPU切分及按需错峰调度压降单位算力成本，单加速器吞吐提升430%，预填缓存命中率超过90%。",
+      "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang",
+      "source": "Evident Insights",
+      "company": "中国平安",
+      "published_at": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-02",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+      "summary": "DeepSeek宣布开源DeepInfer在华为昇腾平台上的生产级推理代码，开源版本优化核心算子、通信与内存管理、推理流程与任务调度。官方称该框架在生产环境承接DeepSeek V4.1 Flash的大规模流量；在昇腾950DT-PC16 UBL128上，平均98K Tokens输入下P50首字时延277ms、单流输出138 Tokens/s，按闲时价格折合每卡每小时收入118元。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml",
+      "source": "新浪财经",
+      "company": "DeepSeek",
+      "published_at": "2026-12-01 20:44"
+    },
+    {
+      "category": "technology",
+      "title": "JetSpec++将投机解码草稿移出关键路径",
+      "summary": "JetSpec团队发布JetSpec++，把投机解码的草稿生成移出关键路径，由前瞻模块预测目标模型验证结果、草稿模型在验证窗口内预生成并多轮修正下一轮候选。论文称在Qwen3-8B与MATH-500上单请求解码达1361 Tokens/s，为自回归解码的7.45倍，比双卡DSpark快1.46倍；换用NVFP4后达4117 Tokens/s，所有输出均经目标模型验证。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe",
+      "source": "机器之心(公众号)",
+      "company": "JetSpec团队",
+      "published_at": "2026-12-01 11:36"
+    },
+    {
+      "category": "technology",
+      "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+      "summary": "InfiX团队发布InfiX-V1系列MoE基座模型，总参数209B、激活参数14B，称单次从零预训练的算力成本从千万美元级降至百万美元级。该模型在23项中英文基准统一评测中平均80.59分，仅次于1.57T参数的DeepSeek-V4-Pro-base；团队同时提出PACE渐进式自适应认知扩展训练范式，并开源基础模型权重与技术报告。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f",
+      "source": "机器之心(公众号)",
+      "company": "InfiX团队",
+      "published_at": "2026-12-01 11:36"
+    }
+  ]
+}

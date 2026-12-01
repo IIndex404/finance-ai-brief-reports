@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "page": 8,
+  "total_pages": 11,
+  "text1": "月1日，JetSpec团队发布JetSpec++，把投机解码的草稿生成移出关键路径，由前瞻模块预测目标模型验证结果、草稿模型在验证窗口内预生成并多轮修正下一轮候",
+  "text2": "选。论文称在Qwen3-8B与MATH-500上单请求解码达1361 Tokens/s，为自回归解码的7.45倍，比双卡DSpark快1.46倍；换用NVFP4",
+  "text3": "后达4117 Tokens/s，所有输出均经目标模型验证。\n- **新闻链接：**[机器之心（公众号）](https://mp.weixin.qq.com/s?",
+  "text4": "__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe)"
+}

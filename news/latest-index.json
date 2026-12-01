@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "湖北银行公示对公信贷智能体化报告平台中标候选人",
-      "url": "https://www.mpaypass.com.cn/news/202611/30095727.html"
+      "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+      "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html"
     },
     {
       "category": "market",
-      "title": "华西证券招标AI智能体平台及辅助能力建设项目",
-      "url": "https://www.hx168.com.cn/main/a/20261130/99518.shtml"
+      "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+      "url": "https://www.mpaypass.com.cn/download/202612/01174153.html"
     },
     {
       "category": "market",
-      "title": "韩国农协银行企业网银上线生成式AI Agent",
-      "url": "https://www.digitaltoday.co.kr/cn/view/132464/nh-nonghyup-bank-introduces-first-generative-ai-agent-for-corporate-banking"
+      "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+      "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang"
     },
     {
       "category": "industry",
-      "title": "openJiuwen企业版蜂群架构在邮储银行大范围上线",
-      "url": "http://www.china.com.cn/mts/2026-11/30/content_118794704.htm"
+      "title": "联易融推出beedo必辦",
+      "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html"
     },
     {
       "category": "industry",
-      "title": "腾讯云发布多模态文档智能产品，已在十余领域落地",
-      "url": "https://www.bjnews.com.cn/detail/1796031458129953.html"
+      "title": "艾融软件称国有大行股份行AI订单占比超10%",
+      "url": "https://www.laoyaoba.com/n/1149843"
     },
     {
       "category": "industry",
-      "title": "白鸽在线签3.2亿元MaaS与风控AI意向采购协议",
-      "url": "https://www.guandian.hk/article/20261130/10081926.html"
+      "title": "Lama AI与Finastra打通AI贷款发放文档",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm"
     },
     {
       "category": "technology",
-      "title": "中国电信开源285B模型Xing4.1，全程昇腾训练",
-      "url": "https://www.zhidx.com/p/615281.html"
+      "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml"
     },
     {
       "category": "technology",
-      "title": "千问发布全双工语音模型，支持边听边说边办",
-      "url": "https://ishare.ifeng.com/c/s/8yTTUL8a0VS"
+      "title": "JetSpec++将投机解码草稿移出关键路径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe"
     },
     {
       "category": "technology",
-      "title": "浙大等提出STEPQuant，循环状态量化至6-bit",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44"
+      "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f"
     }
   ],
   "confirmed_sent_events": []

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "page": 3,
+  "total_pages": 11,
+  "text1": "ken用量增十倍、单Token成本降81%\n- **新闻概要：**11月30日，平安集团CTO王晓航介绍，集团日均AI Token用量自2025年底增长逾十倍，",
+  "text2": "2026年9月达3300亿，同期算力规模增长不到一倍，单Token成本下降81%。据其称，约80%新增代码由AI生成；集团通过统一算力平台细粒度调度、预填与解码",
+  "text3": "分离、vGPU切分及按需错峰调度压降单位算力成本，单加速器吞吐提升430%，预填缓存命中率超过90%。\n- **新闻链接：**[Evident Insights",
+  "text4": "](https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as"
+}

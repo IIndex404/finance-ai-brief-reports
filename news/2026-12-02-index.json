@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-02",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+      "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html"
+    },
+    {
+      "category": "market",
+      "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+      "url": "https://www.mpaypass.com.cn/download/202612/01174153.html"
+    },
+    {
+      "category": "market",
+      "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+      "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang"
+    },
+    {
+      "category": "industry",
+      "title": "联易融推出beedo必辦",
+      "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html"
+    },
+    {
+      "category": "industry",
+      "title": "艾融软件称国有大行股份行AI订单占比超10%",
+      "url": "https://www.laoyaoba.com/n/1149843"
+    },
+    {
+      "category": "industry",
+      "title": "Lama AI与Finastra打通AI贷款发放文档",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml"
+    },
+    {
+      "category": "technology",
+      "title": "JetSpec++将投机解码草稿移出关键路径",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe"
+    },
+    {
+      "category": "technology",
+      "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f"
+    }
+  ],
+  "confirmed_sent_events": []
+}

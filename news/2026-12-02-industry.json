@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-02",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "联易融推出beedo必辦",
+      "summary": "联易融推出beedo必辦，面向银行对公客户经理、中后台审批与风控、集中运营等岗位，覆盖智能尽调与企业网查、专业方案撰写、复杂对公业务与多维审核、自动化贷后管理与巡检、智能数据洞察与填报五类能力。据联易融介绍，产品支持PC与移动端，输出结论建议与依据定位，可导出带防篡改水印的正式报告归档，最终信贷判断仍由专业人员把关。",
+      "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html",
+      "source": "HKcna.hk",
+      "company": "联易融",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "艾融软件称国有大行股份行AI订单占比超10%",
+      "summary": "据艾融软件投资者关系活动记录表披露，目前公司与国有大行、股份行AI直接相关的订单占比已超过10%，其AI辅助编程能力获大行认可，部分大行数据中心相关工作也与银行AI进一步应用相关。艾融软件称，金融AI、AI智能体是公司重点战略方向，将持续提升AI项目在研发费用中的比例。",
+      "url": "https://www.laoyaoba.com/n/1149843",
+      "source": "爱集微",
+      "company": "艾融软件",
+      "published_at": "2026-12-01 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "Lama AI与Finastra打通AI贷款发放文档",
+      "summary": "Lama AI与金融软件商Finastra宣布合作，将其AI原生贷款发放平台与Finastra的LaserPro云文档系统直连，使获批贷款从Lama AI直接进入LaserPro生成贷款文件。据双方称，该集成可减少审批到放款之间的人工交接、将贷款文件处理速度提升20倍，目前已通过官方渠道和认证市场向共同客户开放。",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm",
+      "source": "TMCnet",
+      "company": "Finastra",
+      "published_at": "2026-12-01"
+    }
+  ]
+}

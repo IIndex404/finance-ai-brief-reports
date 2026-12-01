@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "page": 7,
+  "total_pages": 11,
+  "text1": "ek宣布开源DeepInfer在华为昇腾平台上的生产级推理代码，开源版本优化核心算子、通信与内存管理、推理流程与任务调度。官方称该框架在生产环境承接DeepSe",
+  "text2": "ek V4.1 Flash的大规模流量；在昇腾950DT-PC16 UBL128上，平均98K Tokens输入下P50首字时延277ms、单流输出138 To",
+  "text3": "kens/s，按闲时价格折合每卡每小时收入118元。\n- **新闻链接：**[新浪财经](https://finance.sina.com.cn/jjxw/20",
+  "text4": "26-12-01/doc-inkarxcw7326129.shtml)\n\n### 2. JetSpec++将投机解码草稿移出关键路径\n- **新闻概要：**12"
+}
