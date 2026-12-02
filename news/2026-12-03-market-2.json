@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "三菱日联金融集团选定AWS为主要AI供应商",
+  "url": "https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock",
+  "source": "Emergent",
+  "facts": [
+    "三菱日联金融集团（MUFG）将Amazon Web Services列为其主要AI供应商之一。",
+    "MUFG Bank正在部署基于Amazon Bedrock构建的AI代理。",
+    "这些AI代理的部署范围覆盖全球交易银行业务。",
+    "MUFG推动成为“AI原生公司”，目标是每名员工都使用AI。",
+    "MUFG的Global Operations Planning Division与AWS构建下一代代理架构。",
+    "该架构使用Amazon Bedrock、Amazon Neptune和Strands Agents。",
+    "系统构建知识图谱，帮助代理理解银行业务。",
+    "系统自主提取并可视化业务流程，覆盖数千页内容。",
+    "AWS称，原先由员工处理的90%任务将减少。",
+    "MUFG Bank计划增加自动生成测试场景的功能。",
+    "MUFG Bank采用Amazon Connect Customer作为下一代联络中心的基础。",
+    "该推广覆盖2,500席运营，并将分阶段实施。",
+    "联络中心迁移从商业客户开始。",
+    "三菱日联NICOS于2025年将Amazon Connect Customer用于DC Card。",
+    "NICOS应用语音转文字转录和基于内容的路由。",
+    "NICOS就云迁移开展AWS Transform for Mainframe概念验证。",
+    "MUFG在40多个国家和地区约有2,300个网点。",
+    "扩展合作于2026年12月1日正式启动。"
+  ],
+  "retrieved_at": "2026-12-02T16:37:56.386126+00:00",
+  "source_title": "MUFG Picks AWS as Primary AI Provider for Bedrock Agents",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-03",
+  "category": "market",
+  "number": 2,
+  "evidence_text": "1. 三菱日联金融集团（MUFG）将Amazon Web Services列为其主要AI供应商之一。\n2. MUFG Bank正在部署基于Amazon Bedrock构建的AI代理。\n3. 这些AI代理的部署范围覆盖全球交易银行业务。\n4. MUFG推动成为“AI原生公司”，目标是每名员工都使用AI。\n5. MUFG的Global Operations Planning Division与AWS构建下一代代理架构。\n6. 该架构使用Amazon Bedrock、Amazon Neptune和Strands Agents。\n7. 系统构建知识图谱，帮助代理理解银行业务。\n8. 系统自主提取并可视化业务流程，覆盖数千页内容。\n9. AWS称，原先由员工处理的90%任务将减少。\n10. MUFG Bank计划增加自动生成测试场景的功能。\n11. MUFG Bank采用Amazon Connect Customer作为下一代联络中心的基础。\n12. 该推广覆盖2,500席运营，并将分阶段实施。\n13. 联络中心迁移从商业客户开始。\n14. 三菱日联NICOS于2025年将Amazon Connect Customer用于DC Card。\n15. NICOS应用语音转文字转录和基于内容的路由。\n16. NICOS就云迁移开展AWS Transform for Mainframe概念验证。\n17. MUFG在40多个国家和地区约有2,300个网点。\n18. 扩展合作于2026年12月1日正式启动。"
+}

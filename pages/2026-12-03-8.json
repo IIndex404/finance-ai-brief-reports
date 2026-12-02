@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "page": 8,
+  "total_pages": 12,
+  "text1": "日，亚马逊云科技在re:Invent大会上发布首个自研开放权重模型Amazon Ergo，采用MoE架构，总参数1.1万亿、单Token激活550亿，上下文窗口",
+  "text2": "100万Token，权重已在Hugging Face开放下载。\n- **新闻链接：**[量子位](https://www.qbitai.com/2026/12/",
+  "text3": "514404.html)\n\n### 2. Ai2开源MolmoWeb 2视觉网页智能体，含27B权重\n- **新闻概要：**12月2日，Ai2发布并开源Molm",
+  "text4": "oWeb 2系列视觉网页智能体，提供4B至27B三种规模，同时开放模型权重、训练数据、训练代码与评测工具。据其技术报告，27B模型在Odysseys复杂浏览任务"
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-03",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "nCino三季度AI客户增至268家",
+      "summary": "美国银行软件厂商nCino在2027财年第三季度财报电话会上披露，已购买其AI能力的客户增至268家，上年同期为113家；Banking Advisor生产环境客户由28家增至102家。当季总收入1.636亿美元、同比增长7%，订阅收入1.464亿美元、增长10%。公司把荷兰Rabobank列为本年度最大单笔交易，后者选用其嵌入AI与治理能力以自动化对公放贷。",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9",
+      "source": "The Motley Fool",
+      "company": "nCino",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "FurtherAI发布保单服务智能体",
+      "summary": "美国保险AI厂商FurtherAI发布Policy Servicing Agents保单服务智能体，可端到端处理批单、保险凭证与保单变更，首批支持六类请求，覆盖被保险人信息变更、经纪商变更、附加被保险人背书及ACORD 25/27/28保险凭证等。据该公司称，近期部署中处理常规服务请求的成本较典型业务流程外包（BPO）报价低60%至90%。",
+      "url": "https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790",
+      "source": "businessinsider.com",
+      "company": "FurtherAI",
+      "published_at": "2026-12-02 22:00"
+    },
+    {
+      "category": "industry",
+      "title": "OceanBase首轮融资有望超40亿元",
+      "summary": "恒生电子12月1日公告称已参与蚂蚁集团旗下数据库厂商OceanBase的A1轮融资。OceanBase首轮融资分A1、A2两轮推进，已接近尾声、目标超额完成，总额有望超过40亿元，蚂蚁集团继续参投。据OceanBase披露，其已服务全球4000多家企业客户，近五年营收复合增长率超过60%，专有云金融和政企客户数增长50%，AI业务营收超过1亿元，海外营收占比突破15%。",
+      "url": "https://www.zhgnj.com/content/202612/02/c27357668.html",
+      "source": "zhgnj.com",
+      "company": "OceanBase",
+      "published_at": "2026-12-01"
+    }
+  ]
+}

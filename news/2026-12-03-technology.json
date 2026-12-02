@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-03",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
+      "summary": "亚马逊云科技在re:Invent大会上发布首个自研开放权重模型Amazon Ergo，采用MoE架构，总参数1.1万亿、单Token激活550亿，上下文窗口100万Token，权重已在Hugging Face开放下载。",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "量子位",
+      "company": "亚马逊云科技",
+      "published_at": "2026-12-02 14:22"
+    },
+    {
+      "category": "technology",
+      "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
+      "summary": "Ai2发布并开源MolmoWeb 2系列视觉网页智能体，提供4B至27B三种规模，同时开放模型权重、训练数据、训练代码与评测工具。据其技术报告，27B模型在Odysseys复杂浏览任务上完美完成率46.0%，高于Claude Opus 4.6报告的44.5%。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "company": "Ai2",
+      "published_at": "2026-12-02 23:59"
+    },
+    {
+      "category": "technology",
+      "title": "清华发布ICLWorld基准，评测智能体上下文学习",
+      "summary": "清华大学研究团队提出在线基准ICLWorld，覆盖数字与物理世界，含30个自建环境、630段示范视频和160个任务，以统一的UIverse接口评测智能体的上下文学习能力。在Claude Opus 5.5、GPT-6 Astra等六个前沿模型上，computer use成功率最高为82%，robot use仅24%至27%；GPT-6 Astra能正确回答98%的机器人规则问题，执行成功率仅20%。",
+      "url": "https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746",
+      "source": "Sohu",
+      "company": "清华大学",
+      "published_at": "2026-12-02 22:50"
+    }
+  ]
+}

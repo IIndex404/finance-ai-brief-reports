@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-03",
+  "events": [
+    {
+      "category": "market",
+      "title": "长沙银行招标大模型训推一体平台，限价200万元",
+      "summary": "长沙银行发布大模型训推一体平台项目招标公告，最高投标限价200万元，中标1家。项目采购产品软件永久授权（测试环境、准生产环境各一套，高可用部署、不限License），含应用软件定制开发、两年维保升级和两个场景的大模型微调；平台需覆盖数据采集、标注、LoRA微调、模型评估、大小模型部署与模型安全等全栈功能，并要求投标产品先通过该行公开POC测试。",
+      "url": "https://www.zszbcg.cn/class3/903444.html",
+      "source": "zszbcg.cn",
+      "company": "长沙银行",
+      "published_at": "2026-12-02 00:00"
+    },
+    {
+      "category": "market",
+      "title": "三菱日联金融集团选定AWS为主要AI供应商",
+      "summary": "三菱日联金融集团（MUFG）将亚马逊AWS列为主要AI供应商之一，在集团全球交易银行等业务部署基于Amazon Bedrock的智能体。据AWS披露，其全球运营企划部构建的知识图谱智能体可从数千页文档自动提取并可视化业务流程，预计减少90%原由员工处理的任务；集团还计划在2500坐席客服中心分阶段上线新一代AI客服，先从对公客户开始。",
+      "url": "https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock",
+      "source": "Emergent",
+      "company": "三菱日联金融集团",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "market",
+      "title": "中国大地财险招标企业智能营销一期，限价50万元",
+      "summary": "中国大地财产保险股份有限公司发布企业智能营销建设项目（一期）招标公告，最高限价50万元（含税），拟选聘1家供应商。项目整合外部公开信息与内部业务数据，建设智能客户分析助理、产品智能推荐与专属知识库三大AI应用，实现企业分析、风险识别、产品推荐、话术生成及简易报价单/建议书生成智能化，以提升团客非车展业与服务效能。",
+      "url": "https://www.gxzbcg.com.cn/gczbxx/684836.html",
+      "source": "gxzbcg.com.cn",
+      "company": "中国大地财产保险",
+      "published_at": "2026-12-02"
+    },
+    {
+      "category": "industry",
+      "title": "nCino三季度AI客户增至268家",
+      "summary": "美国银行软件厂商nCino在2027财年第三季度财报电话会上披露，已购买其AI能力的客户增至268家，上年同期为113家；Banking Advisor生产环境客户由28家增至102家。当季总收入1.636亿美元、同比增长7%，订阅收入1.464亿美元、增长10%。公司把荷兰Rabobank列为本年度最大单笔交易，后者选用其嵌入AI与治理能力以自动化对公放贷。",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9",
+      "source": "The Motley Fool",
+      "company": "nCino",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "industry",
+      "title": "FurtherAI发布保单服务智能体",
+      "summary": "美国保险AI厂商FurtherAI发布Policy Servicing Agents保单服务智能体，可端到端处理批单、保险凭证与保单变更，首批支持六类请求，覆盖被保险人信息变更、经纪商变更、附加被保险人背书及ACORD 25/27/28保险凭证等。据该公司称，近期部署中处理常规服务请求的成本较典型业务流程外包（BPO）报价低60%至90%。",
+      "url": "https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790",
+      "source": "businessinsider.com",
+      "company": "FurtherAI",
+      "published_at": "2026-12-02 22:00"
+    },
+    {
+      "category": "industry",
+      "title": "OceanBase首轮融资有望超40亿元",
+      "summary": "恒生电子12月1日公告称已参与蚂蚁集团旗下数据库厂商OceanBase的A1轮融资。OceanBase首轮融资分A1、A2两轮推进，已接近尾声、目标超额完成，总额有望超过40亿元，蚂蚁集团继续参投。据OceanBase披露，其已服务全球4000多家企业客户，近五年营收复合增长率超过60%，专有云金融和政企客户数增长50%，AI业务营收超过1亿元，海外营收占比突破15%。",
+      "url": "https://www.zhgnj.com/content/202612/02/c27357668.html",
+      "source": "zhgnj.com",
+      "company": "OceanBase",
+      "published_at": "2026-12-01"
+    },
+    {
+      "category": "technology",
+      "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
+      "summary": "亚马逊云科技在re:Invent大会上发布首个自研开放权重模型Amazon Ergo，采用MoE架构，总参数1.1万亿、单Token激活550亿，上下文窗口100万Token，权重已在Hugging Face开放下载。",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "source": "量子位",
+      "company": "亚马逊云科技",
+      "published_at": "2026-12-02 14:22"
+    },
+    {
+      "category": "technology",
+      "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
+      "summary": "Ai2发布并开源MolmoWeb 2系列视觉网页智能体，提供4B至27B三种规模，同时开放模型权重、训练数据、训练代码与评测工具。据其技术报告，27B模型在Odysseys复杂浏览任务上完美完成率46.0%，高于Claude Opus 4.6报告的44.5%。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "company": "Ai2",
+      "published_at": "2026-12-02 23:59"
+    },
+    {
+      "category": "technology",
+      "title": "清华发布ICLWorld基准，评测智能体上下文学习",
+      "summary": "清华大学研究团队提出在线基准ICLWorld，覆盖数字与物理世界，含30个自建环境、630段示范视频和160个任务，以统一的UIverse接口评测智能体的上下文学习能力。在Claude Opus 5.5、GPT-6 Astra等六个前沿模型上，computer use成功率最高为82%，robot use仅24%至27%；GPT-6 Astra能正确回答98%的机器人规则问题，执行成功率仅20%。",
+      "url": "https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746",
+      "source": "Sohu",
+      "company": "清华大学",
+      "published_at": "2026-12-02 22:50"
+    }
+  ],
+  "sources": [
+    {
+      "title": "长沙银行招标大模型训推一体平台，限价200万元",
+      "url": "https://www.zszbcg.cn/class3/903444.html"
+    },
+    {
+      "title": "三菱日联金融集团选定AWS为主要AI供应商",
+      "url": "https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock"
+    },
+    {
+      "title": "中国大地财险招标企业智能营销一期，限价50万元",
+      "url": "https://www.gxzbcg.com.cn/gczbxx/684836.html"
+    },
+    {
+      "title": "nCino三季度AI客户增至268家",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9"
+    },
+    {
+      "title": "FurtherAI发布保单服务智能体",
+      "url": "https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790"
+    },
+    {
+      "title": "OceanBase首轮融资有望超40亿元",
+      "url": "https://www.zhgnj.com/content/202612/02/c27357668.html"
+    },
+    {
+      "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
+      "url": "https://www.qbitai.com/2026/12/514404.html"
+    },
+    {
+      "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "title": "清华发布ICLWorld基准，评测智能体上下文学习",
+      "url": "https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746"
+    }
+  ],
+  "confirmed_sent_events": []
+}

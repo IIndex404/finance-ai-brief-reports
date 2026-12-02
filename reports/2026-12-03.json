@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "found": true,
+  "origin": "archive",
+  "report_date": "2026-12-03",
+  "full_report": true,
+  "response_mode": "verbatim_markdown",
+  "context": "# 对公金融AI日报 · 2026-12-03\n\n## 一、看市场：对公金融AI新需求\n\n### 1. 长沙银行招标大模型训推一体平台，限价200万元\n- **新闻概要：**12月2日，长沙银行发布大模型训推一体平台项目招标公告，最高投标限价200万元，中标1家。项目采购产品软件永久授权（测试环境、准生产环境各一套，高可用部署、不限License），含应用软件定制开发、两年维保升级和两个场景的大模型微调；平台需覆盖数据采集、标注、LoRA微调、模型评估、大小模型部署与模型安全等全栈功能，并要求投标产品先通过该行公开POC测试。\n- **新闻链接：**[zszbcg.cn](https://www.zszbcg.cn/class3/903444.html)\n\n### 2. 三菱日联金融集团选定AWS为主要AI供应商\n- **新闻概要：**12月1日，三菱日联金融集团（MUFG）将亚马逊AWS列为主要AI供应商之一，在集团全球交易银行等业务部署基于Amazon Bedrock的智能体。据AWS披露，其全球运营企划部构建的知识图谱智能体可从数千页文档自动提取并可视化业务流程，预计减少90%原由员工处理的任务；集团还计划在2500坐席客服中心分阶段上线新一代AI客服，先从对公客户开始。\n- **新闻链接：**[Emergent](https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock)\n\n### 3. 中国大地财险招标企业智能营销一期，限价50万元\n- **新闻概要：**12月2日，中国大地财产保险股份有限公司发布企业智能营销建设项目（一期）招标公告，最高限价50万元（含税），拟选聘1家供应商。项目整合外部公开信息与内部业务数据，建设智能客户分析助理、产品智能推荐与专属知识库三大AI应用，实现企业分析、风险识别、产品推荐、话术生成及简易报价单/建议书生成智能化，以提升团客非车展业与服务效能。\n- **新闻链接：**[gxzbcg.com.cn](https://www.gxzbcg.com.cn/gczbxx/684836.html)\n\n## 二、看行业：AI应用与商业化\n\n### 1. nCino三季度AI客户增至268家\n- **新闻概要：**12月1日，美国银行软件厂商nCino在2027财年第三季度财报电话会上披露，已购买其AI能力的客户增至268家，上年同期为113家；Banking Advisor生产环境客户由28家增至102家。当季总收入1.636亿美元、同比增长7%，订阅收入1.464亿美元、增长10%。公司把荷兰Rabobank列为本年度最大单笔交易，后者选用其嵌入AI与治理能力以自动化对公放贷。\n- **新闻链接：**[The Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9)\n\n### 2. FurtherAI发布保单服务智能体\n- **新闻概要：**12月2日，美国保险AI厂商FurtherAI发布Policy Servicing Agents保单服务智能体，可端到端处理批单、保险凭证与保单变更，首批支持六类请求，覆盖被保险人信息变更、经纪商变更、附加被保险人背书及ACORD 25/27/28保险凭证等。据该公司称，近期部署中处理常规服务请求的成本较典型业务流程外包（BPO）报价低60%至90%。\n- **新闻链接：**[businessinsider.com](https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790)\n\n### 3. OceanBase首轮融资有望超40亿元\n- **新闻概要：**12月1日，恒生电子公告称已参与蚂蚁集团旗下数据库厂商OceanBase的A1轮融资。OceanBase首轮融资分A1、A2两轮推进，已接近尾声、目标超额完成，总额有望超过40亿元，蚂蚁集团继续参投。据OceanBase披露，其已服务全球4000多家企业客户，近五年营收复合增长率超过60%，专有云金融和政企客户数增长50%，AI业务营收超过1亿元，海外营收占比突破15%。\n- **新闻链接：**[zhgnj.com](https://www.zhgnj.com/content/202612/02/c27357668.html)\n\n## 三、看技术：大模型、智能体与开源成果\n\n### 1. 亚马逊云科技发布首个开源模型Ergo，1.1万亿参数\n- **新闻概要：**12月2日，亚马逊云科技在re:Invent大会上发布首个自研开放权重模型Amazon Ergo，采用MoE架构，总参数1.1万亿、单Token激活550亿，上下文窗口100万Token，权重已在Hugging Face开放下载。\n- **新闻链接：**[量子位](https://www.qbitai.com/2026/12/514404.html)\n\n### 2. Ai2开源MolmoWeb 2视觉网页智能体，含27B权重\n- **新闻概要：**12月2日，Ai2发布并开源MolmoWeb 2系列视觉网页智能体，提供4B至27B三种规模，同时开放模型权重、训练数据、训练代码与评测工具。据其技术报告，27B模型在Odysseys复杂浏览任务上完美完成率46.0%，高于Claude Opus 4.6报告的44.5%。\n- **新闻链接：**[Hugging Face Blog](https://huggingface.co/blog/allenai/molmoweb2)\n\n### 3. 清华发布ICLWorld基准，评测智能体上下文学习\n- **新闻概要：**12月2日，清华大学研究团队提出在线基准ICLWorld，覆盖数字与物理世界，含30个自建环境、630段示范视频和160个任务，以统一的UIverse接口评测智能体的上下文学习能力。在Claude Opus 5.5、GPT-6 Astra等六个前沿模型上，computer use成功率最高为82%，robot use仅24%至27%；GPT-6 Astra能正确回答98%的机器人规则问题，执行成功率仅20%。\n- **新闻链接：**[Sohu](https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746)\n\n## 四、对启金的启示\n\n### 1. 中小银行对公AI采购下沉，做轻量场景组件\n- **启示建议：**从长沙银行大模型训推平台限价200万元和大地财险企业智能营销50万元招标可见，中小机构对AI需求正从平台建设转向具体对公场景，预算有限且偏好标准化与POC验证。启金可切入企业尽调、客户筛选、产品推荐和报告生成等高频环节，封装轻量AI组件，以微调模型加行业知识库方式嵌入银行现有流程，参与POC快速验证，避免直接投入通用大模型平台，形成可复制场景包和按年订阅收入。\n\n### 2. 借鉴nCino生产规模化，将对公信贷AI产品化\n- **启示建议：**nCino AI客户一年增长超一倍，Rabobank选其用于对公放贷；FurtherAI以低成本智能体处理后台运营，显示金融AI正从试点进入生产系统。启金应凭借财资管理和供应链金融客户基础，向对公获客、贷前尽调、贷后监测延伸，将实施经验沉淀为嵌入式AI组件和行业模板，按订阅或交易量收费，减少低毛利定制；同时与银行科技子公司或既有平台合作，争取进入工作流与核心采购。\n\n### 3. 开源模型降本但执行需受控，沉淀对公语义\n- **启示建议：**Amazon Ergo和MolmoWeb开源模型降低私有化门槛，但清华ICLWorld基准显示智能体真实执行成功率有限，金融场景必须受控。启金可基于开源模型建设产业金融语义平台，优先统一企业、合同、账户、授信等对象及其关系，从银行对公文档中自动抽取规则和证据，驱动尽调摘要与风险提示；智能体仅提供建议，关键审批、支付等动作由人工执行并审计留痕，逐步验证模型依据与业务效果。\n",
+  "sha256": "2205dbb3a7bb97613727a4bbecf65bae47ff301a707b203d4294080bc3cdaa8e",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "complete_nine": true,
+  "delivery": {
+    "all_parts_sent": false,
+    "confirmed_sent_count": 0
+  },
+  "instruction": "全文请求仅原样输出context，保留加粗、换行、全部概要、数字和链接；禁止再次摘要或补充事实。"
+}

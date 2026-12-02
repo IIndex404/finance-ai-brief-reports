@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "Hugging Face Blog",
+  "facts": [
+    "MolmoWeb 2是视觉网页智能体系列，可处理长时程任务。",
+    "发布三种尺寸的模型权重与训练数据。",
+    "模型尺寸从紧凑的4B到最强的27B。",
+    "MolmoWeb 2在与人类相同的网页和控件上操作。",
+    "MolmoWeb 2基于Qwen3.5多模态模型。",
+    "训练先完成两阶段监督训练，再使用强化学习。",
+    "在真实网站上，智能体自行尝试任务，由模型裁判反馈是否成功。",
+    "裁判通过一次调用评估智能体的整个浏览尝试。",
+    "任务成功率从SFT后的64.8%升至RL后的75.3%。",
+    "完美完成率从37.8%升至46.0%。",
+    "27B在Odysseys复杂浏览任务上领先Claude Opus 4.6报告的44.5%。",
+    "27B在WebTailBench-Refusals上拒绝95.5%的有害请求。",
+    "MolmoWebMix 2数据集约含3.4万条浏览轨迹。",
+    "数据覆盖更广泛的公开可访问网站。",
+    "使用GLM-5.3-Flash重新处理原数据生成智能体的任务。",
+    "增加需从多个网站收集并整合信息的任务。",
+    "加入有害请求示例，教智能体何时拒绝行动。",
+    "同时发布数据生成管线、训练代码和评估工具。"
+  ],
+  "retrieved_at": "2026-12-02T16:40:51.437386+00:00",
+  "source_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-03",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. MolmoWeb 2是视觉网页智能体系列，可处理长时程任务。\n2. 发布三种尺寸的模型权重与训练数据。\n3. 模型尺寸从紧凑的4B到最强的27B。\n4. MolmoWeb 2在与人类相同的网页和控件上操作。\n5. MolmoWeb 2基于Qwen3.5多模态模型。\n6. 训练先完成两阶段监督训练，再使用强化学习。\n7. 在真实网站上，智能体自行尝试任务，由模型裁判反馈是否成功。\n8. 裁判通过一次调用评估智能体的整个浏览尝试。\n9. 任务成功率从SFT后的64.8%升至RL后的75.3%。\n10. 完美完成率从37.8%升至46.0%。\n11. 27B在Odysseys复杂浏览任务上领先Claude Opus 4.6报告的44.5%。\n12. 27B在WebTailBench-Refusals上拒绝95.5%的有害请求。\n13. MolmoWebMix 2数据集约含3.4万条浏览轨迹。\n14. 数据覆盖更广泛的公开可访问网站。\n15. 使用GLM-5.3-Flash重新处理原数据生成智能体的任务。\n16. 增加需从多个网站收集并整合信息的任务。\n17. 加入有害请求示例，教智能体何时拒绝行动。\n18. 同时发布数据生成管线、训练代码和评估工具。"
+}

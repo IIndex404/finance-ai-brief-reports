@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-03",
+  "page": 9,
+  "total_pages": 12,
+  "text1": "上完美完成率46.0%，高于Claude Opus 4.6报告的44.5%。\n- **新闻链接：**[Hugging Face Blog](https://hu",
+  "text2": "ggingface.co/blog/allenai/molmoweb2)\n\n### 3. 清华发布ICLWorld基准，评测智能体上下文学习\n- **新闻概要：",
+  "text3": "**12月2日，清华大学研究团队提出在线基准ICLWorld，覆盖数字与物理世界，含30个自建环境、630段示范视频和160个任务，以统一的UIverse接口评",
+  "text4": "测智能体的上下文学习能力。在Claude Opus 5.5、GPT-6 Astra等六个前沿模型上，computer use成功率最高为82%，robot us"
+}

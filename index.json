@@ -1,8 +1,69 @@
 {
   "schema_version": 1,
-  "latest_report_date": "2026-12-02",
-  "latest_sent_date": "2026-12-01",
+  "latest_report_date": "2026-12-03",
+  "latest_sent_date": "2026-12-02",
   "reports": [
+    {
+      "report_date": "2026-12-03",
+      "report_json": "reports/2026-12-03.json",
+      "report_markdown": "reports/2026-12-03.md",
+      "counts": {
+        "market": 3,
+        "industry": 3,
+        "technology": 3
+      },
+      "all_parts_sent": false,
+      "exact_sent_copy": false,
+      "sent_json": null,
+      "headlines": [
+        {
+          "category": "market",
+          "title": "长沙银行招标大模型训推一体平台，限价200万元",
+          "url": "https://www.zszbcg.cn/class3/903444.html"
+        },
+        {
+          "category": "market",
+          "title": "三菱日联金融集团选定AWS为主要AI供应商",
+          "url": "https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock"
+        },
+        {
+          "category": "market",
+          "title": "中国大地财险招标企业智能营销一期，限价50万元",
+          "url": "https://www.gxzbcg.com.cn/gczbxx/684836.html"
+        },
+        {
+          "category": "industry",
+          "title": "nCino三季度AI客户增至268家",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9"
+        },
+        {
+          "category": "industry",
+          "title": "FurtherAI发布保单服务智能体",
+          "url": "https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790"
+        },
+        {
+          "category": "industry",
+          "title": "OceanBase首轮融资有望超40亿元",
+          "url": "https://www.zhgnj.com/content/202612/02/c27357668.html"
+        },
+        {
+          "category": "technology",
+          "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
+          "url": "https://www.qbitai.com/2026/12/514404.html"
+        },
+        {
+          "category": "technology",
+          "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+        },
+        {
+          "category": "technology",
+          "title": "清华发布ICLWorld基准，评测智能体上下文学习",
+          "url": "https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746"
+        }
+      ],
+      "confirmed_sent_events": []
+    },
     {
       "report_date": "2026-12-02",
       "report_json": "reports/2026-12-02.json",
@@ -12,9 +73,9 @@
         "industry": 3,
         "technology": 3
       },
-      "all_parts_sent": false,
-      "exact_sent_copy": false,
-      "sent_json": null,
+      "all_parts_sent": true,
+      "exact_sent_copy": true,
+      "sent_json": "sent/2026-12-02.json",
       "headlines": [
         {
           "category": "market",
@@ -62,7 +123,62 @@
           "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f"
         }
       ],
-      "confirmed_sent_events": []
+      "confirmed_sent_events": [
+        {
+          "part": 1,
+          "category": "market",
+          "title": "平安披露AI日均Token用量增十倍、单Token成本降81%",
+          "url": "https://evidentinsights.com/bankingbrief/how-ping-an-kept-ai-costs-in-check-as-use-grew-tenfold-an-interview-with-wang-xiaohang"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "DeepSeek开源昇腾生产级推理代码DeepInfer",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarxcw7326129.shtml"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "人民银行厦门市分行发布金融支持词元经济三十条",
+          "url": "https://www.financialnews.com.cn/2026-12/01/content_461980.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "联易融推出beedo必辦",
+          "url": "https://www.hkcna.hk/hk/content/s6b0e8bcbe4b0fa9c01ec90ef.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "艾融软件称国有大行股份行AI订单占比超10%",
+          "url": "https://www.laoyaoba.com/n/1149843"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "InfiX发布209B参数MoE基座模型InfiX-V1",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "JetSpec++将投机解码草稿移出关键路径",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "工商银行雄安分行联合国网征信建智能信贷风控应用",
+          "url": "https://www.mpaypass.com.cn/download/202612/01174153.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "Lama AI与Finastra打通AI贷款发放文档",
+          "url": "https://www.tmcnet.com/usubmit/2026/12/01/10488668.htm"
+        }
+      ]
     },
     {
       "report_date": "2026-12-01",

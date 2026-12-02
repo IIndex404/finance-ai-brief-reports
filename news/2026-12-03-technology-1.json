@@ -1,0 +1,30 @@
+{
+  "found": true,
+  "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
+  "url": "https://www.qbitai.com/2026/12/514404.html",
+  "source": "量子位",
+  "facts": [
+    "Ergo采用MoE架构，总参数量1.1万亿，单Token激活参数量550亿，上下文窗口100万Token，最大输出长度128K。",
+    "在DeepSWE、AutomationBench-AA两项测试中，Ergo获参评模型第二名，仅次于Kimi K3.1 Pro。",
+    "在亚马逊披露的7项编程能力测试中，Ergo全部位列参评美国开放权重模型第一。",
+    "Ergo推理速度最高可达2200 Token/s。",
+    "Ergo标准模式每百万Token输入1美元、输出3美元，缓存输入0.03美元。",
+    "下一代Trainium4相较Trainium3，FP4算力达10倍、内存带宽达5倍、内存容量达2倍，预计2027年推出。",
+    "新闻称AI Agent正在成为云计算的超级用户（Superusers）。",
+    "Amazon Bedrock Gateway允许为员工、团队和应用设置AI使用预算，细化可用模型；预算耗尽后可在请求抵达模型前拦截。",
+    "Amazon Bedrock新增Smart Routing，可在同一模型家族内按任务难度动态选择模型。",
+    "亚马逊将DuckDB率先引入Amazon Athena；新引擎查询速度最高为上一代2倍，100GB及以上查询成本最高降50%，可数秒处理数十TB数据。",
+    "AWS Context把企业数据库、文档中的数据及业务术语、规则和数据关系组织成持续更新的上下文图谱。",
+    "在BBVA贷款违约风险评估测试中，接入上下文图谱后准确率升至89%，经业务专家纠正后达97%。",
+    "AWS Greenlight借助自动化推理，将Agent须遵守的规则转化为确定性规则，并在Agent推理循环之外的机制中执行。",
+    "Project C2扫描22个广泛使用的开源数据库及存储系统，找出近800个可稳定复现Bug，部分可致数据丢失或损坏。",
+    "Sam Altman宣布GPT-6 Cyber即日起通过Amazon Bedrock向符合条件客户开放，即将发布的GPT-6.2 Cyber同步上线。"
+  ],
+  "retrieved_at": "2026-12-02T16:40:30.128889+00:00",
+  "source_title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-03",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. Ergo采用MoE架构，总参数量1.1万亿，单Token激活参数量550亿，上下文窗口100万Token，最大输出长度128K。\n2. 在DeepSWE、AutomationBench-AA两项测试中，Ergo获参评模型第二名，仅次于Kimi K3.1 Pro。\n3. 在亚马逊披露的7项编程能力测试中，Ergo全部位列参评美国开放权重模型第一。\n4. Ergo推理速度最高可达2200 Token/s。\n5. Ergo标准模式每百万Token输入1美元、输出3美元，缓存输入0.03美元。\n6. 下一代Trainium4相较Trainium3，FP4算力达10倍、内存带宽达5倍、内存容量达2倍，预计2027年推出。\n7. 新闻称AI Agent正在成为云计算的超级用户（Superusers）。\n8. Amazon Bedrock Gateway允许为员工、团队和应用设置AI使用预算，细化可用模型；预算耗尽后可在请求抵达模型前拦截。\n9. Amazon Bedrock新增Smart Routing，可在同一模型家族内按任务难度动态选择模型。\n10. 亚马逊将DuckDB率先引入Amazon Athena；新引擎查询速度最高为上一代2倍，100GB及以上查询成本最高降50%，可数秒处理数十TB数据。\n11. AWS Context把企业数据库、文档中的数据及业务术语、规则和数据关系组织成持续更新的上下文图谱。\n12. 在BBVA贷款违约风险评估测试中，接入上下文图谱后准确率升至89%，经业务专家纠正后达97%。\n13. AWS Greenlight借助自动化推理，将Agent须遵守的规则转化为确定性规则，并在Agent推理循环之外的机制中执行。\n14. Project C2扫描22个广泛使用的开源数据库及存储系统，找出近800个可稳定复现Bug，部分可致数据丢失或损坏。\n15. Sam Altman宣布GPT-6 Cyber即日起通过Amazon Bedrock向符合条件客户开放，即将发布的GPT-6.2 Cyber同步上线。"
+}
