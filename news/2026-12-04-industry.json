@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-04",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "灵犀科技慧金派对公智能获客落地邮储、华夏银行",
+      "summary": "灵犀科技“慧金派”平台入选2026“人工智能+”产业生态大会“人工智能+”应用案例。该公司称，平台已在邮储银行、华夏银行等全国性商业银行落地运营，其中华夏银行37家总分支行集采、3000余名员工使用，邮储银行青岛分行项目覆盖10家支行、260余个网点、800余名员工。平台融合6600万以上企业数据与40多个银行信贷模型，提供智能圈客、营销报告与贷前风控等功能。",
+      "url": "https://www.sohu.com/a/1109891799_122855693?scm=10008.1479_13-1479_13-68_68.4935001-2009001-5358001.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.26.1796290403247cnichca#comment_area",
+      "source": "Sohu",
+      "company": "灵犀科技",
+      "published_at": "2026-12-03 16:44"
+    },
+    {
+      "category": "industry",
+      "title": "RegEd发布合规智能体平台Eddie",
+      "summary": "RegEd发布自研合规智能体平台Eddie，并预告六项基于Eddie的解决方案将于2027年初推出，涵盖合规问答、报告生成、合规看板、监管规则库、立法与拟议法规跟踪、政策与程序管理。据该公司称，Eddie嵌入其现有产品与客户工作流，可调用监管规则、产品知识以及经授权的机构自有政策、程序与组织数据，并称决策责任仍由人承担。",
+      "url": "https://www.streetinsider.com/Globe+Newswire/RegEd+Announces+Eddie%2C+Its+Proprietary+Agentic+AI+Platform+for+Compliance+and+Producer+Management/27433088.html",
+      "source": "StreetInsider",
+      "company": "RegEd",
+      "published_at": "2026-12-03 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "领雁科技中标城商行防非打非智能工作平台",
+      "summary": "领雁科技中标某华东地区城商行防非打非工作平台建设项目。据该公司介绍，平台覆盖监测预警、线索处置、网格化管理、宣传教育与名单管理五个模块，对接行内反欺诈、反电诈、反洗钱等系统，并接入公安涉诈名单、市场监管异常经营名录与舆情等外部数据，通过受控的大模型服务接口输出辅助研判，形成从风险发现到处置归档的闭环。",
+      "url": "https://www.sohu.com/a/1109785267_514201?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.24.1796279000391O4MxFbM_7746",
+      "source": "Sohu",
+      "company": "领雁科技",
+      "published_at": "2026-12-03 14:22"
+    }
+  ]
+}

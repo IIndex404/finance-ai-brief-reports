@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-04",
+  "page": 8,
+  "total_pages": 13,
+  "text1": "nel_354.block3_32_P7Ovbu_1_fd.24.1796279000391O4MxFbM_7746)\n\n## 三、看技术：大模型、智能体与开源",
+  "text2": "成果\n\n### 1. MiniMax发布M4原生多模态模型并适配国产芯片\n- **新闻概要：**12月3日，MiniMax发布新一代原生多模态大模型M4，总参数",
+  "text3": "2.74万亿、单Token激活660亿参数，支持百万Token上下文。模型采用稀疏注意力MSA2与MFlashKV设计，单Token所需KV容量下降4倍，Pre",
+  "text4": "filling与Decoding吞吐分别提升4.48倍和8倍，并适配华为950DT、平头哥真武M890等国产芯片。\n- **新闻链接：**[IT之家](http"
+}

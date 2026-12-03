@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-03",
+  "report_date": "2026-12-04",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "长沙银行招标大模型训推一体平台，限价200万元",
-      "url": "https://www.zszbcg.cn/class3/903444.html"
+      "title": "印度央行发布AI模型风险管理最终指引",
+      "url": "https://www.moneycontrol.com/news/business/banks/rbi-allows-alternative-validation-of-third-party-models-tightens-safeguards-for-ai-systems-14095373.html?pitchClick=top-business-news&utm_source=budget_2026&utm_medium=desktop_Budget_Page&utm_campaign=Budget_Article_Consumption_Top_Business_News"
     },
     {
       "category": "market",
-      "title": "三菱日联金融集团选定AWS为主要AI供应商",
-      "url": "https://emergent.sh/news/mufg-picks-aws-primary-ai-provider-bedrock"
+      "title": "中银消费金融招标企业级人工智能研发平台",
+      "url": "https://www.zsxtzb.cn/class1/1423911.html"
     },
     {
       "category": "market",
-      "title": "中国大地财险招标企业智能营销一期，限价50万元",
-      "url": "https://www.gxzbcg.com.cn/gczbxx/684836.html"
+      "title": "国开证券146万元采购AI算力设备及智慧办公建设",
+      "url": "https://cg.cdb.com.cn/cmsjieguo/13b73cfb3fe24105a3b44aad5d448e02.html"
     },
     {
       "category": "industry",
-      "title": "nCino三季度AI客户增至268家",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/ncino-ncno-q3-2027-earnings-call-transcript/?source=financialcontent&utm_source=financialcontent&utm_medium=feed&utm_campaign=article&referring_guid=10e00160-de5e-4a78-bea4-4ab864228cb9"
+      "title": "灵犀科技慧金派对公智能获客落地邮储、华夏银行",
+      "url": "https://www.sohu.com/a/1109891799_122855693?scm=10008.1479_13-1479_13-68_68.4935001-2009001-5358001.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.26.1796290403247cnichca#comment_area"
     },
     {
       "category": "industry",
-      "title": "FurtherAI发布保单服务智能体",
-      "url": "https://markets.businessinsider.com/news/stocks/furtherai-launches-policy-servicing-agents-to-protect-insurers-expense-ratios-as-ai-drives-up-servicing-requests-1036816790"
+      "title": "RegEd发布合规智能体平台Eddie",
+      "url": "https://www.streetinsider.com/Globe+Newswire/RegEd+Announces+Eddie%2C+Its+Proprietary+Agentic+AI+Platform+for+Compliance+and+Producer+Management/27433088.html"
     },
     {
       "category": "industry",
-      "title": "OceanBase首轮融资有望超40亿元",
-      "url": "https://www.zhgnj.com/content/202612/02/c27357668.html"
+      "title": "领雁科技中标城商行防非打非智能工作平台",
+      "url": "https://www.sohu.com/a/1109785267_514201?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.24.1796279000391O4MxFbM_7746"
     },
     {
       "category": "technology",
-      "title": "亚马逊云科技发布首个开源模型Ergo，1.1万亿参数",
-      "url": "https://www.qbitai.com/2026/12/514404.html"
+      "title": "MiniMax发布M4原生多模态模型并适配国产芯片",
+      "url": "https://www.ithome.com/1/036/619.htm"
     },
     {
       "category": "technology",
-      "title": "Ai2开源MolmoWeb 2视觉网页智能体，含27B权重",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+      "title": "Ai2开源Molmo 3视觉语言模型，支持3D定位",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
       "category": "technology",
-      "title": "清华发布ICLWorld基准，评测智能体上下文学习",
-      "url": "https://www.sohu.com/a/1109523309_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.1.1796223053005yEehQdV_7746"
+      "title": "DeepSeek发布系统性风险管理政策，设三级开源门槛",
+      "url": "https://www.ithome.com/1/036/622.htm"
     }
   ],
   "confirmed_sent_events": []

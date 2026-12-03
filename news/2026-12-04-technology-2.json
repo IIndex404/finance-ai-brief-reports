@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Ai2开源Molmo 3视觉语言模型，支持3D定位",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "Hugging Face Blog",
+  "facts": [
+    "Molmo 3 是公开模型权重、数据和代码的视觉语言模型系列。",
+    "Molmo 3 是 Beyond the Model 开放研究发布包中的第四个、也是最后一个发布。",
+    "视觉语言模型虽能描述图像，但仍可能难以理解物体有多远等 3D 几何。",
+    "相关应用包括机器人、增强现实和 3D 重建。",
+    "Molmo 3 能估计物体距离并识别表面朝向。",
+    "Molmo 3 能在不同相机视角定位同一点。",
+    "Molmo 3 支持用点、分割掩码或 3D 边界框来定位物体。",
+    "Molmo 3 4B 得 79.9 F1，Gemini 4 Argon 得 64.1。",
+    "Molmo 3 8B 得 83.0，Gemini 4 Argon 得 62.0。",
+    "作为视觉语言动作策略骨干，Molmo 3 4B 在标准机器人操作基准上与同规模 Qwen 相当。",
+    "发布 Molmo 3 4B、8B 及用于训练它们的数据。",
+    "Molmo 3 使用特殊 token 在图像中标识位置。",
+    "Molmo 3 的原生分割不依赖独立分割模型。",
+    "第二阶段训练使用 22.32 百万个唯一训练样本。",
+    "团队构建 11 个新数据集，采用人工标注与合成生成等方法。",
+    "这三个数据集是 DepthPoints、NormPoints 和 MultiViewPoints。",
+    "被接受的表面法线估计相对激光扫描的中位角误差仅 0.79°。",
+    "DoPoints 含 24,000 个物体渲染、来自 552 名标注者的 75,000 个标注点。"
+  ],
+  "retrieved_at": "2026-12-03T17:25:18.134794+00:00",
+  "source_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-04",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. Molmo 3 是公开模型权重、数据和代码的视觉语言模型系列。\n2. Molmo 3 是 Beyond the Model 开放研究发布包中的第四个、也是最后一个发布。\n3. 视觉语言模型虽能描述图像，但仍可能难以理解物体有多远等 3D 几何。\n4. 相关应用包括机器人、增强现实和 3D 重建。\n5. Molmo 3 能估计物体距离并识别表面朝向。\n6. Molmo 3 能在不同相机视角定位同一点。\n7. Molmo 3 支持用点、分割掩码或 3D 边界框来定位物体。\n8. Molmo 3 4B 得 79.9 F1，Gemini 4 Argon 得 64.1。\n9. Molmo 3 8B 得 83.0，Gemini 4 Argon 得 62.0。\n10. 作为视觉语言动作策略骨干，Molmo 3 4B 在标准机器人操作基准上与同规模 Qwen 相当。\n11. 发布 Molmo 3 4B、8B 及用于训练它们的数据。\n12. Molmo 3 使用特殊 token 在图像中标识位置。\n13. Molmo 3 的原生分割不依赖独立分割模型。\n14. 第二阶段训练使用 22.32 百万个唯一训练样本。\n15. 团队构建 11 个新数据集，采用人工标注与合成生成等方法。\n16. 这三个数据集是 DepthPoints、NormPoints 和 MultiViewPoints。\n17. 被接受的表面法线估计相对激光扫描的中位角误差仅 0.79°。\n18. DoPoints 含 24,000 个物体渲染、来自 552 名标注者的 75,000 个标注点。"
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-04",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "MiniMax发布M4原生多模态模型并适配国产芯片",
+      "summary": "MiniMax发布新一代原生多模态大模型M4，总参数2.74万亿、单Token激活660亿参数，支持百万Token上下文。模型采用稀疏注意力MSA2与MFlashKV设计，单Token所需KV容量下降4倍，Prefilling与Decoding吞吐分别提升4.48倍和8倍，并适配华为950DT、平头哥真武M890等国产芯片。",
+      "url": "https://www.ithome.com/1/036/619.htm",
+      "source": "IT之家",
+      "company": "MiniMax",
+      "published_at": "2026-12-03 21:43"
+    },
+    {
+      "category": "technology",
+      "title": "Ai2开源Molmo 3视觉语言模型，支持3D定位",
+      "summary": "艾伦人工智能研究所（Ai2）发布并开源Molmo 3视觉语言模型系列，含4B与8B两个版本，同时开放训练数据与训练代码。模型在单一模型中整合场景几何理解、3D定位以及空间与具身推理，可估计物体距离、表面朝向，并在不同视角定位同一空间点。据其披露，该模型在点深度与法向预测评测中超过Gemini 4 Argon和GPT-6 Astra，在2D与3D多视角指向基准上领先所评测的开源模型。",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Hugging Face Blog",
+      "company": "Ai2",
+      "published_at": "2026-12-03 23:55"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek发布系统性风险管理政策，设三级开源门槛",
+      "summary": "DeepSeek在官网透明度中心发布《DeepSeek AI系统性风险管理政策摘要》，按模型能力设定L1至L3三级风险管理标准及相应发布策略。文件称，模型能力达到或超过当前最强开源权重模型但未达全球前沿水平为L2，发布前须完成红线分析、风险缓解与审批，开源权重还须完成无护栏评测；达到或超过全球前沿水平为L3，除非证明剩余风险与红线间有充分安全裕度，否则不得公开模型权重。",
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "source": "IT之家",
+      "company": "DeepSeek",
+      "published_at": "2026-12-03 21:47"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-04",
+  "category": "market",
+  "count": 3,
+  "events": [
+    {
+      "category": "market",
+      "title": "印度央行发布AI模型风险管理最终指引",
+      "summary": "印度储备银行发布《2026年模型风险管理监管原则最终指引》，要求受监管机构对无法访问内部设计的第三方模型采用基准比较、历史表现评估等替代验证方法，并对生成式AI和可自主执行任务的AI系统增加输出验证、人工监督和可解释性要求。指引还要求董事会批准模型风险管理政策，高级管理层审批高风险模型。",
+      "url": "https://www.moneycontrol.com/news/business/banks/rbi-allows-alternative-validation-of-third-party-models-tightens-safeguards-for-ai-systems-14095373.html?pitchClick=top-business-news&utm_source=budget_2026&utm_medium=desktop_Budget_Page&utm_campaign=Budget_Article_Consumption_Top_Business_News",
+      "source": "Moneycontrol",
+      "company": "印度储备银行",
+      "published_at": "2026-12-03 22:47"
+    },
+    {
+      "category": "market",
+      "title": "中银消费金融招标企业级人工智能研发平台",
+      "summary": "中银消费金融有限公司发布企业级人工智能研发平台项目招标公告，采购1套整体部署、永久授权平台及部署实施服务，要求支持自然语言对话驱动的端到端研发、预置及自定义岗位专家智能体、多专家协同交付、多国产主流大模型接入和企业级管理，部署于公司内网，平台至少100用户永久授权，交付周期不超过30个自然日。",
+      "url": "https://www.zsxtzb.cn/class1/1423911.html",
+      "source": "zsxtzb.cn",
+      "company": "中银消费金融",
+      "published_at": "2026-12-03 00:00"
+    },
+    {
+      "category": "market",
+      "title": "国开证券146万元采购AI算力设备及智慧办公建设",
+      "summary": "国开证券股份有限公司公布通用AI算力设备及智慧办公建设项目成交结果，成交供应商为北京神州新桥科技有限公司，成交金额146万元。项目内容包括采购2台算力一体机及硬件安装、大模型部署调优，以及制度库构建与问答、智能撰写尽调报告、企业知识库和Agent编排平台等软件开发。",
+      "url": "https://cg.cdb.com.cn/cmsjieguo/13b73cfb3fe24105a3b44aad5d448e02.html",
+      "source": "国家开发银行采购网",
+      "company": "国开证券",
+      "published_at": "2026-12-03 00:00"
+    }
+  ]
+}
