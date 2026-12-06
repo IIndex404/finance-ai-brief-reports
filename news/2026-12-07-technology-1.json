@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
+  "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746",
+  "source": "Sohu",
+  "facts": [
+    "12月4日，阿里通义千问开放Qwen4-35B-A3B权重。",
+    "采用Apache 2.0协议，权重在魔搭和Hugging Face同步上线，商用无需申请。",
+    "发布两天后魔搭仓库下载量14,157次，权重包113.6 GB。",
+    "模型为混合专家（MoE）架构，总参数350亿，每次推理实际激活3B，命名沿用Qwen3-30B-A3B规则。",
+    "原生多模态，上下文100万token，每个token仅激活30亿参数的稀疏MoE。",
+    "输入支持文本、图像、视频，输出只有文本。",
+    "默认开启思考，可按xhigh、high、low、off四档调整推理强度。",
+    "官方称量化后单卡可跑；不量化时BF16权重单张H200 141GB可起服务。",
+    "Qwen4代首个开放权重模型，新架构首次从闭源走向开源，尺寸可由普通显卡运行。",
+    "DeepSWE v1.1软件工程得分61.8，高于Qwen3.8-Flash-Next的58.7和Qwen3.8-27B的42.2。",
+    "NL2Repo仓库级代码生成得分51.7，为四家最高。",
+    "HealthBench Professional医疗推理得分47.4，高于Flash-Next的34.8和Inkling2 Mini的45.7。",
+    "AutomationBench-AA任务自动化57.9领先Flash-Next 55.9；VideoIndex视频理解52.9四家第一。",
+    "Terminal Bench 4.1得21.2，低于Flash-Next的24.2。",
+    "FrontierCode-AA 2.0得16.1，低于Flash-Next的27.1。",
+    "国内千问AI平台输入¥0.4/百万token、输出¥2.4/百万token、缓存命中¥0.02；Batch半价输入¥0.2、输出¥1.2。",
+    "海外Qwen Cloud定价为输入$0.06、输出$0.36、缓存$0.003。",
+    "vLLM使用qwen4镜像，单张H200 141GB跑BF16，开MTP投机解码（2个draft token）。"
+  ],
+  "retrieved_at": "2026-12-06T17:23:13.032986+00:00",
+  "source_title": "阿里又开源！本地模型TOP级别了！！",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-07",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. 12月4日，阿里通义千问开放Qwen4-35B-A3B权重。\n2. 采用Apache 2.0协议，权重在魔搭和Hugging Face同步上线，商用无需申请。\n3. 发布两天后魔搭仓库下载量14,157次，权重包113.6 GB。\n4. 模型为混合专家（MoE）架构，总参数350亿，每次推理实际激活3B，命名沿用Qwen3-30B-A3B规则。\n5. 原生多模态，上下文100万token，每个token仅激活30亿参数的稀疏MoE。\n6. 输入支持文本、图像、视频，输出只有文本。\n7. 默认开启思考，可按xhigh、high、low、off四档调整推理强度。\n8. 官方称量化后单卡可跑；不量化时BF16权重单张H200 141GB可起服务。\n9. Qwen4代首个开放权重模型，新架构首次从闭源走向开源，尺寸可由普通显卡运行。\n10. DeepSWE v1.1软件工程得分61.8，高于Qwen3.8-Flash-Next的58.7和Qwen3.8-27B的42.2。\n11. NL2Repo仓库级代码生成得分51.7，为四家最高。\n12. HealthBench Professional医疗推理得分47.4，高于Flash-Next的34.8和Inkling2 Mini的45.7。\n13. AutomationBench-AA任务自动化57.9领先Flash-Next 55.9；VideoIndex视频理解52.9四家第一。\n14. Terminal Bench 4.1得21.2，低于Flash-Next的24.2。\n15. FrontierCode-AA 2.0得16.1，低于Flash-Next的27.1。\n16. 国内千问AI平台输入¥0.4/百万token、输出¥2.4/百万token、缓存命中¥0.02；Batch半价输入¥0.2、输出¥1.2。\n17. 海外Qwen Cloud定价为输入$0.06、输出$0.36、缓存$0.003。\n18. vLLM使用qwen4镜像，单张H200 141GB跑BF16，开MTP投机解码（2个draft token）。"
+}

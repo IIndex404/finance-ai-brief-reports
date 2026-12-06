@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-04",
+  "report_date": "2026-12-07",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "印度央行发布AI模型风险管理最终指引",
-      "url": "https://www.moneycontrol.com/news/business/banks/rbi-allows-alternative-validation-of-third-party-models-tightens-safeguards-for-ai-systems-14095373.html?pitchClick=top-business-news&utm_source=budget_2026&utm_medium=desktop_Budget_Page&utm_campaign=Budget_Article_Consumption_Top_Business_News"
+      "title": "北京银行招标2820万元AI算力服务器",
+      "url": "https://www.gxzbcg.net/class5/367113.html"
     },
     {
       "category": "market",
-      "title": "中银消费金融招标企业级人工智能研发平台",
-      "url": "https://www.zsxtzb.cn/class1/1423911.html"
+      "title": "邮储银行将AI治理纳入董事会，日耗Token超1000亿",
+      "url": "https://www.mpaypass.com.cn/news/202612/04092115.html"
     },
     {
       "category": "market",
-      "title": "国开证券146万元采购AI算力设备及智慧办公建设",
-      "url": "https://cg.cdb.com.cn/cmsjieguo/13b73cfb3fe24105a3b44aad5d448e02.html"
+      "title": "人民银行将稳妥推进AI在金融领域应用",
+      "url": "https://www.163.com/dy/article/LDA2KL6G051496PC.html"
     },
     {
       "category": "industry",
-      "title": "灵犀科技慧金派对公智能获客落地邮储、华夏银行",
-      "url": "https://www.sohu.com/a/1109891799_122855693?scm=10008.1479_13-1479_13-68_68.4935001-2009001-5358001.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.26.1796290403247cnichca#comment_area"
+      "title": "百度搭子中标光大永明人寿AI智能助手项目",
+      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area"
     },
     {
       "category": "industry",
-      "title": "RegEd发布合规智能体平台Eddie",
-      "url": "https://www.streetinsider.com/Globe+Newswire/RegEd+Announces+Eddie%2C+Its+Proprietary+Agentic+AI+Platform+for+Compliance+and+Producer+Management/27433088.html"
+      "title": "Noah与Catena推出代理式金融支付平台",
+      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls"
     },
     {
       "category": "industry",
-      "title": "领雁科技中标城商行防非打非智能工作平台",
-      "url": "https://www.sohu.com/a/1109785267_514201?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.24.1796279000391O4MxFbM_7746"
+      "title": "AiPrise与TaskUs合作自动化KYC与AML",
+      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/"
     },
     {
       "category": "technology",
-      "title": "MiniMax发布M4原生多模态模型并适配国产芯片",
-      "url": "https://www.ithome.com/1/036/619.htm"
+      "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
+      "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746"
     },
     {
       "category": "technology",
-      "title": "Ai2开源Molmo 3视觉语言模型，支持3D定位",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
+      "title": "MSRA开源极简Agent框架Freehand，成本降49%",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
     },
     {
       "category": "technology",
-      "title": "DeepSeek发布系统性风险管理政策，设三级开源门槛",
-      "url": "https://www.ithome.com/1/036/622.htm"
+      "title": "面壁智能开源15B端侧模型，CMO获官方金牌认定",
+      "url": "https://www.qbitai.com/2026/12/515458.html"
     }
   ],
   "confirmed_sent_events": []

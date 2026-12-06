@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-07",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "百度搭子中标光大永明人寿AI智能助手项目",
+      "summary": "百度旗下百度搭子企业版以第一中标候选人身份，中标光大永明人寿AI智能助手办公软件使用许可授权采购项目。该产品以任务为单位组织工作，可调用专业智能体及既有业务系统推进执行，并支持通过智能体接口嵌入企业自有系统。此前百度搭子在中信建投、国家电投数科、通用数科三个项目招标中均位列第一中标候选人。",
+      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area",
+      "source": "Sohu",
+      "company": "百度",
+      "published_at": "2026-12-03"
+    },
+    {
+      "category": "industry",
+      "title": "Noah与Catena推出代理式金融支付平台",
+      "summary": "Noah与Catena联合推出代理式金融平台，AI代理可完成供应商准入、发票处理、供应商付款、跨境薪酬发放及资金结算对账。Catena负责核验代理身份并执行企业设定的权限、支出限额与审批规则，超出规则即暂停转人工。据Noah称，其已在汇款、薪酬、金融科技与银行领域服务超200家客户。",
+      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls",
+      "source": "OneSafe",
+      "company": "Noah",
+      "published_at": "2026-12-03"
+    },
+    {
+      "category": "industry",
+      "title": "AiPrise与TaskUs合作自动化KYC与AML",
+      "summary": "AiPrise与TaskUs达成合作，把AI代理与人工合规复核结合，服务跨境KYC、KYB与AML流程。AiPrise的AI代理负责文件审核、信息抽取、初步核查与证据整理，TaskUs团队接手被标记的高风险个案并套用客户合规政策。双方称该模式面向在多市场运营、需处理企业与个人身份核验的企业客户。",
+      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/",
+      "source": "IBS Intelligence",
+      "company": "AiPrise",
+      "published_at": "2026-12-04 00:00"
+    }
+  ]
+}

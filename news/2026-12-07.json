@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-07",
+  "events": [
+    {
+      "category": "market",
+      "title": "北京银行招标2820万元AI算力服务器",
+      "summary": "北京银行启动2026年第二批AI算力服务器采购公开招标，项目预算最高限价2820万元（含税），资金来源为企业自筹。项目分两标段，超节点算力服务器限价1960万元、算力服务器限价860万元，各选1家中标，交货期为合同签订后30个日历日内，投标截止2026年12月25日。",
+      "url": "https://www.gxzbcg.net/class5/367113.html",
+      "source": "gxzbcg.net",
+      "company": "北京银行",
+      "published_at": "2026-12-04"
+    },
+    {
+      "category": "market",
+      "title": "邮储银行将AI治理纳入董事会，日耗Token超1000亿",
+      "summary": "邮储银行已将AI相关工作纳入董事会战略规划委员会统筹管理，AI风险重大事项纳入高级管理层风险管理委员会统一审议，董事长郑国雨在《中国金融》撰文披露。该行已落地超470项应用场景、建设超120个业务智能体，大模型词元日消耗量超1000亿，较约5个月前日均超百亿大幅增长，远超其年底预期。",
+      "url": "https://www.mpaypass.com.cn/news/202612/04092115.html",
+      "source": "移动支付网",
+      "company": "邮储银行",
+      "published_at": "2026-12-02"
+    },
+    {
+      "category": "market",
+      "title": "人民银行将稳妥推进AI在金融领域应用",
+      "summary": "中国人民银行行长潘功胜在人民银行—国际货币基金组织\"人工智能、货币政策和金融稳定\"高级别会议上表示，人民银行将稳妥推进人工智能在金融领域应用，包括辅助开展货币政策形势分析、金融风险识别和金融监管服务等。他还提出进一步完善人工智能企业融资支持体系，并评估AI对经济增长、货币政策和金融稳定的影响。",
+      "url": "https://www.163.com/dy/article/LDA2KL6G051496PC.html",
+      "source": "网易",
+      "company": "中国人民银行",
+      "published_at": "2026-12-03"
+    },
+    {
+      "category": "industry",
+      "title": "百度搭子中标光大永明人寿AI智能助手项目",
+      "summary": "百度旗下百度搭子企业版以第一中标候选人身份，中标光大永明人寿AI智能助手办公软件使用许可授权采购项目。该产品以任务为单位组织工作，可调用专业智能体及既有业务系统推进执行，并支持通过智能体接口嵌入企业自有系统。此前百度搭子在中信建投、国家电投数科、通用数科三个项目招标中均位列第一中标候选人。",
+      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area",
+      "source": "Sohu",
+      "company": "百度",
+      "published_at": "2026-12-03"
+    },
+    {
+      "category": "industry",
+      "title": "Noah与Catena推出代理式金融支付平台",
+      "summary": "Noah与Catena联合推出代理式金融平台，AI代理可完成供应商准入、发票处理、供应商付款、跨境薪酬发放及资金结算对账。Catena负责核验代理身份并执行企业设定的权限、支出限额与审批规则，超出规则即暂停转人工。据Noah称，其已在汇款、薪酬、金融科技与银行领域服务超200家客户。",
+      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls",
+      "source": "OneSafe",
+      "company": "Noah",
+      "published_at": "2026-12-03"
+    },
+    {
+      "category": "industry",
+      "title": "AiPrise与TaskUs合作自动化KYC与AML",
+      "summary": "AiPrise与TaskUs达成合作，把AI代理与人工合规复核结合，服务跨境KYC、KYB与AML流程。AiPrise的AI代理负责文件审核、信息抽取、初步核查与证据整理，TaskUs团队接手被标记的高风险个案并套用客户合规政策。双方称该模式面向在多市场运营、需处理企业与个人身份核验的企业客户。",
+      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/",
+      "source": "IBS Intelligence",
+      "company": "AiPrise",
+      "published_at": "2026-12-04 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
+      "summary": "阿里通义千问开源Qwen4系列首个开放权重的模型Qwen4-35B-A3B，总参数350亿、每Token仅激活约30亿，原生支持文本、图像、视频输入与100万Token上下文，采用Apache 2.0协议并在魔搭与Hugging Face开放权重，量化后单卡可部署。据官方披露，12项核心基准中10项超过稠密模型Qwen3.8-27B，模型已上架千问AI平台并向开发者开放调用。",
+      "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746",
+      "source": "Sohu",
+      "company": "阿里巴巴",
+      "published_at": "2026-12-04"
+    },
+    {
+      "category": "technology",
+      "title": "MSRA开源极简Agent框架Freehand，成本降49%",
+      "summary": "微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent Harness——Freehand，只保留约200词提示词、一个可自设超时的bash工具、模型可自行编辑的记忆文件和每轮一行的资源仪表盘。",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "company": "微软亚洲研究院",
+      "published_at": "2026-12-06 12:13"
+    },
+    {
+      "category": "technology",
+      "title": "面壁智能开源15B端侧模型，CMO获官方金牌认定",
+      "summary": "面壁智能发布并开源端侧模型MiniCPM5-15B-A2.5B，总参数150亿、每Token激活约25亿，采用稀疏MoE架构，可接入Codex、Claude Code等Agent框架。据官方披露，该模型在CMO中取得123分（满分126分）并获官方金牌认定，IMO自测32分超过29分金牌线，AA-Index位列20B以下模型第一。",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "source": "量子位",
+      "company": "面壁智能",
+      "published_at": "2026-12-04"
+    }
+  ],
+  "sources": [
+    {
+      "title": "北京银行招标2820万元AI算力服务器",
+      "url": "https://www.gxzbcg.net/class5/367113.html"
+    },
+    {
+      "title": "邮储银行将AI治理纳入董事会，日耗Token超1000亿",
+      "url": "https://www.mpaypass.com.cn/news/202612/04092115.html"
+    },
+    {
+      "title": "人民银行将稳妥推进AI在金融领域应用",
+      "url": "https://www.163.com/dy/article/LDA2KL6G051496PC.html"
+    },
+    {
+      "title": "百度搭子中标光大永明人寿AI智能助手项目",
+      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area"
+    },
+    {
+      "title": "Noah与Catena推出代理式金融支付平台",
+      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls"
+    },
+    {
+      "title": "AiPrise与TaskUs合作自动化KYC与AML",
+      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/"
+    },
+    {
+      "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
+      "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746"
+    },
+    {
+      "title": "MSRA开源极简Agent框架Freehand，成本降49%",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    },
+    {
+      "title": "面壁智能开源15B端侧模型，CMO获官方金牌认定",
+      "url": "https://www.qbitai.com/2026/12/515458.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}

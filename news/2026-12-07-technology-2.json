@@ -1,0 +1,32 @@
+{
+  "found": true,
+  "title": "MSRA开源极简Agent框架Freehand，成本降49%",
+  "url": "https://www.qbitai.com/2026/12/515599.html",
+  "source": "量子位",
+  "facts": [
+    "Freehand由微软亚洲研究院（MSRA）牵头，联合西安交通大学、浙江大学、复旦大学团队推出，是一款开源Agent Harness。",
+    "项目已在GitHub以MIT协议开源，并正式上线PyPI。",
+    "Freehand去掉动辄几千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩。",
+    "第一项组件是约200词客观描述性提示词，只说明循环、工具、记忆修改和状态栏含义，不规定具体工作流。",
+    "第二项组件是仅暴露bash(command, timeout_s?)接口，由模型指定超时，默认120秒，可选1至86400秒。",
+    "第三项组件是模型可完全自主编辑的原生记忆文件；每轮完整对话按API消息格式写入transcript.json。",
+    "第四项组件是每轮单行资源仪表盘Meter，框架在每轮末尾追加一行状态数据。",
+    "审计发现的第一类预设是策略指导：用数千词系统提示词固定工作流。",
+    "第二类预设是执行接口：把终端可完成的操作拆成十几个甚至三十多个专用工具，并固定超时和轮询间隔。",
+    "第三类预设是记忆管理：历史只增不减，模型无删改权，上下文到80%或90%阈值才被外部截断或摘要。",
+    "评测在隔离的Docker容器和QEMU/KVM虚拟机中进行，并使用Terminal-Bench 4终端操控基准。",
+    "评测还使用Terminal-Bench Science前沿科学计算和Agents’Last Exam/ALE高难度知识工作基准。",
+    "其余基准为OSWorld 2.1（Ubuntu桌面GUI系统级操控）和AutomationBench（端到端复杂工作流自动化）。",
+    "评测覆盖GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon三个前沿模型。",
+    "前沿模型评测中，Freehand平均得分比Codex、Claude Code、Gemini CLI等官方Harness高5.1%，单任务平均成本降49%。",
+    "换用中低档模型后，官方原厂Harness重新占优。",
+    "后续工作将探究「拐杖」与「牢笼」逆转的能力边界，研究面向极简接口的模型后训练，并把类似原则扩展到多智能体协作。"
+  ],
+  "retrieved_at": "2026-12-06T17:23:39.139591+00:00",
+  "source_title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-07",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. Freehand由微软亚洲研究院（MSRA）牵头，联合西安交通大学、浙江大学、复旦大学团队推出，是一款开源Agent Harness。\n2. 项目已在GitHub以MIT协议开源，并正式上线PyPI。\n3. Freehand去掉动辄几千词的系统提示词、几十个预设专用工具以及固定阈值的自动上下文压缩。\n4. 第一项组件是约200词客观描述性提示词，只说明循环、工具、记忆修改和状态栏含义，不规定具体工作流。\n5. 第二项组件是仅暴露bash(command, timeout_s?)接口，由模型指定超时，默认120秒，可选1至86400秒。\n6. 第三项组件是模型可完全自主编辑的原生记忆文件；每轮完整对话按API消息格式写入transcript.json。\n7. 第四项组件是每轮单行资源仪表盘Meter，框架在每轮末尾追加一行状态数据。\n8. 审计发现的第一类预设是策略指导：用数千词系统提示词固定工作流。\n9. 第二类预设是执行接口：把终端可完成的操作拆成十几个甚至三十多个专用工具，并固定超时和轮询间隔。\n10. 第三类预设是记忆管理：历史只增不减，模型无删改权，上下文到80%或90%阈值才被外部截断或摘要。\n11. 评测在隔离的Docker容器和QEMU/KVM虚拟机中进行，并使用Terminal-Bench 4终端操控基准。\n12. 评测还使用Terminal-Bench Science前沿科学计算和Agents’Last Exam/ALE高难度知识工作基准。\n13. 其余基准为OSWorld 2.1（Ubuntu桌面GUI系统级操控）和AutomationBench（端到端复杂工作流自动化）。\n14. 评测覆盖GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon三个前沿模型。\n15. 前沿模型评测中，Freehand平均得分比Codex、Claude Code、Gemini CLI等官方Harness高5.1%，单任务平均成本降49%。\n16. 换用中低档模型后，官方原厂Harness重新占优。\n17. 后续工作将探究「拐杖」与「牢笼」逆转的能力边界，研究面向极简接口的模型后训练，并把类似原则扩展到多智能体协作。"
+}

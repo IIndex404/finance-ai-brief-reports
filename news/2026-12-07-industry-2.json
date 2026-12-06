@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Noah与Catena推出代理式金融支付平台",
+  "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls",
+  "source": "OneSafe",
+  "facts": [
+    "Noah是总部位于伦敦的稳定币支付基础设施提供商。",
+    "Noah于2026年12月3日与Catena推出代理式金融平台（Agentic Finance Platform）。",
+    "Catena自称是面向AI代理的银行与治理平台。",
+    "Catena核验是哪个代理在行动，并执行各企业的权限设置。",
+    "Catena还执行支出限额、获批交易对手与人工审批。",
+    "平台上的代理可入职供应商、处理发票并标记缺失项、向供应商付款。",
+    "代理可运行跨境薪资并向客户开票。",
+    "指令获授权后，Noah负责兑换、路由并交付付款。",
+    "每项指令都按代理无法覆盖的权限、政策与财务控制检查。",
+    "若事项超出企业规则，付款会停止并由人工决定。",
+    "Catena拟设的Catena Trust Bank于2026年9月18日获OCC初步有条件批准。",
+    "2026年11月5日Mercury Agent Controls：代理可准备付款，但未经人工批准不能发送。",
+    "2026年8月14日Sokin的MCP连接器让AI工具排列付款，客户逐条确认指令。",
+    "J.P. Morgan Kinexys与Hyundai Card概念验证中，AI代理依据签署授权请求GBP兑EUR外汇交易。",
+    "建议清单第1项：先写规则，设单笔与每日限额、获批交易对手，并规定哪些任务总需签核。",
+    "建议清单第2项：检查限额在哪里执行；支付提供商执行的限额无法被提示词绕过。",
+    "建议清单第3项：保留审计轨迹，每项代理行动应可归因到具体代理和授权人。",
+    "建议清单第4项：从低风险工作开始，先做对账与发票检查，再做对外付款。"
+  ],
+  "retrieved_at": "2026-12-06T17:22:45.671528+00:00",
+  "source_title": "AI Agents That Pay Suppliers: Noah and Catena's Controls",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-07",
+  "category": "industry",
+  "number": 2,
+  "evidence_text": "1. Noah是总部位于伦敦的稳定币支付基础设施提供商。\n2. Noah于2026年12月3日与Catena推出代理式金融平台（Agentic Finance Platform）。\n3. Catena自称是面向AI代理的银行与治理平台。\n4. Catena核验是哪个代理在行动，并执行各企业的权限设置。\n5. Catena还执行支出限额、获批交易对手与人工审批。\n6. 平台上的代理可入职供应商、处理发票并标记缺失项、向供应商付款。\n7. 代理可运行跨境薪资并向客户开票。\n8. 指令获授权后，Noah负责兑换、路由并交付付款。\n9. 每项指令都按代理无法覆盖的权限、政策与财务控制检查。\n10. 若事项超出企业规则，付款会停止并由人工决定。\n11. Catena拟设的Catena Trust Bank于2026年9月18日获OCC初步有条件批准。\n12. 2026年11月5日Mercury Agent Controls：代理可准备付款，但未经人工批准不能发送。\n13. 2026年8月14日Sokin的MCP连接器让AI工具排列付款，客户逐条确认指令。\n14. J.P. Morgan Kinexys与Hyundai Card概念验证中，AI代理依据签署授权请求GBP兑EUR外汇交易。\n15. 建议清单第1项：先写规则，设单笔与每日限额、获批交易对手，并规定哪些任务总需签核。\n16. 建议清单第2项：检查限额在哪里执行；支付提供商执行的限额无法被提示词绕过。\n17. 建议清单第3项：保留审计轨迹，每项代理行动应可归因到具体代理和授权人。\n18. 建议清单第4项：从低风险工作开始，先做对账与发票检查，再做对外付款。"
+}
