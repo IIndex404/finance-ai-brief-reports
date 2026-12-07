@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-07",
+  "report_date": "2026-12-08",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "北京银行招标2820万元AI算力服务器",
-      "url": "https://www.gxzbcg.net/class5/367113.html"
+      "title": "渤海银行招标AI知识工程平台鲲鹏服务器采购",
+      "url": "http://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=2798772"
     },
     {
       "category": "market",
-      "title": "邮储银行将AI治理纳入董事会，日耗Token超1000亿",
-      "url": "https://www.mpaypass.com.cn/news/202612/04092115.html"
+      "title": "恒丰银行公示外网AI智能体外部数据服务入围候选人",
+      "url": "http://liaocheng.ygcgfw.com/gggs/001001/001001003/20261207/ca1fe8ef-729a-4825-92bc-719ab9dd31f4.html"
     },
     {
       "category": "market",
-      "title": "人民银行将稳妥推进AI在金融领域应用",
-      "url": "https://www.163.com/dy/article/LDA2KL6G051496PC.html"
+      "title": "中国人寿披露模型工厂与智能体工厂应用规模",
+      "url": "https://rizhao.dzwww.com/caijing/202612/t20261207_18365050.html"
     },
     {
       "category": "industry",
-      "title": "百度搭子中标光大永明人寿AI智能助手项目",
-      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area"
+      "title": "MeridianLink房贷文档AI智能体正式商用",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent"
     },
     {
       "category": "industry",
-      "title": "Noah与Catena推出代理式金融支付平台",
-      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls"
+      "title": "安硕信息称AI产品已在50余家金融机构落地",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md"
     },
     {
       "category": "industry",
-      "title": "AiPrise与TaskUs合作自动化KYC与AML",
-      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/"
+      "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+      "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/"
     },
     {
       "category": "technology",
-      "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
-      "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746"
+      "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+      "url": "https://huggingface.co/papers/2612.07395"
     },
     {
       "category": "technology",
-      "title": "MSRA开源极简Agent框架Freehand，成本降49%",
-      "url": "https://www.qbitai.com/2026/12/515599.html"
+      "title": "上海交大提出纯像素模型，复现Scaling Law与CoT",
+      "url": "http://m.aitntnews.com/newDetail.html?newId=31958"
     },
     {
       "category": "technology",
-      "title": "面壁智能开源15B端侧模型，CMO获官方金牌认定",
-      "url": "https://www.qbitai.com/2026/12/515458.html"
+      "title": "XilberT发布科研数学基准Libra Bench",
+      "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
     }
   ],
   "confirmed_sent_events": []

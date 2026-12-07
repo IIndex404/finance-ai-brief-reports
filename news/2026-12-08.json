@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-08",
+  "events": [
+    {
+      "category": "market",
+      "title": "渤海银行招标AI知识工程平台鲲鹏服务器采购",
+      "summary": "渤海银行启动AI知识工程平台建设等项目鲲鹏服务器采购公开招标，拟采购15台服务器，要求配置鲲鹏处理器、不低于512GB或256GB内存及SSD等，并要求供应商具备国有大行、政策性银行或全国性股份行总行级鲲鹏服务器销售案例。项目还要求所投产品兼容渤海银行数据云平台版本（华为专有云企业版HCS8.5.1）。",
+      "url": "http://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=2798772",
+      "source": "chinabiding.cn",
+      "company": "渤海银行",
+      "published_at": "2026-12-07"
+    },
+    {
+      "category": "market",
+      "title": "恒丰银行公示外网AI智能体外部数据服务入围候选人",
+      "summary": "恒丰银行2026-2027年外网AI智能体工具新增性外部数据服务入围采购项目公示中标候选人，北京百度网讯科技有限公司、腾讯云计算（北京）有限责任公司、北京火山引擎科技有限公司、中电信数智科技有限公司四家入围。项目采用入围采购方式，公示期自公示发出之日起3日。",
+      "url": "http://liaocheng.ygcgfw.com/gggs/001001/001001003/20261207/ca1fe8ef-729a-4825-92bc-719ab9dd31f4.html",
+      "source": "阳光采购服务平台",
+      "company": "恒丰银行",
+      "published_at": "2026-12-07"
+    },
+    {
+      "category": "market",
+      "title": "中国人寿披露模型工厂与智能体工厂应用规模",
+      "summary": "中国人寿在科技体验日暨新闻发布活动上披露，已建设模型工厂、智能体工厂、知识工厂三大能力板块，2026年大模型调用量超7000万次，建成2000多个应用级知识库，累计上线近700个智能体。公司称理赔平均时间压缩至0.35天，数智化赔案占比超75%。",
+      "url": "https://rizhao.dzwww.com/caijing/202612/t20261207_18365050.html",
+      "source": "大众网",
+      "company": "中国人寿",
+      "published_at": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "MeridianLink房贷文档AI智能体正式商用",
+      "summary": "MeridianLink宣布MeridianLink Intelligence Doc Agent for Mortgage全面可用，向所有MeridianLink Mortgage客户开放。该智能体原生嵌入MeridianLink One，自动完成房贷文档的收集、审查、数据提取与例外条件处理，并帮助识别潜在欺诈、支持合规。",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent",
+      "source": "Wedbush Securities",
+      "company": "MeridianLink",
+      "published_at": "2026-12-07 22:00"
+    },
+    {
+      "category": "industry",
+      "title": "安硕信息称AI产品已在50余家金融机构落地",
+      "summary": "安硕信息在投资者互动平台回应称，\"千寻模型\"及\"数智空间站\"系列AI产品已在50余家金融机构落地应用，公司已启动智慧信贷系统、全面风险数智化管理平台两大研发项目。其承建的重庆银行\"重银晓警\"风险智能预警系统与贵州银行\"贵小智\"AI信贷助手项目入选\"2025中国金融行业数字化转型最佳创新应用项目\"。公司2026年8月完成定向增发募资约5.9亿元，主要投向AI金融产品研发。",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md",
+      "source": "新浪财经",
+      "company": "安硕信息",
+      "published_at": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+      "summary": "澳大利亚跨境采购融资商Linkwox与香港供应链服务商Upfirst在香港设立合资公司，Linkwox持控股权，作为双方跨境业务协调与区域开发总部。合资公司拟开发面向亚太的Linkwox TradeOS智能贸易融资平台，初期聚焦建材、模块化建筑及相关设备，衔接中国工厂付款与澳洲项目贷款提款时间差。",
+      "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/",
+      "source": "medianet.com.au",
+      "company": "Linkwox",
+      "published_at": "2026-12-07 09:31"
+    },
+    {
+      "category": "technology",
+      "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+      "summary": "MiniMax提出稀疏注意力MSA2，与GPU硬件约束协同设计：主干采用共享KV的MQA并扩大查询头与头维度，索引分支只用低精度矩阵乘与max归约给块打分，2层前瞻把索引打分与KV加载移出关键路径。据论文，MSA2部署在MiniMax-M4的每一层注意力，单token单层KV缓存较M3减少4倍，FP8预填与解码的稀疏注意力吞吐分别为MSA的4.48倍和8.00倍。",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "source": "HF Daily Papers",
+      "company": "MiniMax",
+      "published_at": "2026-12-07 08:00"
+    },
+    {
+      "category": "technology",
+      "title": "上海交大提出纯像素模型，复现Scaling Law与CoT",
+      "summary": "上海交通大学与上海创智学院团队发表论文Pixel is All You Need，在7.6M至458M参数规模从零训练仅以原始像素为输入输出的Flow-Matching Transformer，不设文本编码器与文本词元通路。据论文，模型复现了幂律Scaling Law、逐帧思维链与强化学习后训练现象，130M模型在应用题任务上经GRPO后准确率由23.7%升至84.6%。",
+      "url": "http://m.aitntnews.com/newDetail.html?newId=31958",
+      "source": "AI TNT",
+      "company": "上海交通大学",
+      "published_at": "2026-12-07 10:25"
+    },
+    {
+      "category": "technology",
+      "title": "XilberT发布科研数学基准Libra Bench",
+      "summary": "XilberT发布数学科研基准Libra Bench，由7所机构的13位学者供题，共100道科研级闭卷开放题，评测海内外12个主流大模型。据甲子光年智库整理的数据，GPT-6.2 Astra解出72题居首，8个国产模型解题率均不超过22%，最高为Kimi K3.1 Pro的22题；各模型Max档平均单题成本从0.057美元到3.66美元。题目解答公开即替换以减少数据污染。",
+      "url": "https://news.qq.com/rain/a/20261207A0CKPC00",
+      "source": "QQ News",
+      "company": "XilberT",
+      "published_at": "2026-12-07 19:32"
+    }
+  ],
+  "sources": [
+    {
+      "title": "渤海银行招标AI知识工程平台鲲鹏服务器采购",
+      "url": "http://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=2798772"
+    },
+    {
+      "title": "恒丰银行公示外网AI智能体外部数据服务入围候选人",
+      "url": "http://liaocheng.ygcgfw.com/gggs/001001/001001003/20261207/ca1fe8ef-729a-4825-92bc-719ab9dd31f4.html"
+    },
+    {
+      "title": "中国人寿披露模型工厂与智能体工厂应用规模",
+      "url": "https://rizhao.dzwww.com/caijing/202612/t20261207_18365050.html"
+    },
+    {
+      "title": "MeridianLink房贷文档AI智能体正式商用",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent"
+    },
+    {
+      "title": "安硕信息称AI产品已在50余家金融机构落地",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md"
+    },
+    {
+      "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+      "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/"
+    },
+    {
+      "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+      "url": "https://huggingface.co/papers/2612.07395"
+    },
+    {
+      "title": "上海交大提出纯像素模型，复现Scaling Law与CoT",
+      "url": "http://m.aitntnews.com/newDetail.html?newId=31958"
+    },
+    {
+      "title": "XilberT发布科研数学基准Libra Bench",
+      "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
+    }
+  ],
+  "confirmed_sent_events": []
+}

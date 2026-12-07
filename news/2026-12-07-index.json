@@ -5,8 +5,8 @@
     "industry": 3,
     "technology": 3
   },
-  "all_parts_sent": false,
-  "exact_sent_copy": false,
+  "all_parts_sent": true,
+  "exact_sent_copy": true,
   "headlines": [
     {
       "category": "market",
@@ -54,5 +54,60 @@
       "url": "https://www.qbitai.com/2026/12/515458.html"
     }
   ],
-  "confirmed_sent_events": []
+  "confirmed_sent_events": [
+    {
+      "part": 1,
+      "category": "market",
+      "title": "人民银行将稳妥推进AI在金融领域应用",
+      "url": "https://www.163.com/dy/article/LDA2KL6G051496PC.html"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "北京银行招标2820万元AI算力服务器",
+      "url": "https://www.gxzbcg.net/class5/367113.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "AiPrise与TaskUs合作自动化KYC与AML",
+      "url": "https://ibsintelligence.com/ibsi-news/aiprise-and-taskus-partner-to-automate-global-kyc-and-aml-processes/"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "邮储银行将AI治理纳入董事会，日耗Token超1000亿",
+      "url": "https://www.mpaypass.com.cn/news/202612/04092115.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "Noah与Catena推出代理式金融支付平台",
+      "url": "https://www.onesafe.io/blog/noah-catena-agentic-finance-platform-ai-agent-payment-controls"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "面壁智能开源15B端侧模型，CMO获官方金牌认定",
+      "url": "https://www.qbitai.com/2026/12/515458.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "MSRA开源极简Agent框架Freehand，成本降49%",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "百度搭子中标光大永明人寿AI智能助手项目",
+      "url": "https://www.sohu.com/a/1110430474_120261671?scm=10008.1479_13-1479_13-68_68.4935001-5354001-5358002.0-1-0-0-0.0&spm=smpc.content-abroad.fd-d.94.1796378911354yxsyJEd#comment_area"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "千问开源Qwen4-35B-A3B，单卡可部署百万上下文",
+      "url": "https://www.sohu.com/a/1111124779_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.10.1796557598940DrCPND3_7746"
+    }
+  ]
 }

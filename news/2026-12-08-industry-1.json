@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "MeridianLink房贷文档AI智能体正式商用",
+  "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent",
+  "source": "Wedbush Securities",
+  "facts": [
+    "MeridianLink宣布MeridianLink® Intelligence Doc Agent for Mortgage正式商用。",
+    "Doc Agent for Mortgage覆盖从文件收集、审查到例外与条件的处理范围。",
+    "Doc Agent帮助借款人更早提供正确信息。",
+    "Doc Agent for Mortgage现向所有MeridianLink Mortgage客户提供。",
+    "早期访问部署中，客户处理约2,000笔贷款和100万页文件。",
+    "早期访问中每笔贷款估计节省90分钟和超过40美元。",
+    "Doc Agent可提升申请数据质量并减少人工干预。",
+    "清单“Doc Agent在现有工作流中的功能”第1项“实时申请人指导”：将技术性条件转化为借款人友好请求，以减少困惑、跟进和条件重写。",
+    "清单“Doc Agent在现有工作流中的功能”第2项“审查提交文件”：预筛上传文件的质量、完整性、时效性和文件类型，以便更早发现问题并聚焦人工复核。",
+    "清单“Doc Agent在现有工作流中的功能”第3项“自动数据提取”：从已接受文件提取关键信息，并与申请数据并列展示；可一键用更新数据覆盖。",
+    "清单“Doc Agent在现有工作流中的功能”第4项“简化申请”：突出差异，使团队更快解决并减少返工。",
+    "Doc Agent旨在支持贷款团队而非替代其判断。",
+    "First State Bank的Marc Reneau（SVP、chief mortgage & consumers lending officer）称，新Doc Agent把文件信息直接拉入贷款申请。",
+    "MeridianLink首席产品与战略官Troy Coggiola称，贷款机构需要嵌入现有系统的智能，而非另一个AI工具。",
+    "Doc Agent for Consumer计划于2027年初推出。",
+    "Doc Agent for Mortgage采用agentic AI，从生成洞见推进到采取行动。"
+  ],
+  "retrieved_at": "2026-12-07T17:21:50.411282+00:00",
+  "source_title": "MeridianLink Raises the Bar for AI-Powered Mortgage Lending with General Availability of Doc Agent",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-08",
+  "category": "industry",
+  "number": 1,
+  "evidence_text": "1. MeridianLink宣布MeridianLink® Intelligence Doc Agent for Mortgage正式商用。\n2. Doc Agent for Mortgage覆盖从文件收集、审查到例外与条件的处理范围。\n3. Doc Agent帮助借款人更早提供正确信息。\n4. Doc Agent for Mortgage现向所有MeridianLink Mortgage客户提供。\n5. 早期访问部署中，客户处理约2,000笔贷款和100万页文件。\n6. 早期访问中每笔贷款估计节省90分钟和超过40美元。\n7. Doc Agent可提升申请数据质量并减少人工干预。\n8. 清单“Doc Agent在现有工作流中的功能”第1项“实时申请人指导”：将技术性条件转化为借款人友好请求，以减少困惑、跟进和条件重写。\n9. 清单“Doc Agent在现有工作流中的功能”第2项“审查提交文件”：预筛上传文件的质量、完整性、时效性和文件类型，以便更早发现问题并聚焦人工复核。\n10. 清单“Doc Agent在现有工作流中的功能”第3项“自动数据提取”：从已接受文件提取关键信息，并与申请数据并列展示；可一键用更新数据覆盖。\n11. 清单“Doc Agent在现有工作流中的功能”第4项“简化申请”：突出差异，使团队更快解决并减少返工。\n12. Doc Agent旨在支持贷款团队而非替代其判断。\n13. First State Bank的Marc Reneau（SVP、chief mortgage & consumers lending officer）称，新Doc Agent把文件信息直接拉入贷款申请。\n14. MeridianLink首席产品与战略官Troy Coggiola称，贷款机构需要嵌入现有系统的智能，而非另一个AI工具。\n15. Doc Agent for Consumer计划于2027年初推出。\n16. Doc Agent for Mortgage采用agentic AI，从生成洞见推进到采取行动。"
+}

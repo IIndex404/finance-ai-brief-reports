@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-08",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "MeridianLink房贷文档AI智能体正式商用",
+      "summary": "MeridianLink宣布MeridianLink Intelligence Doc Agent for Mortgage全面可用，向所有MeridianLink Mortgage客户开放。该智能体原生嵌入MeridianLink One，自动完成房贷文档的收集、审查、数据提取与例外条件处理，并帮助识别潜在欺诈、支持合规。",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent",
+      "source": "Wedbush Securities",
+      "company": "MeridianLink",
+      "published_at": "2026-12-07 22:00"
+    },
+    {
+      "category": "industry",
+      "title": "安硕信息称AI产品已在50余家金融机构落地",
+      "summary": "安硕信息在投资者互动平台回应称，\"千寻模型\"及\"数智空间站\"系列AI产品已在50余家金融机构落地应用，公司已启动智慧信贷系统、全面风险数智化管理平台两大研发项目。其承建的重庆银行\"重银晓警\"风险智能预警系统与贵州银行\"贵小智\"AI信贷助手项目入选\"2025中国金融行业数字化转型最佳创新应用项目\"。公司2026年8月完成定向增发募资约5.9亿元，主要投向AI金融产品研发。",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md",
+      "source": "新浪财经",
+      "company": "安硕信息",
+      "published_at": "2026-12-07"
+    },
+    {
+      "category": "industry",
+      "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+      "summary": "澳大利亚跨境采购融资商Linkwox与香港供应链服务商Upfirst在香港设立合资公司，Linkwox持控股权，作为双方跨境业务协调与区域开发总部。合资公司拟开发面向亚太的Linkwox TradeOS智能贸易融资平台，初期聚焦建材、模块化建筑及相关设备，衔接中国工厂付款与澳洲项目贷款提款时间差。",
+      "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/",
+      "source": "medianet.com.au",
+      "company": "Linkwox",
+      "published_at": "2026-12-07 09:31"
+    }
+  ]
+}

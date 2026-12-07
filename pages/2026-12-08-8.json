@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-08",
+  "page": 8,
+  "total_pages": 11,
+  "text1": "4倍，FP8预填与解码的稀疏注意力吞吐分别为MSA的4.48倍和8.00倍。\n- **新闻链接：**[HF Daily Papers](https://hugg",
+  "text2": "ingface.co/papers/2612.07395)\n\n### 2. 上海交大提出纯像素模型，复现Scaling Law与CoT\n- **新闻概要：**1",
+  "text3": "2月7日，上海交通大学与上海创智学院团队发表论文Pixel is All You Need，在7.6M至458M参数规模从零训练仅以原始像素为输入输出的Flow",
+  "text4": "-Matching Transformer，不设文本编码器与文本词元通路。据论文，模型复现了幂律Scaling Law、逐帧思维链与强化学习后训练现象，130M"
+}

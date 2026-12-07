@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+  "url": "https://huggingface.co/papers/2612.07395",
+  "source": "HF Daily Papers",
+  "facts": [
+    "MSA2与硬件约束协同设计。",
+    "稀疏注意力限制每个query需要关注的token数量。",
+    "降低理论FLOPs不会自动转化。",
+    "Main Branch采用共享KV的MQA，并扩展query头数和头维度。",
+    "该结构提升算术强度，并摊薄softmax指数运算成本。",
+    "该结构支持细粒度block选择。",
+    "Index Branch用多头logits上的简单最大值给block打分。",
+    "Index Branch打分仅使用低精度矩阵乘法和max reduction。",
+    "Index Branch用可学习的softmax pooling压缩key。",
+    "2层lookahead把更早的hidden state输入每个indexer。",
+    "该lookahead将index打分与KV加载移出关键路径。",
+    "decoding阶段可进行完整KV-cache offloading。",
+    "系统侧为稀疏注意力、Top-k选择与KL loss开发高效kernel。",
+    "MagiSparse平衡因果负载，并重叠mask感知的分层KV通信。",
+    "MSA2部署在MiniMax-M4的每一层attention中。",
+    "相比MiniMax-M3，MSA2将每token每层KV cache降低4倍。",
+    "MSA2的稀疏注意力TFLOP/s达到MSA的4.48倍和8.00倍。",
+    "上述TFLOP/s比较对应FP8 prefill与decoding场景。"
+  ],
+  "retrieved_at": "2026-12-07T17:22:31.038142+00:00",
+  "source_title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-08",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. MSA2与硬件约束协同设计。\n2. 稀疏注意力限制每个query需要关注的token数量。\n3. 降低理论FLOPs不会自动转化。\n4. Main Branch采用共享KV的MQA，并扩展query头数和头维度。\n5. 该结构提升算术强度，并摊薄softmax指数运算成本。\n6. 该结构支持细粒度block选择。\n7. Index Branch用多头logits上的简单最大值给block打分。\n8. Index Branch打分仅使用低精度矩阵乘法和max reduction。\n9. Index Branch用可学习的softmax pooling压缩key。\n10. 2层lookahead把更早的hidden state输入每个indexer。\n11. 该lookahead将index打分与KV加载移出关键路径。\n12. decoding阶段可进行完整KV-cache offloading。\n13. 系统侧为稀疏注意力、Top-k选择与KL loss开发高效kernel。\n14. MagiSparse平衡因果负载，并重叠mask感知的分层KV通信。\n15. MSA2部署在MiniMax-M4的每一层attention中。\n16. 相比MiniMax-M3，MSA2将每token每层KV cache降低4倍。\n17. MSA2的稀疏注意力TFLOP/s达到MSA的4.48倍和8.00倍。\n18. 上述TFLOP/s比较对应FP8 prefill与decoding场景。"
+}
