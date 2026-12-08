@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "vLLM发布v0.35.0，GLM-5.3吞吐提升27%",
+  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+  "source": "GitHub · vllm-project/vllm",
+  "facts": [
+    "v0.35.0包含1709次提交，来自571位贡献者，其中193位是新贡献者。",
+    "Kimi K3.1 Pro现可在NVIDIA Blackwell和AMD MI355X上完整端到端服务。",
+    "Tencent HY4与HY4 Flash支持多模态及DFly投机解码。",
+    "Thinking Machines Inkling 2 Small为594B总参数、17B激活的MoE，支持最高1M上下文和DSpark。",
+    "NVIDIA Nemotron Shortcut支持文本、MTP草稿头以及图像和视频输入。",
+    "新增模型包括Liquid AI LFM3-Omni和MiniCPM5-15B-A2.5B；后者支持XML工具调用解析。",
+    "发布说明列出Python 3.14、CUDA 13.2和ROCm 10.1。",
+    "发布镜像默认从Python 3.12迁移到Python 3.14。",
+    "默认CUDA构建从CUDA 13.0升至13.2.1，并搭配FlashInfer 0.7.6.post1。",
+    "ROCm升级至10.1，搭配AITER v0.1.30.post2和MORI v1.2.4。",
+    "GLM-5.3-Flash在GB300上默认启用latency_specialized专用解码，端到端吞吐提升27.0%。",
+    "GLM-5.3-Flash跳过未使用的MTP post-attention行，端到端吞吐提升4.2%。",
+    "GLM-5.3-Flash在Hopper上融合all-reduce、mHC和RMSNorm，端到端吞吐提升8.7%。",
+    "MiniMax-M3.1-Flash在GB300上使用CuTe DSL专用解码，并发1时解码步快32%至33%。",
+    "Qwen4Exp的Blackwell FP8 QSA实现2.63倍decode/verify、1.37至1.42倍prefill，中位TPOT降低4.4%。",
+    "AMD ROCm上，DeepSeek-V4.1-Flash TP8 monokernel在gfx942上并发1解码快2.16倍、并发4快1.71倍（8x MI300X）。",
+    "引擎核心新增DSpine投机解码和anchor-first DFlash/DFlash2。",
+    "Rust前端为DeepSeek DSML和Kimi K3提供增量流式工具调用参数。"
+  ],
+  "retrieved_at": "2026-12-08T17:22:42.211221+00:00",
+  "source_title": "Release v0.35.0 · vllm-project/vllm",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-09",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. v0.35.0包含1709次提交，来自571位贡献者，其中193位是新贡献者。\n2. Kimi K3.1 Pro现可在NVIDIA Blackwell和AMD MI355X上完整端到端服务。\n3. Tencent HY4与HY4 Flash支持多模态及DFly投机解码。\n4. Thinking Machines Inkling 2 Small为594B总参数、17B激活的MoE，支持最高1M上下文和DSpark。\n5. NVIDIA Nemotron Shortcut支持文本、MTP草稿头以及图像和视频输入。\n6. 新增模型包括Liquid AI LFM3-Omni和MiniCPM5-15B-A2.5B；后者支持XML工具调用解析。\n7. 发布说明列出Python 3.14、CUDA 13.2和ROCm 10.1。\n8. 发布镜像默认从Python 3.12迁移到Python 3.14。\n9. 默认CUDA构建从CUDA 13.0升至13.2.1，并搭配FlashInfer 0.7.6.post1。\n10. ROCm升级至10.1，搭配AITER v0.1.30.post2和MORI v1.2.4。\n11. GLM-5.3-Flash在GB300上默认启用latency_specialized专用解码，端到端吞吐提升27.0%。\n12. GLM-5.3-Flash跳过未使用的MTP post-attention行，端到端吞吐提升4.2%。\n13. GLM-5.3-Flash在Hopper上融合all-reduce、mHC和RMSNorm，端到端吞吐提升8.7%。\n14. MiniMax-M3.1-Flash在GB300上使用CuTe DSL专用解码，并发1时解码步快32%至33%。\n15. Qwen4Exp的Blackwell FP8 QSA实现2.63倍decode/verify、1.37至1.42倍prefill，中位TPOT降低4.4%。\n16. AMD ROCm上，DeepSeek-V4.1-Flash TP8 monokernel在gfx942上并发1解码快2.16倍、并发4快1.71倍（8x MI300X）。\n17. 引擎核心新增DSpine投机解码和anchor-first DFlash/DFlash2。\n18. Rust前端为DeepSeek DSML和Kimi K3提供增量流式工具调用参数。"
+}

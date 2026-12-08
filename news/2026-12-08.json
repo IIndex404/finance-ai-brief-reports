@@ -121,5 +121,60 @@
       "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
     }
   ],
-  "confirmed_sent_events": []
+  "confirmed_sent_events": [
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "上海交大提出纯像素模型，复现Scaling Law与CoT",
+      "url": "http://m.aitntnews.com/newDetail.html?newId=31958"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "渤海银行招标AI知识工程平台鲲鹏服务器采购",
+      "url": "http://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=2798772"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "安硕信息称AI产品已在50余家金融机构落地",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+      "url": "https://huggingface.co/papers/2612.07395"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "MeridianLink房贷文档AI智能体正式商用",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "恒丰银行公示外网AI智能体外部数据服务入围候选人",
+      "url": "http://liaocheng.ygcgfw.com/gggs/001001/001001003/20261207/ca1fe8ef-729a-4825-92bc-719ab9dd31f4.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "XilberT发布科研数学基准Libra Bench",
+      "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+      "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "中国人寿披露模型工厂与智能体工厂应用规模",
+      "url": "https://rizhao.dzwww.com/caijing/202612/t20261207_18365050.html"
+    }
+  ]
 }

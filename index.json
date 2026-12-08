@@ -1,8 +1,69 @@
 {
   "schema_version": 1,
-  "latest_report_date": "2026-12-08",
-  "latest_sent_date": "2026-12-07",
+  "latest_report_date": "2026-12-09",
+  "latest_sent_date": "2026-12-08",
   "reports": [
+    {
+      "report_date": "2026-12-09",
+      "report_json": "reports/2026-12-09.json",
+      "report_markdown": "reports/2026-12-09.md",
+      "counts": {
+        "market": 3,
+        "industry": 3,
+        "technology": 3
+      },
+      "all_parts_sent": false,
+      "exact_sent_copy": false,
+      "sent_json": null,
+      "headlines": [
+        {
+          "category": "market",
+          "title": "平安银行三项成果获2025年度金融科技发展奖",
+          "url": "http://rss.jingjiribao.cn/static/detail.jsp?id=704101"
+        },
+        {
+          "category": "market",
+          "title": "人民银行征信中心260万元招标AI开发管理平台",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261208_27837105.htm"
+        },
+        {
+          "category": "market",
+          "title": "建行内蒙古分行AI巡检将网点覆盖率提至100%",
+          "url": "http://www.ckxb.cn/caijing/20261208/49341.html"
+        },
+        {
+          "category": "industry",
+          "title": "Obin完成3500万美元融资，扩展银行智能体平台",
+          "url": "https://www.tmcnet.com/usubmit/2026/12/08/10492658.htm"
+        },
+        {
+          "category": "industry",
+          "title": "摩尔线程E300算力支撑某农商行58网点AI部署",
+          "url": "https://www.nxrte.com/zixun/73775.html"
+        },
+        {
+          "category": "industry",
+          "title": "Reflexivity获LSEG领投5200万美元C轮",
+          "url": "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/?utm_source=rss&utm_medium=rss&utm_campaign=reflexivity-raises-52m-series-c-led-by-lseg"
+        },
+        {
+          "category": "technology",
+          "title": "vLLM发布v0.35.0，GLM-5.3吞吐提升27%",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        },
+        {
+          "category": "technology",
+          "title": "蚂蚁百灵开源560B多模态模型Ling-3.2-flash",
+          "url": "https://www.sohu.com/a/1112069563_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.7.1796735281768PKSUNTw_7746"
+        },
+        {
+          "category": "technology",
+          "title": "谷歌发布Nano Banana 3，支持图层拆分",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        }
+      ],
+      "confirmed_sent_events": []
+    },
     {
       "report_date": "2026-12-08",
       "report_json": "reports/2026-12-08.json",
@@ -12,9 +73,9 @@
         "industry": 3,
         "technology": 3
       },
-      "all_parts_sent": false,
-      "exact_sent_copy": false,
-      "sent_json": null,
+      "all_parts_sent": true,
+      "exact_sent_copy": true,
+      "sent_json": "sent/2026-12-08.json",
       "headlines": [
         {
           "category": "market",
@@ -62,7 +123,62 @@
           "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
         }
       ],
-      "confirmed_sent_events": []
+      "confirmed_sent_events": [
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "上海交大提出纯像素模型，复现Scaling Law与CoT",
+          "url": "http://m.aitntnews.com/newDetail.html?newId=31958"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "渤海银行招标AI知识工程平台鲲鹏服务器采购",
+          "url": "http://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=2798772"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "安硕信息称AI产品已在50余家金融机构落地",
+          "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcimun3326081.shtml.md"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "MiniMax提出MSA2稀疏注意力，KV缓存降4倍",
+          "url": "https://huggingface.co/papers/2612.07395"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "MeridianLink房贷文档AI智能体正式商用",
+          "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-7-meridianlink-raises-the-bar-for-ai-powered-mortgage-lending-with-general-availability-of-doc-agent"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "恒丰银行公示外网AI智能体外部数据服务入围候选人",
+          "url": "http://liaocheng.ygcgfw.com/gggs/001001/001001003/20261207/ca1fe8ef-729a-4825-92bc-719ab9dd31f4.html"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "XilberT发布科研数学基准Libra Bench",
+          "url": "https://news.qq.com/rain/a/20261207A0CKPC00"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "Linkwox与Upfirst设港合资建AI贸易融资平台",
+          "url": "https://newshub.medianet.com.au/2026/12/linkwoxs-hong-kong-jv-supports-development-of-ai-trade-finance-system-tradeos/185628/"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "中国人寿披露模型工厂与智能体工厂应用规模",
+          "url": "https://rizhao.dzwww.com/caijing/202612/t20261207_18365050.html"
+        }
+      ]
     },
     {
       "report_date": "2026-12-07",

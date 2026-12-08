@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-09",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "vLLM发布v0.35.0，GLM-5.3吞吐提升27%",
+      "summary": "vLLM发布v0.35.0，包含来自571名贡献者的1709次提交，新增Kimi K3.1 Pro、腾讯HY4、Inkling 2 Small等模型支持。版本默认升级至Python 3.14、CUDA 13.2.1与ROCm 10.1；据发布说明，GLM-5.3-Flash在GB300上默认启用延迟特化配置，端到端吞吐提升27.0%。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "source": "GitHub · vllm-project/vllm",
+      "company": "vLLM",
+      "published_at": "2026-12-08 19:07"
+    },
+    {
+      "category": "technology",
+      "title": "蚂蚁百灵开源560B多模态模型Ling-3.2-flash",
+      "summary": "蚂蚁百灵开源原生多模态模型Ling-3.2-flash，总参数560B、单Token激活25B，支持1M原生长上下文。据百灵披露，该模型在Artificial Analysis智能指数获33分，DeepSWE任务解决率72.1%；已在Hugging Face与魔搭社区开源，并获vLLM、SGLang Day-0适配。",
+      "url": "https://www.sohu.com/a/1112069563_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.7.1796735281768PKSUNTw_7746",
+      "source": "Sohu",
+      "company": "蚂蚁百灵",
+      "published_at": "2026-12-08 21:07"
+    },
+    {
+      "category": "technology",
+      "title": "谷歌发布Nano Banana 3，支持图层拆分",
+      "summary": "谷歌发布图像模型Nano Banana 3，可通过点击或提示分离图像中的物体、文字与背景，支持图层拆分、透明背景、按十六进制色值改色和SVG可编辑文字输出。该模型支持最高8K放大，并内置SynthID水印与C2PA内容凭证。",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind Blog",
+      "company": "谷歌DeepMind",
+      "published_at": "2026-12-08 22:20"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-09",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "平安银行三项成果获2025年度金融科技发展奖",
+      "url": "http://rss.jingjiribao.cn/static/detail.jsp?id=704101"
+    },
+    {
+      "category": "market",
+      "title": "人民银行征信中心260万元招标AI开发管理平台",
+      "url": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261208_27837105.htm"
+    },
+    {
+      "category": "market",
+      "title": "建行内蒙古分行AI巡检将网点覆盖率提至100%",
+      "url": "http://www.ckxb.cn/caijing/20261208/49341.html"
+    },
+    {
+      "category": "industry",
+      "title": "Obin完成3500万美元融资，扩展银行智能体平台",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/08/10492658.htm"
+    },
+    {
+      "category": "industry",
+      "title": "摩尔线程E300算力支撑某农商行58网点AI部署",
+      "url": "https://www.nxrte.com/zixun/73775.html"
+    },
+    {
+      "category": "industry",
+      "title": "Reflexivity获LSEG领投5200万美元C轮",
+      "url": "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/?utm_source=rss&utm_medium=rss&utm_campaign=reflexivity-raises-52m-series-c-led-by-lseg"
+    },
+    {
+      "category": "technology",
+      "title": "vLLM发布v0.35.0，GLM-5.3吞吐提升27%",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
+      "category": "technology",
+      "title": "蚂蚁百灵开源560B多模态模型Ling-3.2-flash",
+      "url": "https://www.sohu.com/a/1112069563_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.7.1796735281768PKSUNTw_7746"
+    },
+    {
+      "category": "technology",
+      "title": "谷歌发布Nano Banana 3，支持图层拆分",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    }
+  ],
+  "confirmed_sent_events": []
+}
