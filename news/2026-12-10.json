@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-10",
+  "events": [
+    {
+      "category": "market",
+      "title": "上海农商银行954万元招标AI算力服务",
+      "summary": "上海农商银行启动AI算力服务采购（第二次）公开招标，最高投标限价954万元（含税），用于补充生产环境GPU算力资源池、支撑大模型应用场景建设。采购分两个品目：一是NPU AI芯片单机8卡、单卡FP16算力不低于370 TFLOPS，不超过18套；二是通用GPU AI芯片单机16卡、单卡FP16算力不低于120 TFLOPS，不超过6套，服务期一年。",
+      "url": "https://pms2g.shrcb.com/cms/cmscaigougg/7a9bcfdf90954e808909b16fd7cdc247.html",
+      "source": "上海农商银行",
+      "company": "上海农商银行",
+      "published_at": "2026-12-09"
+    },
+    {
+      "category": "market",
+      "title": "大连银行270万元招标大模型赋能信贷智能化",
+      "summary": "大连银行就大模型赋能信贷智能化项目公开招标，资金来源为自筹资金270万元，项目位于辽宁省大连市。招标要求投标人自2024年1月1日至今至少有一个合同名称或内容同时包含“信贷”和“大模型”“智能体”“AI”之一的大模型实施案例，招标文件获取时间为2026年12月8日至15日。",
+      "url": "https://www.gxzbcg.net/class3/376872.html",
+      "source": "gxzbcg.net",
+      "company": "大连银行",
+      "published_at": "2026-12-09 00:00"
+    },
+    {
+      "category": "market",
+      "title": "广发基金两AI项目获人民银行金融科技发展奖",
+      "summary": "广发基金申报的“数智驱动买方投顾全流程服务平台”和“基于多智能体协作的债券ETF一体化运作平台”两项目获2025年度中国人民银行金融科技发展奖三等奖。据披露，广发基金已累计孵化超1500个智能体，平台已有800余名开发者、其中七成来自非IT部门，研发团队整体效能提升40%—50%。",
+      "url": "http://fund.10jqka.com.cn/20261209/c682694870.shtml",
+      "source": "同花顺基金",
+      "company": "广发基金",
+      "published_at": "2026-12-09 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "神州信息定增回复披露AI智能体511万元在手订单",
+      "summary": "神州信息披露定增问询函修订回复，拟募资不超过10亿元，其中金融数智赋能平台及解决方案项目投资3.37亿元，建设银行企业级知识中台、金融行业智能化软件工程平台及营销、财富营销、客户经营等场景应用Agent。据披露，场景应用Agent类产品已实现511.15万元在手订单，另有合计约2830万元意向客户储备，覆盖国有大行、股份制银行、城商行等多类金融机构。",
+      "url": "https://www.toutiao.com/article/7717266681332105737/?wid=1796816318075",
+      "source": "今日头条",
+      "company": "神州信息",
+      "published_at": "2026-12-09 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "蚂蚁数科4340万元中标福建星云模型技术支撑项目",
+      "summary": "蚂蚁数科旗下蚂蚁区块链科技（上海）有限公司以4340万元中标福建省星云大数据应用服务有限公司的模型技术支撑服务项目，同场竞标的还有科大讯飞、中移系统集成、浩鲸云和佳都科技。项目将搭建集算力、模型、数据、应用开发于一体的AI技术开发共性支撑能力，需在2027年3月30日前完成5个垂直模型训练。据公告，其此前完成宁波银行大模型一期、新华人寿AI理赔系统等项目。",
+      "url": "https://www.163.com/dy/article/LDO3TBQ2051180F7.html",
+      "source": "网易",
+      "company": "蚂蚁数科",
+      "published_at": "2026-12-08"
+    },
+    {
+      "category": "industry",
+      "title": "宇信科技发布「点睛」系列产品面向中小银行财富管理",
+      "summary": "宇信科技发布面向银行零售客户经营的「点睛」系列产品，包括「点睛·智营」和「点睛·智策」，围绕客户经营与队伍产能两条主线提供数字化经营工具。据公司披露，其与招平数科共同走访多家城商行、农商行零售条线，发现部分银行在客户分层与经营动作衔接、总行目标向网点传导、客户经理专业服务能力与培训成果转化等方面存在不足，并称系列产品聚焦财富管理转型中的八项经营问题。",
+      "url": "https://3g.cnfol.com/hy_stock/hangyejingcui/20261209/32442592.shtml",
+      "source": "中金在线",
+      "company": "宇信科技",
+      "published_at": "2026-12-09"
+    },
+    {
+      "category": "technology",
+      "title": "小米公开MiMiMo：7000亿模型参数仅增0.74%",
+      "summary": "小米MiMo大模型负责人罗福莉公开即将用于MiMo-V3的MiMiMo技术，相关论文已发布于arXiv。该技术基于HySparse2架构，把约7000亿参数MoE模型的第2至23层循环执行两次，两次仅共享路由专家，参数量仅增0.74%。据论文数据，三个智能体任务基准通过率提高8.5至20.9个百分点，任务Token数减少11%至36%。",
+      "url": "https://www.ithome.com/1/039/535.htm",
+      "source": "IT之家",
+      "company": "小米",
+      "published_at": "2026-12-09 22:45"
+    },
+    {
+      "category": "technology",
+      "title": "MiniMax开源Code智能体框架，单任务成本降55%",
+      "summary": "MiniMax发布智能体工具MiniMax Code的技术报告，并以MIT协议开源核心代码。据MiniMax公布的测试，使用同一底层模型完成230项任务时，MiniMax Code得分57.59%，与Claude Code的58.18%相差0.59个百分点，但单任务Token消耗低57.1%、加权成本低55.1%。其通过压缩历史记录、按需加载工具说明和合并多步操作减少请求次数。",
+      "url": "https://tech.ifeng.com/c/8yhviqQcLa1",
+      "source": "凤凰网科技",
+      "company": "MiniMax",
+      "published_at": "2026-12-09 08:15"
+    },
+    {
+      "category": "technology",
+      "title": "Meta发布Muse Ember 1.1小模型，编程反超自家旗舰",
+      "summary": "Meta发布Muse家族最小多模态模型Muse Ember 1.1，支持图文音视频输入与100万Token上下文、单次最高512K输出。据官方公布，在Python转Rust重构实测中单个Ember 1.1全部通过测试、花费0.24美元，较上代组团方案降96%；Artificial Analysis综合智能分由36.1升至40.8，编程Agent榜46分高于自家旗舰Muse Wonder的44分。",
+      "url": "https://finance.sina.cn/2026-12-09/detail-inkcnwnw2495224.d.html?vt=4",
+      "source": "新浪财经",
+      "company": "Meta",
+      "published_at": "2026-12-09 10:11"
+    }
+  ],
+  "sources": [
+    {
+      "title": "上海农商银行954万元招标AI算力服务",
+      "url": "https://pms2g.shrcb.com/cms/cmscaigougg/7a9bcfdf90954e808909b16fd7cdc247.html"
+    },
+    {
+      "title": "大连银行270万元招标大模型赋能信贷智能化",
+      "url": "https://www.gxzbcg.net/class3/376872.html"
+    },
+    {
+      "title": "广发基金两AI项目获人民银行金融科技发展奖",
+      "url": "http://fund.10jqka.com.cn/20261209/c682694870.shtml"
+    },
+    {
+      "title": "神州信息定增回复披露AI智能体511万元在手订单",
+      "url": "https://www.toutiao.com/article/7717266681332105737/?wid=1796816318075"
+    },
+    {
+      "title": "蚂蚁数科4340万元中标福建星云模型技术支撑项目",
+      "url": "https://www.163.com/dy/article/LDO3TBQ2051180F7.html"
+    },
+    {
+      "title": "宇信科技发布「点睛」系列产品面向中小银行财富管理",
+      "url": "https://3g.cnfol.com/hy_stock/hangyejingcui/20261209/32442592.shtml"
+    },
+    {
+      "title": "小米公开MiMiMo：7000亿模型参数仅增0.74%",
+      "url": "https://www.ithome.com/1/039/535.htm"
+    },
+    {
+      "title": "MiniMax开源Code智能体框架，单任务成本降55%",
+      "url": "https://tech.ifeng.com/c/8yhviqQcLa1"
+    },
+    {
+      "title": "Meta发布Muse Ember 1.1小模型，编程反超自家旗舰",
+      "url": "https://finance.sina.cn/2026-12-09/detail-inkcnwnw2495224.d.html?vt=4"
+    }
+  ],
+  "confirmed_sent_events": []
+}
