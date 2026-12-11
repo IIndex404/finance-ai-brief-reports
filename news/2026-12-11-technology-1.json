@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Ai2与谷歌云用TPU训练下一代Olmo模型",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "Hugging Face Blog",
+  "facts": [
+    "Ai2与谷歌云合作开展研究。",
+    "每次Olmo发布都包含权重、训练数据和代码。",
+    "首个Olmo于2024年2月发布。",
+    "谷歌云是下一代Olmo最新预训练运行的硬件提供方。",
+    "用MaxText和Cloud TPU可复现Olmo 3 7B的预训练和中训练。",
+    "复现评估结果与Ai2原PyTorch训练运行相匹配。",
+    "下一代Olmo采用MoE架构，总参数726亿。",
+    "每token激活41亿参数。",
+    "预训练使用单个3072块Cloud TPU v4芯片切片。",
+    "模型在14万亿tokens上预训练，耗时17.8天。",
+    "表现与Olmo 3 32B相当或更好。",
+    "使用约70%更少训练算力。",
+    "Ai2设计模型架构并构建Dolma训练数据。",
+    "谷歌云参与硬件感知架构协同设计。",
+    "预训练总墙钟时间422小时，其中406.5小时（96.3%）用于训练步。",
+    "每个MoE层将token路由到256个路由专家中的8个。",
+    "预训练于11月18日完成。",
+    "下一代Olmo目标于2027年初发布。"
+  ],
+  "retrieved_at": "2026-12-11T09:49:14.839521+00:00",
+  "source_title": "Training the next Olmo with Google Cloud TPUs",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-11",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. Ai2与谷歌云合作开展研究。\n2. 每次Olmo发布都包含权重、训练数据和代码。\n3. 首个Olmo于2024年2月发布。\n4. 谷歌云是下一代Olmo最新预训练运行的硬件提供方。\n5. 用MaxText和Cloud TPU可复现Olmo 3 7B的预训练和中训练。\n6. 复现评估结果与Ai2原PyTorch训练运行相匹配。\n7. 下一代Olmo采用MoE架构，总参数726亿。\n8. 每token激活41亿参数。\n9. 预训练使用单个3072块Cloud TPU v4芯片切片。\n10. 模型在14万亿tokens上预训练，耗时17.8天。\n11. 表现与Olmo 3 32B相当或更好。\n12. 使用约70%更少训练算力。\n13. Ai2设计模型架构并构建Dolma训练数据。\n14. 谷歌云参与硬件感知架构协同设计。\n15. 预训练总墙钟时间422小时，其中406.5小时（96.3%）用于训练步。\n16. 每个MoE层将token路由到256个路由专家中的8个。\n17. 预训练于11月18日完成。\n18. 下一代Olmo目标于2027年初发布。"
+}

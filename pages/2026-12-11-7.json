@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-11",
+  "page": 7,
+  "total_pages": 11,
+  "text1": "与谷歌云合作，用3072块Cloud TPU v4单切片预训练下一代Olmo模型，该模型为混合专家架构，总参数726亿、每token激活41亿，在17.8天内训",
+  "text2": "练14万亿token。初步评测显示其表现与Olmo 3 32B相当或更好，训练算力约省70%。模型采用每8层1层全注意力加Kimi Delta Attentio",
+  "text3": "n，后训练仍在进行。\n- **新闻链接：**[Hugging Face Blog](https://huggingface.co/blog/allenai/go",
+  "text4": "ogle-cloud-neurips)\n\n### 2. 通义千问提出Qwen-SVG统一多模态生成\n- **新闻概要：**12月10日，通义千问团队提出Qwen"
+}

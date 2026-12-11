@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-10",
+  "report_date": "2026-12-11",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "上海农商银行954万元招标AI算力服务",
-      "url": "https://pms2g.shrcb.com/cms/cmscaigougg/7a9bcfdf90954e808909b16fd7cdc247.html"
+      "title": "邮储银行大模型平台新增功能单一来源采购智谱",
+      "url": "https://bj.zhiliaobiaoxun.com/article/122992429"
     },
     {
       "category": "market",
-      "title": "大连银行270万元招标大模型赋能信贷智能化",
-      "url": "https://www.gxzbcg.net/class3/376872.html"
+      "title": "杭州银行智能体工厂落地400多个应用",
+      "url": "https://www.mpaypass.com.cn/news/202612/10091404.html"
     },
     {
       "category": "market",
-      "title": "广发基金两AI项目获人民银行金融科技发展奖",
-      "url": "http://fund.10jqka.com.cn/20261209/c682694870.shtml"
+      "title": "江苏银行招标物业资金监管智能体建设项目",
+      "url": "https://m.chinabidding.cn/zbgg/U-vzdLs3B.html"
     },
     {
       "category": "industry",
-      "title": "神州信息定增回复披露AI智能体511万元在手订单",
-      "url": "https://www.toutiao.com/article/7717266681332105737/?wid=1796816318075"
+      "title": "长江计算独家中标中国银行智算超节点项目",
+      "url": "https://egs.stcn.com/news/detail/2372103.html"
     },
     {
       "category": "industry",
-      "title": "蚂蚁数科4340万元中标福建星云模型技术支撑项目",
-      "url": "https://www.163.com/dy/article/LDO3TBQ2051180F7.html"
+      "title": "Rogo完成4亿美元E轮融资，ARR超1亿美元",
+      "url": "https://hk.marketscreener.com/news/rogo-hits-3-75-billion-valuation-on-strong-demand-from-wall-street-banks-ce7850dbd08df321"
     },
     {
       "category": "industry",
-      "title": "宇信科技发布「点睛」系列产品面向中小银行财富管理",
-      "url": "https://3g.cnfol.com/hy_stock/hangyejingcui/20261209/32442592.shtml"
+      "title": "蚂蚁数科发布星澜计划2.0开放智能体工厂",
+      "url": "https://www.cfbond.com/14740/14740zgcfw/ejy/qyzx/4896246683.shtml?city=122&show=big"
     },
     {
       "category": "technology",
-      "title": "小米公开MiMiMo：7000亿模型参数仅增0.74%",
-      "url": "https://www.ithome.com/1/039/535.htm"
+      "title": "Ai2与谷歌云用TPU训练下一代Olmo模型",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
     },
     {
       "category": "technology",
-      "title": "MiniMax开源Code智能体框架，单任务成本降55%",
-      "url": "https://tech.ifeng.com/c/8yhviqQcLa1"
+      "title": "通义千问提出Qwen-SVG统一多模态生成",
+      "url": "https://www.ithome.com/1/040/101.htm"
     },
     {
       "category": "technology",
-      "title": "Meta发布Muse Ember 1.1小模型，编程反超自家旗舰",
-      "url": "https://finance.sina.cn/2026-12-09/detail-inkcnwnw2495224.d.html?vt=4"
+      "title": "IBM开源智能体框架CUGA新增事件与渠道能力",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
     }
   ],
   "confirmed_sent_events": []

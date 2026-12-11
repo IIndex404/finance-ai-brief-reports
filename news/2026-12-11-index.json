@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-11",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "邮储银行大模型平台新增功能单一来源采购智谱",
+      "url": "https://bj.zhiliaobiaoxun.com/article/122992429"
+    },
+    {
+      "category": "market",
+      "title": "杭州银行智能体工厂落地400多个应用",
+      "url": "https://www.mpaypass.com.cn/news/202612/10091404.html"
+    },
+    {
+      "category": "market",
+      "title": "江苏银行招标物业资金监管智能体建设项目",
+      "url": "https://m.chinabidding.cn/zbgg/U-vzdLs3B.html"
+    },
+    {
+      "category": "industry",
+      "title": "长江计算独家中标中国银行智算超节点项目",
+      "url": "https://egs.stcn.com/news/detail/2372103.html"
+    },
+    {
+      "category": "industry",
+      "title": "Rogo完成4亿美元E轮融资，ARR超1亿美元",
+      "url": "https://hk.marketscreener.com/news/rogo-hits-3-75-billion-valuation-on-strong-demand-from-wall-street-banks-ce7850dbd08df321"
+    },
+    {
+      "category": "industry",
+      "title": "蚂蚁数科发布星澜计划2.0开放智能体工厂",
+      "url": "https://www.cfbond.com/14740/14740zgcfw/ejy/qyzx/4896246683.shtml?city=122&show=big"
+    },
+    {
+      "category": "technology",
+      "title": "Ai2与谷歌云用TPU训练下一代Olmo模型",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "category": "technology",
+      "title": "通义千问提出Qwen-SVG统一多模态生成",
+      "url": "https://www.ithome.com/1/040/101.htm"
+    },
+    {
+      "category": "technology",
+      "title": "IBM开源智能体框架CUGA新增事件与渠道能力",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+    }
+  ],
+  "confirmed_sent_events": []
+}

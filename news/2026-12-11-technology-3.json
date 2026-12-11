@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "IBM开源智能体框架CUGA新增事件与渠道能力",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source": "Hugging Face Blog",
+  "facts": [
+    "CUGA（Configurable Generalist Agent）是IBM开源的可配置通用智能体框架/agent harness。",
+    "Events可由CRON定时启动智能体。",
+    "PUSH支持42个内置触发器或任意webhook。",
+    "POLL在CUGA检查工具时启动智能体。",
+    "GitHub Watcher只读取GitHub，不评论、不加标签、不合并。",
+    "Watcher在09:00由CRON唤醒，并向#cuga-news发布每日报告。",
+    "PUSH事件中，GitHub webhook约1分钟后让agent发布一行消息。",
+    "POLL每30分钟检查一次并唤醒CUGA。",
+    "events服务是运行层，不调用模型。",
+    "events服务接收每个事件、校验真实性，并找到应运行的自动化。",
+    "events和channels在CUGA核心外，可前置使用。",
+    "完整agent由三个YAML文件组成：agents、tools、automations。",
+    "所有子智能体在watsonx.ai上使用gpt-oss-120b模型。",
+    "演示使用单个用户的只读GitHub token。",
+    "企业部署使用组织级GitHub App，只读，令牌有效期一小时。",
+    "管理员从YAML启动自动化。"
+  ],
+  "retrieved_at": "2026-12-11T09:49:57.461167+00:00",
+  "source_title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-11",
+  "category": "technology",
+  "number": 3,
+  "evidence_text": "1. CUGA（Configurable Generalist Agent）是IBM开源的可配置通用智能体框架/agent harness。\n2. Events可由CRON定时启动智能体。\n3. PUSH支持42个内置触发器或任意webhook。\n4. POLL在CUGA检查工具时启动智能体。\n5. GitHub Watcher只读取GitHub，不评论、不加标签、不合并。\n6. Watcher在09:00由CRON唤醒，并向#cuga-news发布每日报告。\n7. PUSH事件中，GitHub webhook约1分钟后让agent发布一行消息。\n8. POLL每30分钟检查一次并唤醒CUGA。\n9. events服务是运行层，不调用模型。\n10. events服务接收每个事件、校验真实性，并找到应运行的自动化。\n11. events和channels在CUGA核心外，可前置使用。\n12. 完整agent由三个YAML文件组成：agents、tools、automations。\n13. 所有子智能体在watsonx.ai上使用gpt-oss-120b模型。\n14. 演示使用单个用户的只读GitHub token。\n15. 企业部署使用组织级GitHub App，只读，令牌有效期一小时。\n16. 管理员从YAML启动自动化。"
+}
