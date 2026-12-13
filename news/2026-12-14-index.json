@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-14",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "浦发银行2.76亿元昇腾超节点采购落地",
+      "url": "http://app.cnstock.com/zzb/zgzqb/html/2026-12/11/nw.D110000zgzqb_20261211_4-A05.htm"
+    },
+    {
+      "category": "market",
+      "title": "厦门国际银行征集智慧信审报告辅助平台供应商",
+      "url": "https://www.kanbiao.cn/class3/325115.html"
+    },
+    {
+      "category": "market",
+      "title": "东亚银行在深圳前海设立人工智能中心",
+      "url": "https://www.sfccn.com/2026/12-11/wNMDE0NzNfMjMzNTUwNw.html"
+    },
+    {
+      "category": "industry",
+      "title": "Databricks发布金融业Genie上下文引擎",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161"
+    },
+    {
+      "category": "industry",
+      "title": "南天信息中标省级农信企业级智能体平台项目",
+      "url": "https://stock.10jqka.com.cn/20261211/c682801509.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "金融壹账通智能催收多Agent获长三角AI应用奖",
+      "url": "https://finance.sina.cn/2026-12-11/detail-inkctzrk5974339.d.html?oid=%7c%ec%a7%80%ec%9d%b8%ec%b0%be%ea%b8%b0%20%ec%a0%95%eb%b3%b4%ec%84%bc%ed%84%b0%e2%8f%b9%f0%9f%90%a3@fck6944%f0%9f%8f%92%eb%a8%b8%ea%b7%b8%ec%83%b7%20%ed%95%a9%ec%84%b1%ec%97%85%ec%b2%b4%f0%9f%a6%ab%ea%b3%84%ec%a2%8c%20%ed%8e%b8%ec%a7%91%ec%97%85%ec%b2%b4%f0%9f%84%a3%e2%96%a1&vt=4&cid=76675&node_id=76675"
+    },
+    {
+      "category": "technology",
+      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "category": "technology",
+      "title": "硅心科技开源4B软工决策模型aiXdecision",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05"
+    },
+    {
+      "category": "technology",
+      "title": "openJiuwen上线多模型自适应编排MoA",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5"
+    }
+  ],
+  "confirmed_sent_events": []
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-14",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+      "summary": "OpenAI发布旗舰模型GPT-6.3 Astra。据OpenAI介绍，该模型首次可直接感知动作与声音，并在Terminal-Bench 4.1、Vals Code Migration等基准上领先Gemini 4 Neon和Claude Fable 5.2，其中Terminal-Bench单任务成本为Fable的十分之一。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "published_at": "2026-12-12 03:00"
+    },
+    {
+      "category": "technology",
+      "title": "硅心科技开源4B软工决策模型aiXdecision",
+      "summary": "硅心科技（aiXcoder）开源4B参数软件工程决策模型aiXdecision-4B。据该公司披露，在其自建的SWE Decision Bench 20类软工决策任务上，该模型以92.50%准确率在10款参评模型中排名第一，超过闭源模型Jev 1.14的91.60%和GPT-6 Luna Decisions的89.38%；模型采用SFT与决策分布蒸馏联合训练，代码已公开。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05",
+      "source": "机器之心(公众号)",
+      "company": "硅心科技",
+      "published_at": "2026-12-11 12:04"
+    },
+    {
+      "category": "technology",
+      "title": "openJiuwen上线多模型自适应编排MoA",
+      "summary": "openJiuwen团队在WorkSwarm上线多模型自适应编排MoA，由低成本主模型推进任务，强模型在关键步骤按需介入，并从任务轨迹沉淀协同策略。据其披露，在SWE-bench、SWE-bench Pro等四项代码评测中，平均任务通过率达Opus 5.5的96.62%，单任务成本仅为后者的14.69%；经经验沉淀优化后，30个SWE-bench Pro任务通过率从70.00%升至83.33%。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5",
+      "source": "机器之心(公众号)",
+      "company": "openJiuwen",
+      "published_at": "2026-12-11 12:04"
+    }
+  ]
+}

@@ -1,8 +1,69 @@
 {
   "schema_version": 1,
-  "latest_report_date": "2026-12-11",
-  "latest_sent_date": "2026-12-10",
+  "latest_report_date": "2026-12-14",
+  "latest_sent_date": "2026-12-11",
   "reports": [
+    {
+      "report_date": "2026-12-14",
+      "report_json": "reports/2026-12-14.json",
+      "report_markdown": "reports/2026-12-14.md",
+      "counts": {
+        "market": 3,
+        "industry": 3,
+        "technology": 3
+      },
+      "all_parts_sent": false,
+      "exact_sent_copy": false,
+      "sent_json": null,
+      "headlines": [
+        {
+          "category": "market",
+          "title": "浦发银行2.76亿元昇腾超节点采购落地",
+          "url": "http://app.cnstock.com/zzb/zgzqb/html/2026-12/11/nw.D110000zgzqb_20261211_4-A05.htm"
+        },
+        {
+          "category": "market",
+          "title": "厦门国际银行征集智慧信审报告辅助平台供应商",
+          "url": "https://www.kanbiao.cn/class3/325115.html"
+        },
+        {
+          "category": "market",
+          "title": "东亚银行在深圳前海设立人工智能中心",
+          "url": "https://www.sfccn.com/2026/12-11/wNMDE0NzNfMjMzNTUwNw.html"
+        },
+        {
+          "category": "industry",
+          "title": "Databricks发布金融业Genie上下文引擎",
+          "url": "https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161"
+        },
+        {
+          "category": "industry",
+          "title": "南天信息中标省级农信企业级智能体平台项目",
+          "url": "https://stock.10jqka.com.cn/20261211/c682801509.shtml"
+        },
+        {
+          "category": "industry",
+          "title": "金融壹账通智能催收多Agent获长三角AI应用奖",
+          "url": "https://finance.sina.cn/2026-12-11/detail-inkctzrk5974339.d.html?oid=%7c%ec%a7%80%ec%9d%b8%ec%b0%be%ea%b8%b0%20%ec%a0%95%eb%b3%b4%ec%84%bc%ed%84%b0%e2%8f%b9%f0%9f%90%a3@fck6944%f0%9f%8f%92%eb%a8%b8%ea%b7%b8%ec%83%b7%20%ed%95%a9%ec%84%b1%ec%97%85%ec%b2%b4%f0%9f%a6%ab%ea%b3%84%ec%a2%8c%20%ed%8e%b8%ec%a7%91%ec%97%85%ec%b2%b4%f0%9f%84%a3%e2%96%a1&vt=4&cid=76675&node_id=76675"
+        },
+        {
+          "category": "technology",
+          "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "category": "technology",
+          "title": "硅心科技开源4B软工决策模型aiXdecision",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05"
+        },
+        {
+          "category": "technology",
+          "title": "openJiuwen上线多模型自适应编排MoA",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5"
+        }
+      ],
+      "confirmed_sent_events": []
+    },
     {
       "report_date": "2026-12-11",
       "report_json": "reports/2026-12-11.json",
@@ -12,9 +73,9 @@
         "industry": 3,
         "technology": 3
       },
-      "all_parts_sent": false,
-      "exact_sent_copy": false,
-      "sent_json": null,
+      "all_parts_sent": true,
+      "exact_sent_copy": true,
+      "sent_json": "sent/2026-12-11.json",
       "headlines": [
         {
           "category": "market",
@@ -62,7 +123,62 @@
           "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
         }
       ],
-      "confirmed_sent_events": []
+      "confirmed_sent_events": [
+        {
+          "part": 1,
+          "category": "market",
+          "title": "邮储银行大模型平台新增功能单一来源采购智谱",
+          "url": "https://bj.zhiliaobiaoxun.com/article/122992429"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "蚂蚁数科发布星澜计划2.0开放智能体工厂",
+          "url": "https://www.cfbond.com/14740/14740zgcfw/ejy/qyzx/4896246683.shtml?city=122&show=big"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "江苏银行招标物业资金监管智能体建设项目",
+          "url": "https://m.chinabidding.cn/zbgg/U-vzdLs3B.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "长江计算独家中标中国银行智算超节点项目",
+          "url": "https://egs.stcn.com/news/detail/2372103.html"
+        },
+        {
+          "part": 1,
+          "category": "industry",
+          "title": "Rogo完成4亿美元E轮融资，ARR超1亿美元",
+          "url": "https://hk.marketscreener.com/news/rogo-hits-3-75-billion-valuation-on-strong-demand-from-wall-street-banks-ce7850dbd08df321"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "Ai2与谷歌云用TPU训练下一代Olmo模型",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "IBM开源智能体框架CUGA新增事件与渠道能力",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+        },
+        {
+          "part": 1,
+          "category": "technology",
+          "title": "通义千问提出Qwen-SVG统一多模态生成",
+          "url": "https://www.ithome.com/1/040/101.htm"
+        },
+        {
+          "part": 1,
+          "category": "market",
+          "title": "杭州银行智能体工厂落地400多个应用",
+          "url": "https://www.mpaypass.com.cn/news/202612/10091404.html"
+        }
+      ]
     },
     {
       "report_date": "2026-12-10",

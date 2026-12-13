@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI News",
+  "facts": [
+    "OpenAI发布新旗舰模型GPT-6.3 Astra，定位用于用户最难的工作。",
+    "在Terminal-Bench 4.1上，GPT-6.3 Astra得分高于Gemini 4 Neon和Claude Fable 5.2。",
+    "ChatGPT Plus、Pro和Business用户的GPT-6.3 Astra使用量相较GPT-6.2 Astra提高3倍。",
+    "API的标准模式和快速模式服务速度提高25%。",
+    "Astra首次能够直接感知运动和声音。",
+    "在855个网站提示中，评审更偏好GPT-6.3 Astra生成的网站。",
+    "在Vals AI基准上创下89.6%的新高。",
+    "在机械工程中可将3D模型转换为2D技术图纸。",
+    "在工程任务中可布置复杂电路板并处理密集装配。",
+    "可像处理文本和图像一样，将声音直接作为token处理。",
+    "在Codex和Responses API中引入持久模式。",
+    "模型可独立工作数小时，有时超过一天。",
+    "在困难数学研究问题集上得分78.5%。",
+    "KernelGen 1P基准得分76.5%，较最大努力模式60.8%提高。",
+    "网络安全能力阈值为Critical。",
+    "生物、化学能力与AI自我改进阈值为High。",
+    "API每百万token价格：输入8美元，缓存输入0.40美元，输出40美元。",
+    "GPT-6.3 Astra面向ChatGPT和Codex的Plus、Pro、Business、Edu和Enterprise用户推出。"
+  ],
+  "retrieved_at": "2026-12-13T17:24:08.231847+00:00",
+  "source_title": "Introducing GPT‑6.3 Astra",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-14",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. OpenAI发布新旗舰模型GPT-6.3 Astra，定位用于用户最难的工作。\n2. 在Terminal-Bench 4.1上，GPT-6.3 Astra得分高于Gemini 4 Neon和Claude Fable 5.2。\n3. ChatGPT Plus、Pro和Business用户的GPT-6.3 Astra使用量相较GPT-6.2 Astra提高3倍。\n4. API的标准模式和快速模式服务速度提高25%。\n5. Astra首次能够直接感知运动和声音。\n6. 在855个网站提示中，评审更偏好GPT-6.3 Astra生成的网站。\n7. 在Vals AI基准上创下89.6%的新高。\n8. 在机械工程中可将3D模型转换为2D技术图纸。\n9. 在工程任务中可布置复杂电路板并处理密集装配。\n10. 可像处理文本和图像一样，将声音直接作为token处理。\n11. 在Codex和Responses API中引入持久模式。\n12. 模型可独立工作数小时，有时超过一天。\n13. 在困难数学研究问题集上得分78.5%。\n14. KernelGen 1P基准得分76.5%，较最大努力模式60.8%提高。\n15. 网络安全能力阈值为Critical。\n16. 生物、化学能力与AI自我改进阈值为High。\n17. API每百万token价格：输入8美元，缓存输入0.40美元，输出40美元。\n18. GPT-6.3 Astra面向ChatGPT和Codex的Plus、Pro、Business、Edu和Enterprise用户推出。"
+}

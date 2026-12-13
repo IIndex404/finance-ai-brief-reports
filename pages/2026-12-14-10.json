@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-14",
+  "page": 10,
+  "total_pages": 13,
+  "text1": "e718c4dc5f167ff2659ba05)\n\n### 3. openJiuwen上线多模型自适应编排MoA\n- **新闻概要：**12月11日，openJ",
+  "text2": "iuwen团队在WorkSwarm上线多模型自适应编排MoA，由低成本主模型推进任务，强模型在关键步骤按需介入，并从任务轨迹沉淀协同策略。据其披露，在SWE-b",
+  "text3": "ench、SWE-bench Pro等四项代码评测中，平均任务通过率达Opus 5.5的96.62%，单任务成本仅为后者的14.69%；经经验沉淀优化后，30个",
+  "text4": "SWE-bench Pro任务通过率从70.00%升至83.33%。\n- **新闻链接：**[机器之心（公众号）](https://mp.weixin.qq.c"
+}

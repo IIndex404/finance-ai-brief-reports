@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-14",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "Databricks发布金融业Genie上下文引擎",
+      "summary": "Databricks发布Genie for Financial Services，面向银行、保险与资本市场提供信贷风险、财务与资金、反洗钱、核保和投资研究五个上下文引擎，引擎内置本体、指标定义与基准测试题，基于机构自有受治理数据运行并保留审计轨迹。该产品是Genie for Industries首个行业方案，即日起可用，可选接入邓白氏、LSEG、穆迪等数据源。",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/11/databricks-launches-specialized-financial-services-ai-agents/5316161",
+      "source": "Blocks and Files",
+      "company": "Databricks",
+      "published_at": "2026-12-10"
+    },
+    {
+      "category": "industry",
+      "title": "南天信息中标省级农信企业级智能体平台项目",
+      "summary": "南天信息中标某省级农信大模型应用场景项目，将以慧府九问AI应用开发平台和慧府AI知识库平台为双底座建设企业级智能体平台，落地智能信贷、员工问答、客户经营、智能办公等十余个智能体应用，并全面适配国产算力以满足金融业安全合规要求。公司称项目采用平台加场景的建设模式，实现平台能力一次搭建、跨场景快速复用。",
+      "url": "https://stock.10jqka.com.cn/20261211/c682801509.shtml",
+      "source": "同花顺",
+      "company": "南天信息",
+      "published_at": "2026-12-11"
+    },
+    {
+      "category": "industry",
+      "title": "金融壹账通智能催收多Agent获长三角AI应用奖",
+      "summary": "金融壹账通自主研发的智能催收多Agent系统“安言”获长三角金融科技创新与应用大赛AI应用优秀奖。该系统以大模型负责对话理解、SOP状态机将合规要求转化为外呼时间窗等系统约束，并设评测Agent做全量质检，目前已完成核心架构设计与引擎开发，正推进与持牌金融机构试点对接。公司还称AI Agent已进入越南某银行支付核心系统，港资银行反欺诈平台投产以来阻断黑产攻击2万余起。",
+      "url": "https://finance.sina.cn/2026-12-11/detail-inkctzrk5974339.d.html?oid=%7c%ec%a7%80%ec%9d%b8%ec%b0%be%ea%b8%b0%20%ec%a0%95%eb%b3%b4%ec%84%bc%ed%84%b0%e2%8f%b9%f0%9f%90%a3@fck6944%f0%9f%8f%92%eb%a8%b8%ea%b7%b8%ec%83%b7%20%ed%95%a9%ec%84%b1%ec%97%85%ec%b2%b4%f0%9f%a6%ab%ea%b3%84%ec%a2%8c%20%ed%8e%b8%ec%a7%91%ec%97%85%ec%b2%b4%f0%9f%84%a3%e2%96%a1&vt=4&cid=76675&node_id=76675",
+      "source": "新浪财经",
+      "company": "金融壹账通",
+      "published_at": "2026-12-10"
+    }
+  ]
+}

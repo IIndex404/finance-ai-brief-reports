@@ -1,14 +1,33 @@
 {
-  "found": false,
+  "found": true,
   "title": "Rogo完成4亿美元E轮融资，ARR超1亿美元",
   "url": "https://hk.marketscreener.com/news/rogo-hits-3-75-billion-valuation-on-strong-demand-from-wall-street-banks-ce7850dbd08df321",
   "source": "MarketScreener",
-  "facts": [],
-  "retrieved_at": "2026-12-11T09:48:47.956509+00:00",
+  "facts": [
+    "Rogo是一家面向华尔街银行的人工智能初创公司。",
+    "Rogo的年度经常性收入已超过1亿美元。",
+    "Rogo以37.5亿美元估值完成4亿美元融资。",
+    "自1月以来，Rogo的经常性收入增长超过五倍。",
+    "E轮融资由Bessemer Venture Partners和General Catalyst共同领投。",
+    "Rogo的增长反映华尔街银行正推动AI从试点走向实际应用。",
+    "文章引述称，2027年将是人员与编制变化的关键年份。",
+    "部分客户已在削减新入职分析师班级并精简交易团队。",
+    "工作组名单任务中，初级分析师需约两小时，Rogo代理几分钟完成。",
+    "模型使用成本为2至7美元。",
+    "Rogo服务超过500家金融机构。",
+    "客户包括全球八家最大投资银行中的七家。",
+    "平台拥有超过6万个席位。",
+    "没有单一客户贡献超过10%的收入。",
+    "Rekhi点名高盛、摩根大通、美国银行、巴克莱和野村等客户。",
+    "Rogo正探索从软件协助获取的并购交易费用中抽成。",
+    "该抽成计划仍处早期设计阶段，目标2027年推出。",
+    "平台不依赖单一模型，会将每项任务路由至合适的AI模型。"
+  ],
+  "retrieved_at": "2026-12-11T14:59:46.424822+00:00",
   "source_title": "Rogo hits $3.75 billion valuation on strong demand from Wall Street banks",
-  "message": "没有取得可核对的原文事实。",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
   "report_date": "2026-12-11",
   "category": "industry",
   "number": 2,
-  "evidence_text": ""
+  "evidence_text": "1. Rogo是一家面向华尔街银行的人工智能初创公司。\n2. Rogo的年度经常性收入已超过1亿美元。\n3. Rogo以37.5亿美元估值完成4亿美元融资。\n4. 自1月以来，Rogo的经常性收入增长超过五倍。\n5. E轮融资由Bessemer Venture Partners和General Catalyst共同领投。\n6. Rogo的增长反映华尔街银行正推动AI从试点走向实际应用。\n7. 文章引述称，2027年将是人员与编制变化的关键年份。\n8. 部分客户已在削减新入职分析师班级并精简交易团队。\n9. 工作组名单任务中，初级分析师需约两小时，Rogo代理几分钟完成。\n10. 模型使用成本为2至7美元。\n11. Rogo服务超过500家金融机构。\n12. 客户包括全球八家最大投资银行中的七家。\n13. 平台拥有超过6万个席位。\n14. 没有单一客户贡献超过10%的收入。\n15. Rekhi点名高盛、摩根大通、美国银行、巴克莱和野村等客户。\n16. Rogo正探索从软件协助获取的并购交易费用中抽成。\n17. 该抽成计划仍处早期设计阶段，目标2027年推出。\n18. 平台不依赖单一模型，会将每项任务路由至合适的AI模型。"
 }
