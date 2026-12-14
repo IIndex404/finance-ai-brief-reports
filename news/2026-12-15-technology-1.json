@@ -1,0 +1,30 @@
+{
+  "found": true,
+  "title": "DeepSeek发布V4.1 Flash-1214智能体更新",
+  "url": "https://www.ithome.com/1/041/764.htm",
+  "source": "IT之家",
+  "facts": [
+    "12月14日晚，DeepSeek公布DeepSeek-V4.1-Flash-1214更新。",
+    "DeepSeek V4.1 Flash通过英伟达和昇腾950DT联合训练。",
+    "已迭代至最新版DeepSeek-V4.1-Flash-1214；官方网页端、App与API模型同步变更为新模型，API调用方式与价格不变。",
+    "API价格：百万tokens输入缓存命中，空闲时段0.02元。",
+    "API价格：百万tokens输入缓存未命中，空闲时段1元。",
+    "API价格：百万tokens输出，空闲时段4元。",
+    "新版本针对前代遗留痛点系统优化；相比DeepSeek-V4.1-Flash-1017，新模型在各基准测试中显著提升。",
+    "相比1017版，在总输出长度相近下，借助并行工具调用压缩等待工具返回的次数与时间，极大缩短端到端任务耗时。",
+    "强化CUA能力；在Agent框架下用户提供对应权限和明确指令后，模型可后台使用电脑、读取屏幕信息并完成系列操作以达成任务。",
+    "新模型CUA能力支持DeepSeek Harness（需升级至0.3.0-rc2）、Codex、Claude Code、OpenCode等框架调用。",
+    "适配DSH CUA、Trycua、Codex CUA等Computer Use后端组合，具体配置方法可参考官方API文档。",
+    "3D建模等从零构建完整项目能力提升，可用较少指令提示和素材参照建模还原复杂视频动态场景。",
+    "增强算子编写、框架设计等模型自我训练所需能力。",
+    "官方内部评测集Internal-RSI-Infra-Bench覆盖分布式并行与通信、强化学习基础设施、Agent Harness开发、容错存储、大规模集群故障与性能排查等核心工程能力。",
+    "另一内部评测集Internal-Ascend-Kernel-Bench专门评测在昇腾950DT计算卡上编写复杂算子的能力。"
+  ],
+  "retrieved_at": "2026-12-14T17:20:40.130334+00:00",
+  "source_title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-15",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. 12月14日晚，DeepSeek公布DeepSeek-V4.1-Flash-1214更新。\n2. DeepSeek V4.1 Flash通过英伟达和昇腾950DT联合训练。\n3. 已迭代至最新版DeepSeek-V4.1-Flash-1214；官方网页端、App与API模型同步变更为新模型，API调用方式与价格不变。\n4. API价格：百万tokens输入缓存命中，空闲时段0.02元。\n5. API价格：百万tokens输入缓存未命中，空闲时段1元。\n6. API价格：百万tokens输出，空闲时段4元。\n7. 新版本针对前代遗留痛点系统优化；相比DeepSeek-V4.1-Flash-1017，新模型在各基准测试中显著提升。\n8. 相比1017版，在总输出长度相近下，借助并行工具调用压缩等待工具返回的次数与时间，极大缩短端到端任务耗时。\n9. 强化CUA能力；在Agent框架下用户提供对应权限和明确指令后，模型可后台使用电脑、读取屏幕信息并完成系列操作以达成任务。\n10. 新模型CUA能力支持DeepSeek Harness（需升级至0.3.0-rc2）、Codex、Claude Code、OpenCode等框架调用。\n11. 适配DSH CUA、Trycua、Codex CUA等Computer Use后端组合，具体配置方法可参考官方API文档。\n12. 3D建模等从零构建完整项目能力提升，可用较少指令提示和素材参照建模还原复杂视频动态场景。\n13. 增强算子编写、框架设计等模型自我训练所需能力。\n14. 官方内部评测集Internal-RSI-Infra-Bench覆盖分布式并行与通信、强化学习基础设施、Agent Harness开发、容错存储、大规模集群故障与性能排查等核心工程能力。\n15. 另一内部评测集Internal-Ascend-Kernel-Bench专门评测在昇腾950DT计算卡上编写复杂算子的能力。"
+}

@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-15",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "DeepSeek发布V4.1 Flash-1214智能体更新",
+      "summary": "DeepSeek公布DeepSeek-V4.1-Flash-1214，网页端、App与API同步切换，API价格保持不变。新版本称通过并行工具调用压缩等待工具返回的次数与时间，强化自主使用电脑执行长程复杂任务的CUA能力，并适配DeepSeek Harness、Codex、Claude Code等框架。",
+      "url": "https://www.ithome.com/1/041/764.htm",
+      "source": "IT之家",
+      "company": "DeepSeek",
+      "published_at": "2026-12-14 19:49"
+    },
+    {
+      "category": "technology",
+      "title": "UIUC等提出Relic多智能体组织协议",
+      "summary": "UIUC、斯坦福等机构与Together AI联合团队提出Relic，将多智能体协作中的反复摩擦转化为可治理、可在运行时强制执行的组织协议，使规则随岗位留存。论文在10个软件生产工作负载上用三个模型各跑3个随机种子、共360次受控运行，报告主线完整合同交付率从14.06%升至19.76%，Held-out测试通过率从9.57%升至17.28%。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeccki4593148.shtml.md",
+      "source": "新浪财经",
+      "company": "UIUC与Together AI",
+      "published_at": "2026-12-14"
+    },
+    {
+      "category": "technology",
+      "title": "脸谱心智发布3T参数Loop模型Facemind-1.0",
+      "summary": "脸谱心智（FaceMind）发布Facemind-1.0，称其为首个达到3万亿参数规模的Loop模型。该模型采用动态Pass与Loop-Count Supervision训练，训练时让同一组网络执行两遍、推理时取消循环；据团队公布，MBPP+通过率从80%出头升至95.3%，DeepSWE通过率从45%提升至71%，在标准投机解码基础上解码速度再提升30%。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748782&idx=1&sn=515e631a5eacab59324eb03856dc4cd3",
+      "source": "新智元(公众号)",
+      "company": "脸谱心智（FaceMind）",
+      "published_at": "2026-12-14 16:43"
+    }
+  ]
+}

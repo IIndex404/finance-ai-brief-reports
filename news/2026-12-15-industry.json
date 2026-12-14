@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-15",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "联易融科技发布金融领域智能体平台beedo必办",
+      "summary": "联易融科技推出垂类金融智能体平台beedo必办，定位金融领域全场景AI智能体。据该公司披露，平台落地后可实现审核产能提升3-10倍、业务处理时长缩短70%-95%、返工成本下降60%以上；截至三季度，核心企业合作伙伴4029家，金融机构合作伙伴476家，客户留存率99%。",
+      "url": "https://www.caiwennews.cn/article/1747998.shtml",
+      "source": "财闻网",
+      "company": "联易融科技",
+      "published_at": "2026-12-14 14:44"
+    },
+    {
+      "category": "industry",
+      "title": "私募市场AI平台Gain获1.5亿美元战略投资",
+      "summary": "私募市场数据与AI平台Gain获得Great Hill Partners约1.5亿美元战略少数股权投资，资金将用于加速美国市场扩张、巩固欧洲业务、扩展专有数据集并开发新的AI功能。Gain以知识图谱连接公司、投资者、交易、贷款方与顾问，客户可通过Gain Agent或API、CRM及MCP集成使用；据该公司称，全球近500家机构使用其产品，包括私募股权公司、投资银行和并购顾问。",
+      "url": "https://fintech.global/2026/12/14/gain-lands-150m-to-take-private-markets-ai-into-the-us/?utm_source=rss&utm_medium=rss&utm_campaign=gain-lands-150m-to-take-private-markets-ai-into-the-us",
+      "source": "FinTech Global",
+      "company": "Gain",
+      "published_at": "2026-12-14 18:01"
+    },
+    {
+      "category": "industry",
+      "title": "Vivox AI为KYB智能体接入亚太14辖区注册数据",
+      "summary": "金融犯罪合规AI智能体厂商Vivox AI将AsiaVerify的实时企业核验数据接入其KYB（了解你的企业）智能体，覆盖14个亚太司法辖区的官方公司注册信息。据双方介绍，智能体可实时查询注册信息、穿透股权结构并进行制裁与负面媒体筛查，形成可追溯的单一案件视图，由合规分析员复核；该集成现已向客户开放。",
+      "url": "https://a-teaminsight.com/briefs/vivox-ai-adds-live-asia-pacific-registry-data-to-business-verification-agents/?brand=ati",
+      "source": "a-teaminsight.com",
+      "company": "Vivox AI",
+      "published_at": "2026-12-14 00:00"
+    }
+  ]
+}
