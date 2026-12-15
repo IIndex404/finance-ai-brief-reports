@@ -1,0 +1,29 @@
+{
+  "found": true,
+  "title": "上海交大等提出SKILLER，9B小模型单Skill超Opus",
+  "url": "https://www.tokendh.com/news/3435169d1a",
+  "source": "Token导航",
+  "facts": [
+    "每份Skill是可复用的操作指南，汇集任务步骤、工具用法和领域经验，可供Agent更稳定地完成复杂任务。",
+    "在SkillsBench单Skill任务上，Qwen3.5-9B使用SKILLER生成的Skill，Opus 4.7 Max使用基准自带Skill；前者通过率高4.4个百分点，输出token价格约为后者1/167。",
+    "为大闭源模型编写的Skill提交给小模型后容易走样，表现为编造工具参数、跳过必要检查或在多个分支中选错下一步。",
+    "上海交通大学、上海人工智能实验室、清华大学深圳国际研究生院和哈尔滨工业大学（深圳）的联合团队提出SKILLER，论文已被AAAI 2027录用。",
+    "SKILLER的核心做法是让目标小模型实际执行任务，将其遇到的困难写入下一版Skill，使指南逐步适配该模型。",
+    "SKILLER采用语言级强化学习，优化对象是单个Skill内容，包含md、ref、scripts，模型权重全程固定。",
+    "critic对照执行记录和成功参考轨迹，找出最早偏离，区分是指南漏步、工具误用、输出格式或运行环境问题。",
+    "actor根据诊断直接插入、替换或删除原文件局部内容，必要时新建reference或scripts。",
+    "回放记忆以文本记录失败特征、诊断摘要、已采纳修改及其结果，使后续修订能对应到具体指令和文件。",
+    "在要求按流程修改代码并通过执行测试的SWE-Skills-Bench上，最佳基线Manus通过率为62.40%，SKILLER达82.80%，领先20.40个百分点。",
+    "4B在软件任务上的通过率达66.70%，超过9B搭配人工编写或其他方法生成Skill时的最高成绩62.40%。",
+    "4B搭配SKILLER跨规模优势有边界：在SkillsBench和GAIA上成绩均略低于同底座搭配SkillX。",
+    "按GPT-5.4计价汇总9B五基准，SKILLER花费8.95美元、平均成绩62.86；SkillX花费14.55美元、平均成绩52.60。",
+    "在GAIA和EarthBench留出实例的零样本测试中，9B两项均最优；4B在GAIA上最优，在EarthBench上低于Manus与AutoSkill。"
+  ],
+  "retrieved_at": "2026-12-15T17:22:47.047240+00:00",
+  "source_title": "SKILLER让9B小模型在单Skill任务上超越Opus，Skill进阶用法",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-16",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. 每份Skill是可复用的操作指南，汇集任务步骤、工具用法和领域经验，可供Agent更稳定地完成复杂任务。\n2. 在SkillsBench单Skill任务上，Qwen3.5-9B使用SKILLER生成的Skill，Opus 4.7 Max使用基准自带Skill；前者通过率高4.4个百分点，输出token价格约为后者1/167。\n3. 为大闭源模型编写的Skill提交给小模型后容易走样，表现为编造工具参数、跳过必要检查或在多个分支中选错下一步。\n4. 上海交通大学、上海人工智能实验室、清华大学深圳国际研究生院和哈尔滨工业大学（深圳）的联合团队提出SKILLER，论文已被AAAI 2027录用。\n5. SKILLER的核心做法是让目标小模型实际执行任务，将其遇到的困难写入下一版Skill，使指南逐步适配该模型。\n6. SKILLER采用语言级强化学习，优化对象是单个Skill内容，包含md、ref、scripts，模型权重全程固定。\n7. critic对照执行记录和成功参考轨迹，找出最早偏离，区分是指南漏步、工具误用、输出格式或运行环境问题。\n8. actor根据诊断直接插入、替换或删除原文件局部内容，必要时新建reference或scripts。\n9. 回放记忆以文本记录失败特征、诊断摘要、已采纳修改及其结果，使后续修订能对应到具体指令和文件。\n10. 在要求按流程修改代码并通过执行测试的SWE-Skills-Bench上，最佳基线Manus通过率为62.40%，SKILLER达82.80%，领先20.40个百分点。\n11. 4B在软件任务上的通过率达66.70%，超过9B搭配人工编写或其他方法生成Skill时的最高成绩62.40%。\n12. 4B搭配SKILLER跨规模优势有边界：在SkillsBench和GAIA上成绩均略低于同底座搭配SkillX。\n13. 按GPT-5.4计价汇总9B五基准，SKILLER花费8.95美元、平均成绩62.86；SkillX花费14.55美元、平均成绩52.60。\n14. 在GAIA和EarthBench留出实例的零样本测试中，9B两项均最优；4B在GAIA上最优，在EarthBench上低于Manus与AutoSkill。"
+}

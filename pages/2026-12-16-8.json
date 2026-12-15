@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-16",
+  "page": 8,
+  "total_pages": 11,
+  "text1": "### 2. 上海交大等提出SKILLER，9B小模型单Skill超Opus\n- **新闻概要：**12月15日，上海交通大学、上海人工智能实验室等团队提出SK",
+  "text2": "ILLER，通过语言级强化学习让小模型执行反馈写回Skill文本，模型权重保持固定。论文已被AAAI 2027录用；在SkillsBench单Skill任务上，",
+  "text3": "Qwen3.5-9B通过率从1.45%升至73.91%，SWE-Skills-Bench通过率82.80%，比最佳基线高20.40个百分点。代码已在GitHub",
+  "text4": "公开。\n- **新闻链接：**[Token导航](https://www.tokendh.com/news/3435169d1a)\n\n### 3. 商汤发布Se"
+}

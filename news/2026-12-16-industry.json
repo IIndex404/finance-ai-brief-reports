@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-16",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "纳斯达克在AxiomSL上线智能体AI监管报告功能",
+      "summary": "纳斯达克在监管数据、报告与智能平台AxiomSL中上线智能体AI能力，推出Regulatory Gateway Agent，并称基准测试显示关键流程最多节省59%时间。据纳斯达克介绍，该平台被90%的全球系统重要性银行使用，新功能可用于追溯数据来源、解释数据异常并汇总监管报告信息。",
+      "url": "https://financialpost.com/press-releases/globe-newswire/nasdaq-axiomsl-integrates-agentic-ai-capabilities-to-transform-regulatory-reporting/",
+      "source": "Financial Post",
+      "company": "纳斯达克",
+      "published_at": "2026-12-15 16:03"
+    },
+    {
+      "category": "industry",
+      "title": "Cognizant收购Ohpen并推出AI抵押贷款服务平台",
+      "summary": "Cognizant宣布推出面向欧洲金融机构的AI抵押贷款服务业务，并完成对荷兰云原生核心银行平台Ohpen的收购。Rabobank签署协议将对该业务进行少数股权投资，交易预计2027年完成；该业务初期聚焦荷兰，计划扩展至英国和爱尔兰等市场。",
+      "url": "https://lesechos-comfi.lesechos.fr/press-release/cognizant-technology-solutions-etr-cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-jDYuVEHwfya",
+      "source": "Les Echos Comfi",
+      "company": "Cognizant",
+      "published_at": "2026-12-15 20:45"
+    },
+    {
+      "category": "industry",
+      "title": "蚂蚁数科披露已落地超300个金融智能体及FDE交付模式",
+      "summary": "蚂蚁数科副总裁孙磊向上海证券报介绍，公司已服务全部国有银行和股份制银行及超60%的地方性商业银行，落地超300个金融行业智能体。据其披露，蚂蚁数科FDE（前沿部署工程师）团队规模已达四五十人，以智能体工厂模式向金融机构交付智能体。其与杭州银行共建的客户经营智能体，使客户经理人均服务客户数从约200人扩大到500至1000人。",
+      "url": "https://finance.eastmoney.com/a/202612143954803047.html",
+      "source": "东方财富",
+      "company": "蚂蚁数科",
+      "published_at": "2026-12-14"
+    }
+  ]
+}
