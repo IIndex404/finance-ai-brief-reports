@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-17",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "光大银行招标模型运行管理平台开发服务入围",
+      "url": "https://www.zsxtzb.cn/class3/1462454.html"
+    },
+    {
+      "category": "market",
+      "title": "绥芬河片区金融AI智能体模式获评省级创新实践案例",
+      "url": "https://suifenhe.gov.cn/sfh/c100958/202612/c03_1071517.shtml"
+    },
+    {
+      "category": "market",
+      "title": "天津银行AI合规官二期项目公示中标结果",
+      "url": "https://tj.zhiliaobiaoxun.com/article/124006446"
+    },
+    {
+      "category": "industry",
+      "title": "神州信息首批通过信通院FDE能力成熟度测评获评L3",
+      "url": "https://tech.cnr.cn/techgd/20261216/t20261216_527905983.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "合合信息启信慧眼金融版应用上架千问办公",
+      "url": "https://caifuhao.eastmoney.com/news/20261216233340422367600?from=guba&name=6Zi%2F6YeM5be05be05ZCn&gubaurl=aHR0cHM6Ly9ndWJhLmVhc3Rtb25leS5jb20vbGlzdCx1c2JhYmEsZi5odG1s"
+    },
+    {
+      "category": "industry",
+      "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
+      "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi"
+    },
+    {
+      "category": "technology",
+      "title": "清程极智联合昇腾发布DeepSeek超高速推理方案",
+      "url": "https://www.ithome.com/1/043/130.htm"
+    },
+    {
+      "category": "technology",
+      "title": "宁波东方理工大学等提出ATTUNER：KV复用提速3.73倍",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2"
+    },
+    {
+      "category": "technology",
+      "title": "NVIDIA开源Kumo-Labs表格语言预测模型",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    }
+  ],
+  "confirmed_sent_events": []
+}

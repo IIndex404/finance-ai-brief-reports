@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-17",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "神州信息首批通过信通院FDE能力成熟度测评获评L3",
+      "summary": "神州信息成为中国信通院《企业级前线部署工程（FDE）能力成熟度模型》首批通过测评的金融科技企业，获评当前最高L3卓越服务级。原文称，神州信息自研的“六合上甲”一体化数据智能开发平台（本体版）、Skillbase智能体产品工厂、“灯塔”智能体评测工作台等均纳入本次信通院测评验证范围，公司已将FDE模式应用到多家银行的不同业务场景。",
+      "url": "https://tech.cnr.cn/techgd/20261216/t20261216_527905983.shtml",
+      "source": "央广网",
+      "company": "神州信息",
+      "published_at": "2026-12-15"
+    },
+    {
+      "category": "industry",
+      "title": "合合信息启信慧眼金融版应用上架千问办公",
+      "summary": "启信慧眼金融版应用上架千问办公，面向银行公司金融与普惠条线客户经理，以及银行、融资租赁、商业保理等机构的尽调、信贷审查与风控人员，可在千问办公内调用企业数据完成对公营销、对公尽调和对公风控。据原文，启信慧眼已服务银行、保险、证券等数百家金融行业企业，该应用作为连接器由Agent自动调用API，嵌入千问办公工作流。",
+      "url": "https://caifuhao.eastmoney.com/news/20261216233340422367600?from=guba&name=6Zi%2F6YeM5be05be05ZCn&gubaurl=aHR0cHM6Ly9ndWJhLmVhc3Rtb25leS5jb20vbGlzdCx1c2JhYmEsZi5odG1s",
+      "source": "财富号",
+      "company": "合合信息",
+      "published_at": "2026-12-16"
+    },
+    {
+      "category": "industry",
+      "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
+      "summary": "Dun & Bradstreet推出面向合规与第三方风险工作流的AI技能，可在D&B Risk Analytics中使用，并通过MCP服务器接入ChatGPT、Claude、Microsoft Copilot、Cursor、Databricks、Google Gemini、ModelML与Perplexity。",
+      "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi",
+      "source": "a-teaminsight.com",
+      "company": "Dun & Bradstreet",
+      "published_at": "2026-12-16 00:00"
+    }
+  ]
+}

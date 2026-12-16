@@ -1,0 +1,32 @@
+{
+  "found": true,
+  "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
+  "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi",
+  "source": "a-teaminsight.com",
+  "facts": [
+    "邓白氏为合规与第三方风险工作流程开发了人工智能技能。",
+    "这些技能可在 D&B Risk Analytics 产品中使用，也可通过 Model Context Protocol 服务器提供。",
+    "MCP 接入覆盖 ChatGPT、Claude、Microsoft Copilot、Cursor、Databricks 和 Google Gemini。",
+    "可用平台名单中还包括 ModelML 和 Perplexity。",
+    "技能覆盖入驻、裁决、警报管理和代理审计等环节。",
+    "应用场景包括实体筛查、警报清理、分流和合规报告。",
+    "这些技能将 D&B Commercial Graph 数据与工作流指令相结合。",
+    "其目标是生成可重复使用的输出结果。",
+    "该产品旨在把处理时间缩短 70% 至 90%。",
+    "发布前，邓白氏今年针对 10,000 家企业开展了 AI Momentum 调查。",
+    "调查显示，98% 的企业正在推进 AI 项目，28% 获得广泛或强劲的回报。",
+    "在拥有完全 AI 就绪数据的企业中，五分之四报告了广泛或强劲的回报。",
+    "而数据仅部分就绪的企业中，这一比例只有 12%。",
+    "该发布建立在邓白氏 2026 年早些时候推出的 agentic 能力之上。",
+    "该能力按照邓白氏的 AI 治理标准运行。",
+    "风险与合规 AI 技能将结构化实体和关系数据与明确的执行步骤配对。",
+    "以便支持具有一致性和可追溯性的自动化工作流。"
+  ],
+  "retrieved_at": "2026-12-16T17:23:14.576618+00:00",
+  "source_title": "D&B Releases AI Skills for Compliance and Risk Through Major Models and MCP - A-Team",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-17",
+  "category": "industry",
+  "number": 3,
+  "evidence_text": "1. 邓白氏为合规与第三方风险工作流程开发了人工智能技能。\n2. 这些技能可在 D&B Risk Analytics 产品中使用，也可通过 Model Context Protocol 服务器提供。\n3. MCP 接入覆盖 ChatGPT、Claude、Microsoft Copilot、Cursor、Databricks 和 Google Gemini。\n4. 可用平台名单中还包括 ModelML 和 Perplexity。\n5. 技能覆盖入驻、裁决、警报管理和代理审计等环节。\n6. 应用场景包括实体筛查、警报清理、分流和合规报告。\n7. 这些技能将 D&B Commercial Graph 数据与工作流指令相结合。\n8. 其目标是生成可重复使用的输出结果。\n9. 该产品旨在把处理时间缩短 70% 至 90%。\n10. 发布前，邓白氏今年针对 10,000 家企业开展了 AI Momentum 调查。\n11. 调查显示，98% 的企业正在推进 AI 项目，28% 获得广泛或强劲的回报。\n12. 在拥有完全 AI 就绪数据的企业中，五分之四报告了广泛或强劲的回报。\n13. 而数据仅部分就绪的企业中，这一比例只有 12%。\n14. 该发布建立在邓白氏 2026 年早些时候推出的 agentic 能力之上。\n15. 该能力按照邓白氏的 AI 治理标准运行。\n16. 风险与合规 AI 技能将结构化实体和关系数据与明确的执行步骤配对。\n17. 以便支持具有一致性和可追溯性的自动化工作流。"
+}

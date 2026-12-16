@@ -121,5 +121,60 @@
       "url": "https://www.qbitai.com/2026/12/517454.html"
     }
   ],
-  "confirmed_sent_events": []
+  "confirmed_sent_events": [
+    {
+      "part": 1,
+      "category": "market",
+      "title": "兴业银行征集安全运营智能体建设供应商",
+      "url": "https://www.chinabidding.cn/mfgg/nlKk-t.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "蚂蚁数科披露已落地超300个金融智能体及FDE交付模式",
+      "url": "https://finance.eastmoney.com/a/202612143954803047.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "纳斯达克在AxiomSL上线智能体AI监管报告功能",
+      "url": "https://financialpost.com/press-releases/globe-newswire/nasdaq-axiomsl-integrates-agentic-ai-capabilities-to-transform-regulatory-reporting/"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "Cognizant收购Ohpen并推出AI抵押贷款服务平台",
+      "url": "https://lesechos-comfi.lesechos.fr/press-release/cognizant-technology-solutions-etr-cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-jDYuVEHwfya"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "港科大等揭示智能体回滚后缓存残留安全盲区",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749042&idx=3&sn=4c3f986f243dc779f6650a226fe83747"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "光大银行招标智能体构建与运行平台新建项目",
+      "url": "https://www.mpaypass.com.cn/news/202612/15164628.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "商汤发布SenseNova 6.9 Flash，支持代码生成3D场景",
+      "url": "https://www.qbitai.com/2026/12/517454.html"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "福建海峡银行披露对公拓客等AI应用进展",
+      "url": "https://thinktank.cnfin.com/yxyyj-lb/detail/20261215/4509219_1.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "上海交大等提出SKILLER，9B小模型单Skill超Opus",
+      "url": "https://www.tokendh.com/news/3435169d1a"
+    }
+  ]
 }

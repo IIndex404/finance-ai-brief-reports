@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "NVIDIA开源Kumo-Labs表格语言预测模型",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "Hugging Face Blog",
+  "facts": [
+    "Kumo-Labs Tabular Language Prediction（TLP）是多模态大语言模型。",
+    "模型接收表格及描述列、内容和预测任务的文本。",
+    "评估显示，提供相关描述可减少准确预测所需示例行数。",
+    "Kumo-Labs TLP仅在合成数据上预训练。",
+    "模型以OpenMDW-1.1许可证开放，允许商业用途。",
+    "已发布模型采用NVIDIA KumoTabular作表格基础模型，NVIDIA Nemotron 3 Nano作LLM。",
+    "投影器把TFM对查询的表示映射到LLM词元嵌入空间。",
+    "这些词元占LLM上下文的比例与TFM读取的行数无关。",
+    "计时测试中，71,000行表格文本化需超过2,100万词元。",
+    "模型在超过100万个生成样本上训练10,000步。",
+    "在31个来自常用表格基准的表格数据集上评估。",
+    "TFM需64–256个上下文行才能匹配TLP仅用2行的表现。",
+    "LLM耗尽上下文时，其性能远低于TFM。",
+    "LLM仍可运行时，Kumo-Labs TLP推理速度达15倍。",
+    "Kumo-Labs TLP仅训练用于分类任务，最多支持10个目标类别。",
+    "要取得良好预测表现，必须提供表格和列的文字描述。",
+    "训练和主要结果中，TLP的表格上下文至少含每类1个样本。",
+    "Nemotron 3 Nano的文本上下文限制为262k词元。"
+  ],
+  "retrieved_at": "2026-12-16T17:23:40.870507+00:00",
+  "source_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-17",
+  "category": "technology",
+  "number": 3,
+  "evidence_text": "1. Kumo-Labs Tabular Language Prediction（TLP）是多模态大语言模型。\n2. 模型接收表格及描述列、内容和预测任务的文本。\n3. 评估显示，提供相关描述可减少准确预测所需示例行数。\n4. Kumo-Labs TLP仅在合成数据上预训练。\n5. 模型以OpenMDW-1.1许可证开放，允许商业用途。\n6. 已发布模型采用NVIDIA KumoTabular作表格基础模型，NVIDIA Nemotron 3 Nano作LLM。\n7. 投影器把TFM对查询的表示映射到LLM词元嵌入空间。\n8. 这些词元占LLM上下文的比例与TFM读取的行数无关。\n9. 计时测试中，71,000行表格文本化需超过2,100万词元。\n10. 模型在超过100万个生成样本上训练10,000步。\n11. 在31个来自常用表格基准的表格数据集上评估。\n12. TFM需64–256个上下文行才能匹配TLP仅用2行的表现。\n13. LLM耗尽上下文时，其性能远低于TFM。\n14. LLM仍可运行时，Kumo-Labs TLP推理速度达15倍。\n15. Kumo-Labs TLP仅训练用于分类任务，最多支持10个目标类别。\n16. 要取得良好预测表现，必须提供表格和列的文字描述。\n17. 训练和主要结果中，TLP的表格上下文至少含每类1个样本。\n18. Nemotron 3 Nano的文本上下文限制为262k词元。"
+}

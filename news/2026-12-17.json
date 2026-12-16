@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-17",
+  "events": [
+    {
+      "category": "market",
+      "title": "光大银行招标模型运行管理平台开发服务入围",
+      "summary": "中国光大银行就“模型运行管理平台开发服务选型入围项目”公开招标，拟遴选2家供应商，合作期限1年。项目依托该行自主研发技术平台，主要工作为持续优化生成式大模型与判别式小模型的统一运行推理、管理和服务等功能；投标截止与开标时间为2027年1月8日，投标人不少于5家时方可开标。",
+      "url": "https://www.zsxtzb.cn/class3/1462454.html",
+      "source": "zsxtzb.cn",
+      "company": "光大银行",
+      "published_at": "2026-12-16 00:00"
+    },
+    {
+      "category": "market",
+      "title": "绥芬河片区金融AI智能体模式获评省级创新实践案例",
+      "summary": "黑龙江自贸试验区绥芬河片区“‘人工智能+’赋能金融服务提质增效”创新模式获评黑龙江省第十一批创新实践案例。该片区依托AI大模型搭建金融AI智能体，汇集域内银行、保险、证券机构218款金融产品，提供7×24小时智能问答，已应用于金融超市线上线下平台及跨境金融工作站。据披露，该智能体已完成金融信息查询3600余条、智能答疑850余个，助力60余家市场主体对接贷款1.27亿元。",
+      "url": "https://suifenhe.gov.cn/sfh/c100958/202612/c03_1071517.shtml",
+      "source": "绥芬河市政府",
+      "company": "绥芬河市人民政府",
+      "published_at": "2026-12-16 22:29"
+    },
+    {
+      "category": "market",
+      "title": "天津银行AI合规官二期项目公示中标结果",
+      "summary": "天津银行公示“AI合规官二期项目”中标结果，普睿金信科技（北京）有限公司中标，中标价格为168万元，供货期限为自签订合同之日起6个月内完成供货。该项目通过公开招标方式进行，共5家投标人参加，目前处于中标结果公示阶段。",
+      "url": "https://tj.zhiliaobiaoxun.com/article/124006446",
+      "source": "知了标讯",
+      "company": "天津银行",
+      "published_at": "2026-12-16"
+    },
+    {
+      "category": "industry",
+      "title": "神州信息首批通过信通院FDE能力成熟度测评获评L3",
+      "summary": "神州信息成为中国信通院《企业级前线部署工程（FDE）能力成熟度模型》首批通过测评的金融科技企业，获评当前最高L3卓越服务级。原文称，神州信息自研的“六合上甲”一体化数据智能开发平台（本体版）、Skillbase智能体产品工厂、“灯塔”智能体评测工作台等均纳入本次信通院测评验证范围，公司已将FDE模式应用到多家银行的不同业务场景。",
+      "url": "https://tech.cnr.cn/techgd/20261216/t20261216_527905983.shtml",
+      "source": "央广网",
+      "company": "神州信息",
+      "published_at": "2026-12-15"
+    },
+    {
+      "category": "industry",
+      "title": "合合信息启信慧眼金融版应用上架千问办公",
+      "summary": "启信慧眼金融版应用上架千问办公，面向银行公司金融与普惠条线客户经理，以及银行、融资租赁、商业保理等机构的尽调、信贷审查与风控人员，可在千问办公内调用企业数据完成对公营销、对公尽调和对公风控。据原文，启信慧眼已服务银行、保险、证券等数百家金融行业企业，该应用作为连接器由Agent自动调用API，嵌入千问办公工作流。",
+      "url": "https://caifuhao.eastmoney.com/news/20261216233340422367600?from=guba&name=6Zi%2F6YeM5be05be05ZCn&gubaurl=aHR0cHM6Ly9ndWJhLmVhc3Rtb25leS5jb20vbGlzdCx1c2JhYmEsZi5odG1s",
+      "source": "财富号",
+      "company": "合合信息",
+      "published_at": "2026-12-16"
+    },
+    {
+      "category": "industry",
+      "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
+      "summary": "Dun & Bradstreet推出面向合规与第三方风险工作流的AI技能，可在D&B Risk Analytics中使用，并通过MCP服务器接入ChatGPT、Claude、Microsoft Copilot、Cursor、Databricks、Google Gemini、ModelML与Perplexity。",
+      "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi",
+      "source": "a-teaminsight.com",
+      "company": "Dun & Bradstreet",
+      "published_at": "2026-12-16 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "清程极智联合昇腾发布DeepSeek超高速推理方案",
+      "summary": "华为昇腾宣布清程极智联合发布基于昇腾950DT的DeepSeek-V4.1-Flash超高速推理方案，清程极智称单台8卡服务器单用户单请求输出速度最高1321 Token/s，AgentX测试平均843 Token/s。方案以赤兔推理引擎将FP8激活拆为六路FP4分量，配合四类融合算子减少权重搬运与跨卡通信，并提供可在单机八卡环境启动的二进制镜像。",
+      "url": "https://www.ithome.com/1/043/130.htm",
+      "source": "IT之家",
+      "company": "清程极智",
+      "published_at": "2026-12-16 20:22"
+    },
+    {
+      "category": "technology",
+      "title": "宁波东方理工大学等提出ATTUNER：KV复用提速3.73倍",
+      "summary": "宁波东方理工大学、香港理工大学与腾讯优图实验室提出ATTUNER，冻结原模型与离线预计算KV缓存，只在每层查询投影上加不到0.05%参数的低秩适配器，以全上下文输出分布蒸馏训练。在Qwen3-4B和Qwen3-8B的7个基准上，8B域内均分距全量预填充仅差0.51分，热缓存首字延迟增幅不到2%，最高提速3.73倍，代码已开源。",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2",
+      "source": "机器之心",
+      "company": "宁波东方理工大学",
+      "published_at": "2026-12-16"
+    },
+    {
+      "category": "technology",
+      "title": "NVIDIA开源Kumo-Labs表格语言预测模型",
+      "summary": "NVIDIA在Hugging Face开放Kumo-Labs表格语言预测模型，以Kumo Tabular表格基础模型编码器读入表格，映射为少量token交由Nemotron 3 Nano预测，权重以OpenMDW-1.1许可开放商用。官方称该模型仅用合成数据预训练，测试中可处理约7.1万行表格，相当于约2100万token文本。",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "company": "NVIDIA",
+      "published_at": "2026-12-16 02:00"
+    }
+  ],
+  "sources": [
+    {
+      "title": "光大银行招标模型运行管理平台开发服务入围",
+      "url": "https://www.zsxtzb.cn/class3/1462454.html"
+    },
+    {
+      "title": "绥芬河片区金融AI智能体模式获评省级创新实践案例",
+      "url": "https://suifenhe.gov.cn/sfh/c100958/202612/c03_1071517.shtml"
+    },
+    {
+      "title": "天津银行AI合规官二期项目公示中标结果",
+      "url": "https://tj.zhiliaobiaoxun.com/article/124006446"
+    },
+    {
+      "title": "神州信息首批通过信通院FDE能力成熟度测评获评L3",
+      "url": "https://tech.cnr.cn/techgd/20261216/t20261216_527905983.shtml"
+    },
+    {
+      "title": "合合信息启信慧眼金融版应用上架千问办公",
+      "url": "https://caifuhao.eastmoney.com/news/20261216233340422367600?from=guba&name=6Zi%2F6YeM5be05be05ZCn&gubaurl=aHR0cHM6Ly9ndWJhLmVhc3Rtb25leS5jb20vbGlzdCx1c2JhYmEsZi5odG1s"
+    },
+    {
+      "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
+      "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi"
+    },
+    {
+      "title": "清程极智联合昇腾发布DeepSeek超高速推理方案",
+      "url": "https://www.ithome.com/1/043/130.htm"
+    },
+    {
+      "title": "宁波东方理工大学等提出ATTUNER：KV复用提速3.73倍",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2"
+    },
+    {
+      "title": "NVIDIA开源Kumo-Labs表格语言预测模型",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    }
+  ],
+  "confirmed_sent_events": []
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-17",
+  "page": 9,
+  "total_pages": 12,
+  "text1": "ging Face开放Kumo-Labs表格语言预测模型，以Kumo Tabular表格基础模型编码器读入表格，映射为少量token交由Nemotron 3 N",
+  "text2": "ano预测，权重以OpenMDW-1.1许可开放商用。官方称该模型仅用合成数据预训练，测试中可处理约7.1万行表格，相当于约2100万token文本。\n- **",
+  "text3": "新闻链接：**[Hugging Face Blog](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-t",
+  "text4": "abular-language-prediction-model)\n\n## 四、对启金的启示\n\n### 1. 瞄准银行对公智能助手采购窗口切入尽调与风控组件\n-"
+}
