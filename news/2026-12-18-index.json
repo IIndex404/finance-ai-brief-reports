@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-18",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "上海农商银行征集信贷尽调智能辅助系统POC供应商",
+      "url": "https://www.mpaypass.com.cn/news/202612/17084927.html"
+    },
+    {
+      "category": "market",
+      "title": "中国平安披露日均Token消耗6000亿，单位成本降88%",
+      "url": "https://finance.jrj.com.cn/2026/12/17203659549977.shtml"
+    },
+    {
+      "category": "market",
+      "title": "兴业银行与华为联合发布商业银行智能体参考架构",
+      "url": "https://finance.jxnews.com.cn/system/2026/12/17/031317047.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html"
+    },
+    {
+      "category": "industry",
+      "title": "宇信科技披露量子安全密码治理平台及大行试点",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF"
+    },
+    {
+      "category": "industry",
+      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
+      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1"
+    },
+    {
+      "category": "technology",
+      "title": "谷歌发布网络安全模型Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "category": "technology",
+      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
+      "url": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "category": "technology",
+      "title": "语生科学开源Mirabase多智能体共享上下文底座",
+      "url": "https://www.donews.com/news/detail/4/6803105.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}

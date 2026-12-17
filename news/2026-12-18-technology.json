@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-18",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "谷歌发布网络安全模型Gemini Titanium",
+      "summary": "谷歌发布前沿网络安全模型Gemini Titanium，仅通过Fairwind Beacon层级向经审核合作伙伴开放。谷歌称其在Chromium中发现140个此前未知漏洞，已验证漏洞数是同类模型的5倍，逾97%用例的补丁质量优于对照模型。Wiz已将其接入Red Agent并推入生产流程，五名外部研究员在48小时测试中报告超100个零日漏洞。",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind Blog",
+      "company": "谷歌DeepMind",
+      "published_at": "2026-12-17 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
+      "summary": "Hugging Face发布SmolSwarm，一套以自我蒸馏训练多智能体协作的开源方案，并开源SmolSwarm-9B模型、训练数据集与训练评估代码。该方案基于Qwen3.5-9B，四个协作智能体的准确率与十六个基座智能体相当，在最难AoPS题目上差距达11.2个百分点；同等Token预算下四智能体延迟提速逾2.4倍。",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "published_at": "2026-12-17 08:00"
+    },
+    {
+      "category": "technology",
+      "title": "语生科学开源Mirabase多智能体共享上下文底座",
+      "summary": "语生科学孵化的开源项目Mirabase发布，为多智能体提供统一共享上下文底座，采用File-to-Memory架构与上下文编译器（ContextCompiler）。据其披露，在基于Claude Haiku的LoCoMo基准中，使用Mirabase的智能体输入Token消耗平均减少82%；在CSIG第二届Agent记忆公开挑战赛中，Mirabase位列商业产品榜文本赛道“个性化与关怀”子项第三。",
+      "url": "https://www.donews.com/news/detail/4/6803105.html",
+      "source": "DoNews",
+      "company": "语生科学",
+      "published_at": "2026-12-17"
+    }
+  ]
+}

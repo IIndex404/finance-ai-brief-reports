@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-17",
+  "report_date": "2026-12-18",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "光大银行招标模型运行管理平台开发服务入围",
-      "url": "https://www.zsxtzb.cn/class3/1462454.html"
+      "title": "上海农商银行征集信贷尽调智能辅助系统POC供应商",
+      "url": "https://www.mpaypass.com.cn/news/202612/17084927.html"
     },
     {
       "category": "market",
-      "title": "绥芬河片区金融AI智能体模式获评省级创新实践案例",
-      "url": "https://suifenhe.gov.cn/sfh/c100958/202612/c03_1071517.shtml"
+      "title": "中国平安披露日均Token消耗6000亿，单位成本降88%",
+      "url": "https://finance.jrj.com.cn/2026/12/17203659549977.shtml"
     },
     {
       "category": "market",
-      "title": "天津银行AI合规官二期项目公示中标结果",
-      "url": "https://tj.zhiliaobiaoxun.com/article/124006446"
+      "title": "兴业银行与华为联合发布商业银行智能体参考架构",
+      "url": "https://finance.jxnews.com.cn/system/2026/12/17/031317047.shtml"
     },
     {
       "category": "industry",
-      "title": "神州信息首批通过信通院FDE能力成熟度测评获评L3",
-      "url": "https://tech.cnr.cn/techgd/20261216/t20261216_527905983.shtml"
+      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html"
     },
     {
       "category": "industry",
-      "title": "合合信息启信慧眼金融版应用上架千问办公",
-      "url": "https://caifuhao.eastmoney.com/news/20261216233340422367600?from=guba&name=6Zi%2F6YeM5be05be05ZCn&gubaurl=aHR0cHM6Ly9ndWJhLmVhc3Rtb25leS5jb20vbGlzdCx1c2JhYmEsZi5odG1s"
+      "title": "宇信科技披露量子安全密码治理平台及大行试点",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF"
     },
     {
       "category": "industry",
-      "title": "邓白氏发布合规与第三方风险AI技能并接入MCP",
-      "url": "https://a-teaminsight.com/briefs/db-releases-ai-skills-for-compliance-and-risk-through-major-models-and-mcp/?brand=dmi"
+      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
+      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1"
     },
     {
       "category": "technology",
-      "title": "清程极智联合昇腾发布DeepSeek超高速推理方案",
-      "url": "https://www.ithome.com/1/043/130.htm"
+      "title": "谷歌发布网络安全模型Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
       "category": "technology",
-      "title": "宁波东方理工大学等提出ATTUNER：KV复用提速3.73倍",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2"
+      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
+      "url": "https://huggingface.co/blog/smolswarm"
     },
     {
       "category": "technology",
-      "title": "NVIDIA开源Kumo-Labs表格语言预测模型",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      "title": "语生科学开源Mirabase多智能体共享上下文底座",
+      "url": "https://www.donews.com/news/detail/4/6803105.html"
     }
   ],
   "confirmed_sent_events": []

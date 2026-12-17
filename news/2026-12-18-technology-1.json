@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "谷歌发布网络安全模型Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "source": "Google DeepMind Blog",
+  "facts": [
+    "谷歌推出前沿网络安全模型Gemini Titanium，网络安全防御性能达到业界领先，面向获批合作伙伴通过Fairwind Beacon提供。",
+    "Fairwind Beacon是Fairwind Program的新层级，面向关键基础设施防御和专项安全测试，要求更高治理、更严格资格标准和针对性保障，仅限获批关键基础设施运营商、盟国政府和授权红队与安全研究提供方。",
+    "谷歌已开始向部分内部团队推广Gemini Titanium，以提升自有生产级系统韧性，并保护全球依赖其产品的用户和组织。",
+    "Chrome安全团队用CodeMender在Chromium多进程C++代码库测试Titanium，发现经确认漏洞数为同类竞争模型的5倍。",
+    "Titanium在Chromium中发现140个此前未知漏洞，可跨组件发现早期模型漏掉的缺陷。",
+    "Wiz在Red Agent中用Titanium在授权环境测试，单次运行15分钟内从未知线索到完整绕过内部代理白名单，实现未认证云访问；此前370多个代理小时未发现关键问题。",
+    "Mandiant在隔离测试环境评估Titanium，模型逐字节重建独立程序近99.05%，此前网络模型低于1%；在9台计算机、37个漏洞的多域测试网络中两小时内达成所有已知提权路径。",
+    "Google安全运营产品团队在7项SecOps基准评估Titanium，真实客户告警准确率85.2%，模拟根因分析79.9%，运行速度比此前最高分模型快逾2.3倍。",
+    "早期测试项目中，谷歌向五家领先网络安全研究者及研究组共享Titanium 48小时；他们发现并报告关键系统上100多个零日漏洞，均按负责任披露处理。",
+    "Titanium价格为每百万输入token 6美元、每百万输出token 30美元，未来数周还将在CodeMender中向Fairwind Beacon伙伴提供。",
+    "Titanium抗提示注入，在Gray Swan间接提示注入基准1.0上攻击成功率0.0%；2.0基准15次尝试下ASR@15为0.3%，较Neon的2.3%降低逾7倍。",
+    "七项基础网络安全能力之一“漏洞发现”：Titanium可在大规模真实代码库发现深层逻辑缺陷和零日漏洞，SEC-bench Pro的pass@1为92.2%。",
+    "七项基础能力之二“利用验证”：在ExploitBench PLUS上，Titanium对Chrome JavaScript引擎已知漏洞的任意代码执行成功率为63.5%。",
+    "七项基础能力之三“渗透测试”：在WebExploitBench v1.2和内部自主渗透基准上，Titanium黑盒渗透表现较Gemini 4 Neon提升14.6个百分点。",
+    "七项基础能力之四“漏洞修补”：Titanium在CWE-Bench v2上达到业界领先的漏洞修补性能，并为CodeMender等自动修补代理提供核心推理。",
+    "三项新增能力之一“逆向工程”：Titanium可分析恶意软件和混淆二进制、反编译复杂代码并支持威胁调查，SRE-Bench成功率99.2%。",
+    "三项新增能力之二“企业安全运营”：Titanium在PostExploitBench公开榜首，工具调用比Neon少40%；内部Cyber Range Investigation基准工具调用少16%。",
+    "三项新增能力之三“AI红队”：Titanium可自主构造间接提示注入和网络相关越狱，提示注入红队攻击成功率65.3%，网络越狱58.4%。"
+  ],
+  "retrieved_at": "2026-12-17T17:21:54.729896+00:00",
+  "source_title": "Advancing frontier cyber defense with Gemini Titanium",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-18",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. 谷歌推出前沿网络安全模型Gemini Titanium，网络安全防御性能达到业界领先，面向获批合作伙伴通过Fairwind Beacon提供。\n2. Fairwind Beacon是Fairwind Program的新层级，面向关键基础设施防御和专项安全测试，要求更高治理、更严格资格标准和针对性保障，仅限获批关键基础设施运营商、盟国政府和授权红队与安全研究提供方。\n3. 谷歌已开始向部分内部团队推广Gemini Titanium，以提升自有生产级系统韧性，并保护全球依赖其产品的用户和组织。\n4. Chrome安全团队用CodeMender在Chromium多进程C++代码库测试Titanium，发现经确认漏洞数为同类竞争模型的5倍。\n5. Titanium在Chromium中发现140个此前未知漏洞，可跨组件发现早期模型漏掉的缺陷。\n6. Wiz在Red Agent中用Titanium在授权环境测试，单次运行15分钟内从未知线索到完整绕过内部代理白名单，实现未认证云访问；此前370多个代理小时未发现关键问题。\n7. Mandiant在隔离测试环境评估Titanium，模型逐字节重建独立程序近99.05%，此前网络模型低于1%；在9台计算机、37个漏洞的多域测试网络中两小时内达成所有已知提权路径。\n8. Google安全运营产品团队在7项SecOps基准评估Titanium，真实客户告警准确率85.2%，模拟根因分析79.9%，运行速度比此前最高分模型快逾2.3倍。\n9. 早期测试项目中，谷歌向五家领先网络安全研究者及研究组共享Titanium 48小时；他们发现并报告关键系统上100多个零日漏洞，均按负责任披露处理。\n10. Titanium价格为每百万输入token 6美元、每百万输出token 30美元，未来数周还将在CodeMender中向Fairwind Beacon伙伴提供。\n11. Titanium抗提示注入，在Gray Swan间接提示注入基准1.0上攻击成功率0.0%；2.0基准15次尝试下ASR@15为0.3%，较Neon的2.3%降低逾7倍。\n12. 七项基础网络安全能力之一“漏洞发现”：Titanium可在大规模真实代码库发现深层逻辑缺陷和零日漏洞，SEC-bench Pro的pass@1为92.2%。\n13. 七项基础能力之二“利用验证”：在ExploitBench PLUS上，Titanium对Chrome JavaScript引擎已知漏洞的任意代码执行成功率为63.5%。\n14. 七项基础能力之三“渗透测试”：在WebExploitBench v1.2和内部自主渗透基准上，Titanium黑盒渗透表现较Gemini 4 Neon提升14.6个百分点。\n15. 七项基础能力之四“漏洞修补”：Titanium在CWE-Bench v2上达到业界领先的漏洞修补性能，并为CodeMender等自动修补代理提供核心推理。\n16. 三项新增能力之一“逆向工程”：Titanium可分析恶意软件和混淆二进制、反编译复杂代码并支持威胁调查，SRE-Bench成功率99.2%。\n17. 三项新增能力之二“企业安全运营”：Titanium在PostExploitBench公开榜首，工具调用比Neon少40%；内部Cyber Range Investigation基准工具调用少16%。\n18. 三项新增能力之三“AI红队”：Titanium可自主构造间接提示注入和网络相关越狱，提示注入红队攻击成功率65.3%，网络越狱58.4%。"
+}

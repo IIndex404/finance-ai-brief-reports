@@ -1,0 +1,32 @@
+{
+  "found": true,
+  "title": "语生科学开源Mirabase多智能体共享上下文底座",
+  "url": "https://www.donews.com/news/detail/4/6803105.html",
+  "source": "DoNews",
+  "facts": [
+    "语生科学孵化的开源项目Mirabase（mirabase.io）已正式发布，为多Agent提供统一共享上下文底座。",
+    "Mirabase采用File-to-Memory架构和ContextCompiler上下文编译器，融合文件系统、知识库和记忆系统的优势。",
+    "开发者可通过MCP、REST API以及TypeScript、Python和Go SDK接入Mirabase。",
+    "Mirabase以47.81分位列“记忆之巅排行榜”（AML）商业产品榜文本赛道“个性化与关怀”子项第三。",
+    "Mirabase的成绩领先同场参评的阿里云（45.55分）和OPPO（43.81分）等大厂方案。",
+    "当前不少AI应用将文件、知识索引和长期记忆分散存储在不同系统，源文件变化后既有记忆未必更新。",
+    "跨节点任务交接需反复向大模型输入冗长历史记录，拖慢响应并产生高昂“上下文税（ContextTax）”。",
+    "Mirabase以统一架构管理文件、索引和记忆三者，并让每条记忆可追溯来源与版本。",
+    "Mirabase支持多个AIAgent在同一个共享空间（Space）内协同工作。",
+    "源文件更新后，系统内派生的知识索引与长期记忆会自动标记失效并在后台同步。",
+    "开发者可为不同Agent设置独立权限，随时审计操作记录并一键回滚。",
+    "Mirabase的上下文编译器可按当前任务，在指定Token预算内自动筛选最相关信息。",
+    "在Claude Haiku的LoCoMo基准测试中，使用Mirabase的Agent比直接读入完整对话平均减少82%输入Token消耗。",
+    "Mirabase已用于团队内部编程与研究Agent工作流，海内外多家AI社交平台、AI互动内容平台及虚拟人陪伴应用正推进接入评估。",
+    "开发者可从GitHub免费下载并自主部署开源引擎，也可登录mirabase.io使用Mirabase Cloud托管服务。",
+    "团队将建立并开源评测基准C5-Bench，涵盖完整性（Complete）、时效性（Current）、可证性（Cited）、精炼度（Compact）四个维度。",
+    "该评测还包含跨Agent一致性（Consistent）维度，并以五个维度衡量系统真实表现。"
+  ],
+  "retrieved_at": "2026-12-17T17:22:19.604582+00:00",
+  "source_title": "Mirabase正式开源，破解智能体”上下文孤岛”- DoNews",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-18",
+  "category": "technology",
+  "number": 3,
+  "evidence_text": "1. 语生科学孵化的开源项目Mirabase（mirabase.io）已正式发布，为多Agent提供统一共享上下文底座。\n2. Mirabase采用File-to-Memory架构和ContextCompiler上下文编译器，融合文件系统、知识库和记忆系统的优势。\n3. 开发者可通过MCP、REST API以及TypeScript、Python和Go SDK接入Mirabase。\n4. Mirabase以47.81分位列“记忆之巅排行榜”（AML）商业产品榜文本赛道“个性化与关怀”子项第三。\n5. Mirabase的成绩领先同场参评的阿里云（45.55分）和OPPO（43.81分）等大厂方案。\n6. 当前不少AI应用将文件、知识索引和长期记忆分散存储在不同系统，源文件变化后既有记忆未必更新。\n7. 跨节点任务交接需反复向大模型输入冗长历史记录，拖慢响应并产生高昂“上下文税（ContextTax）”。\n8. Mirabase以统一架构管理文件、索引和记忆三者，并让每条记忆可追溯来源与版本。\n9. Mirabase支持多个AIAgent在同一个共享空间（Space）内协同工作。\n10. 源文件更新后，系统内派生的知识索引与长期记忆会自动标记失效并在后台同步。\n11. 开发者可为不同Agent设置独立权限，随时审计操作记录并一键回滚。\n12. Mirabase的上下文编译器可按当前任务，在指定Token预算内自动筛选最相关信息。\n13. 在Claude Haiku的LoCoMo基准测试中，使用Mirabase的Agent比直接读入完整对话平均减少82%输入Token消耗。\n14. Mirabase已用于团队内部编程与研究Agent工作流，海内外多家AI社交平台、AI互动内容平台及虚拟人陪伴应用正推进接入评估。\n15. 开发者可从GitHub免费下载并自主部署开源引擎，也可登录mirabase.io使用Mirabase Cloud托管服务。\n16. 团队将建立并开源评测基准C5-Bench，涵盖完整性（Complete）、时效性（Current）、可证性（Cited）、精炼度（Compact）四个维度。\n17. 该评测还包含跨Agent一致性（Consistent）维度，并以五个维度衡量系统真实表现。"
+}

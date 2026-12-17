@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-18",
+  "events": [
+    {
+      "category": "market",
+      "title": "上海农商银行征集信贷尽调智能辅助系统POC供应商",
+      "summary": "上海农商银行公开征集信贷尽调智能辅助系统项目POC供应商，要求产品原型支持多模态大模型解析信贷资料、生成包含财务与风险分析的尽调报告、可视化配置报告模板及报告版本管理，基础大模型除OCR外仅限使用未改造的开源版本。供应商报名截止12月23日，需提供近5年同类项目案例。",
+      "url": "https://www.mpaypass.com.cn/news/202612/17084927.html",
+      "source": "移动支付网",
+      "company": "上海农商银行",
+      "published_at": "2026-12-17 08:47"
+    },
+    {
+      "category": "market",
+      "title": "中国平安披露日均Token消耗6000亿，单位成本降88%",
+      "summary": "据平安方面披露，其日均Token消耗从约300亿增至超6000亿，以约2倍算力增长支撑近20倍Token输出，单位Token成本下降88%，2026年11月约82%的新代码由AI生成。该公司通过Prefill与Decode分离架构、KV Cache复用等优化使AI编程单卡吞吐量提升12倍，并探索按单位成功任务成本衡量AI投入。",
+      "url": "https://finance.jrj.com.cn/2026/12/17203659549977.shtml",
+      "source": "金融界",
+      "company": "中国平安",
+      "published_at": "2026-12-17 20:36"
+    },
+    {
+      "category": "market",
+      "title": "兴业银行与华为联合发布商业银行智能体参考架构",
+      "summary": "兴业银行与华为在福建省数字金融协会会员大会上联合发布《商业银行智能体参考架构》，提出“三阶三态两循环”框架，涵盖业务定义、智能体工程、能力牵引三个层级与创新态、开发态、运行态三种状态。据该行介绍，参考架构将安全合规贯穿智能体全生命周期，其已建立全生命周期管理机制并按风险等级分类管理场景。",
+      "url": "https://finance.jxnews.com.cn/system/2026/12/17/031317047.shtml",
+      "source": "大江网",
+      "company": "兴业银行",
+      "published_at": "2026-12-17 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
+      "summary": "火山引擎在Force原动力大会上发布全托管智能体平台Managed Agents、知识引擎veKnow，并升级AgentKit，称企业级智能体应用已覆盖金融、航空、物流等多领域。国金证券以多系统App开发为试点，引入需求澄清智能体、自动化性能巡检及端到端交付流程；据火山引擎披露，四川航空客服日均接通量提升约2.5倍，Higgsfield任务词元消耗从50万降至3.1万。",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html",
+      "source": "广州日报新花城",
+      "company": "火山引擎",
+      "published_at": "2026-12-17 15:34"
+    },
+    {
+      "category": "industry",
+      "title": "宇信科技披露量子安全密码治理平台及大行试点",
+      "summary": "宇信科技在投资者关系活动中披露，公司规划推出“量子安全密码治理与密码敏捷管理平台”，以模型与Agent为引擎，帮助客户完成密码资产发现、差距分析与迁移验证。公司称某国有大型商业银行已初步验证在传输加密、交易签名等场景的后量子密码迁移；公司称国内候选算法评估预计2027年6月完成第一轮，标准落地后将进入系统迁移改造。",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF",
+      "source": "巨潮资讯·上市公司公告",
+      "company": "宇信科技",
+      "published_at": "2026-12-17 19:06"
+    },
+    {
+      "category": "industry",
+      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
+      "summary": "洲际交易所（ICE）宣布，受控发布面向Encompass贷款发放系统和MSP抵押贷款服务系统的Model Context Protocol连接器，使抵押贷款机构和服务商可通过AI应用访问数据、构建定制智能体和工作流。首批开放Encompass贷款管线与文档数据，以及MSP贷款、还款和托管数据；连接器基于现有API和权限控制，将AI可检索信息限制在单个用户授权范围内。",
+      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1",
+      "source": "ayondo",
+      "company": "洲际交易所（ICE）",
+      "published_at": "2026-12-17 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "谷歌发布网络安全模型Gemini Titanium",
+      "summary": "谷歌发布前沿网络安全模型Gemini Titanium，仅通过Fairwind Beacon层级向经审核合作伙伴开放。谷歌称其在Chromium中发现140个此前未知漏洞，已验证漏洞数是同类模型的5倍，逾97%用例的补丁质量优于对照模型。Wiz已将其接入Red Agent并推入生产流程，五名外部研究员在48小时测试中报告超100个零日漏洞。",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind Blog",
+      "company": "谷歌DeepMind",
+      "published_at": "2026-12-17 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
+      "summary": "Hugging Face发布SmolSwarm，一套以自我蒸馏训练多智能体协作的开源方案，并开源SmolSwarm-9B模型、训练数据集与训练评估代码。该方案基于Qwen3.5-9B，四个协作智能体的准确率与十六个基座智能体相当，在最难AoPS题目上差距达11.2个百分点；同等Token预算下四智能体延迟提速逾2.4倍。",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "published_at": "2026-12-17 08:00"
+    },
+    {
+      "category": "technology",
+      "title": "语生科学开源Mirabase多智能体共享上下文底座",
+      "summary": "语生科学孵化的开源项目Mirabase发布，为多智能体提供统一共享上下文底座，采用File-to-Memory架构与上下文编译器（ContextCompiler）。据其披露，在基于Claude Haiku的LoCoMo基准中，使用Mirabase的智能体输入Token消耗平均减少82%；在CSIG第二届Agent记忆公开挑战赛中，Mirabase位列商业产品榜文本赛道“个性化与关怀”子项第三。",
+      "url": "https://www.donews.com/news/detail/4/6803105.html",
+      "source": "DoNews",
+      "company": "语生科学",
+      "published_at": "2026-12-17"
+    }
+  ],
+  "sources": [
+    {
+      "title": "上海农商银行征集信贷尽调智能辅助系统POC供应商",
+      "url": "https://www.mpaypass.com.cn/news/202612/17084927.html"
+    },
+    {
+      "title": "中国平安披露日均Token消耗6000亿，单位成本降88%",
+      "url": "https://finance.jrj.com.cn/2026/12/17203659549977.shtml"
+    },
+    {
+      "title": "兴业银行与华为联合发布商业银行智能体参考架构",
+      "url": "https://finance.jxnews.com.cn/system/2026/12/17/031317047.shtml"
+    },
+    {
+      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html"
+    },
+    {
+      "title": "宇信科技披露量子安全密码治理平台及大行试点",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF"
+    },
+    {
+      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
+      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1"
+    },
+    {
+      "title": "谷歌发布网络安全模型Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
+      "url": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "title": "语生科学开源Mirabase多智能体共享上下文底座",
+      "url": "https://www.donews.com/news/detail/4/6803105.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}

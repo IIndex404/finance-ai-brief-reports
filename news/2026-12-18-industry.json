@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-18",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
+      "summary": "火山引擎在Force原动力大会上发布全托管智能体平台Managed Agents、知识引擎veKnow，并升级AgentKit，称企业级智能体应用已覆盖金融、航空、物流等多领域。国金证券以多系统App开发为试点，引入需求澄清智能体、自动化性能巡检及端到端交付流程；据火山引擎披露，四川航空客服日均接通量提升约2.5倍，Higgsfield任务词元消耗从50万降至3.1万。",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html",
+      "source": "广州日报新花城",
+      "company": "火山引擎",
+      "published_at": "2026-12-17 15:34"
+    },
+    {
+      "category": "industry",
+      "title": "宇信科技披露量子安全密码治理平台及大行试点",
+      "summary": "宇信科技在投资者关系活动中披露，公司规划推出“量子安全密码治理与密码敏捷管理平台”，以模型与Agent为引擎，帮助客户完成密码资产发现、差距分析与迁移验证。公司称某国有大型商业银行已初步验证在传输加密、交易签名等场景的后量子密码迁移；公司称国内候选算法评估预计2027年6月完成第一轮，标准落地后将进入系统迁移改造。",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF",
+      "source": "巨潮资讯·上市公司公告",
+      "company": "宇信科技",
+      "published_at": "2026-12-17 19:06"
+    },
+    {
+      "category": "industry",
+      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
+      "summary": "洲际交易所（ICE）宣布，受控发布面向Encompass贷款发放系统和MSP抵押贷款服务系统的Model Context Protocol连接器，使抵押贷款机构和服务商可通过AI应用访问数据、构建定制智能体和工作流。首批开放Encompass贷款管线与文档数据，以及MSP贷款、还款和托管数据；连接器基于现有API和权限控制，将AI可检索信息限制在单个用户授权范围内。",
+      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1",
+      "source": "ayondo",
+      "company": "洲际交易所（ICE）",
+      "published_at": "2026-12-17 00:00"
+    }
+  ]
+}
