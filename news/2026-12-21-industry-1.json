@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "金融壹账通采用亚马逊云科技云与AI拓展海外金融交付",
+  "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
+  "source": "AboutAmazon.com",
+  "facts": [
+    "2026年12月18日，AWS发布公告。",
+    "OneConnect选择AWS，向全球金融机构交付智能核心银行、支付和财富管理解决方案。",
+    "AWS还将用于加速金融服务业AI开发，并构建统一AI服务。",
+    "OneConnect将借助AWS Marketplace拓展国际分销。",
+    "平安集团于2015年孵化OneConnect，总部位于中国深圳。",
+    "OneConnect提供数字银行、数字保险和数字金融基础设施解决方案。",
+    "其服务覆盖21个国家和地区的240家金融机构。",
+    "许多银行仍依赖维护成本高、更新慢的遗留系统，缺乏现代化基础，难以采用AI。",
+    "OneConnect需交付满足各国监管要求的关键金融系统，为客户奠定AI基础。",
+    "2025年，OneConnect帮助菲律宾一家银行迁移全部核心银行系统。",
+    "该行使用Amazon EC2进行计算，并使用Amazon EKS运行应用。",
+    "OneConnect将AI整合进核心银行、贷款和财富管理，并计划以Amazon Bedrock、Amazon SageMaker结合金融领域模型与知识开发AI应用和代理。",
+    "OneConnect正在探索四层交付模式：软件许可、云环境、托管运营和AI服务。",
+    "OneConnect计划利用可用AWS区域设计数据驻留解决方案。",
+    "OneConnect International CEO Matthew Chen表示，这些地区金融机构需要的不仅是软件，还需适配本地市场的部署、可靠运营支持和持续创新基础。",
+    "AWS金融服务总监Beth Fatusin表示，金融机构的挑战已不是是否采用AI，而是如何以监管者、客户和风险团队可信任的方式采用AI。"
+  ],
+  "retrieved_at": "2026-12-20T17:23:57.384243+00:00",
+  "source_title": "OneConnect Selects AWS to Deliver Core Banking and AI to Financial Institutions",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-21",
+  "category": "industry",
+  "number": 1,
+  "evidence_text": "1. 2026年12月18日，AWS发布公告。\n2. OneConnect选择AWS，向全球金融机构交付智能核心银行、支付和财富管理解决方案。\n3. AWS还将用于加速金融服务业AI开发，并构建统一AI服务。\n4. OneConnect将借助AWS Marketplace拓展国际分销。\n5. 平安集团于2015年孵化OneConnect，总部位于中国深圳。\n6. OneConnect提供数字银行、数字保险和数字金融基础设施解决方案。\n7. 其服务覆盖21个国家和地区的240家金融机构。\n8. 许多银行仍依赖维护成本高、更新慢的遗留系统，缺乏现代化基础，难以采用AI。\n9. OneConnect需交付满足各国监管要求的关键金融系统，为客户奠定AI基础。\n10. 2025年，OneConnect帮助菲律宾一家银行迁移全部核心银行系统。\n11. 该行使用Amazon EC2进行计算，并使用Amazon EKS运行应用。\n12. OneConnect将AI整合进核心银行、贷款和财富管理，并计划以Amazon Bedrock、Amazon SageMaker结合金融领域模型与知识开发AI应用和代理。\n13. OneConnect正在探索四层交付模式：软件许可、云环境、托管运营和AI服务。\n14. OneConnect计划利用可用AWS区域设计数据驻留解决方案。\n15. OneConnect International CEO Matthew Chen表示，这些地区金融机构需要的不仅是软件，还需适配本地市场的部署、可靠运营支持和持续创新基础。\n16. AWS金融服务总监Beth Fatusin表示，金融机构的挑战已不是是否采用AI，而是如何以监管者、客户和风险团队可信任的方式采用AI。"
+}

@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-18",
+  "report_date": "2026-12-21",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "上海农商银行征集信贷尽调智能辅助系统POC供应商",
-      "url": "https://www.mpaypass.com.cn/news/202612/17084927.html"
+      "title": "工商银行董事会审议通过集团人工智能应用管理办法",
+      "url": "https://www1.cfi.net.cn/p20261218001188.html"
     },
     {
       "category": "market",
-      "title": "中国平安披露日均Token消耗6000亿，单位成本降88%",
-      "url": "https://finance.jrj.com.cn/2026/12/17203659549977.shtml"
+      "title": "建设银行安徽省分行二次征集公积金智能助报大模型供应商",
+      "url": "http://www.ahtba.org.cn/site/trade/affiche/detail/020612f5-fabf-11f1-b7f6-00163e1f3e9b"
     },
     {
       "category": "market",
-      "title": "兴业银行与华为联合发布商业银行智能体参考架构",
-      "url": "https://finance.jxnews.com.cn/system/2026/12/17/031317047.shtml"
+      "title": "中银理财采购200个企业智能体账号及大模型算力",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=1c19168580d44bf6b3f57eae20cf570b"
     },
     {
       "category": "industry",
-      "title": "火山引擎发布企业级智能体平台，国金证券试点FDE驻场共建",
-      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/accf964159f14af6b38f5b460d9dbe47.html"
+      "title": "金融壹账通采用亚马逊云科技云与AI拓展海外金融交付",
+      "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions"
     },
     {
       "category": "industry",
-      "title": "宇信科技披露量子安全密码治理平台及大行试点",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225732390.PDF"
+      "title": "Feedzai发布金融风险基础模型RiskFM",
+      "url": "https://www.feedzai.com/blog/riskfm-financial-risk-foundation-model/"
     },
     {
       "category": "industry",
-      "title": "ICE发布MCP连接器，抵押贷款系统可接入AI工具",
-      "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/ice-announces-controlled-release-of-model-context-protocol-allowing-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools-20261217978399r1"
+      "title": "Kyriba智能体AI产品TAI商用，面向司库决策",
+      "url": "https://qifukexue.com/news/66621.html"
     },
     {
       "category": "technology",
-      "title": "谷歌发布网络安全模型Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "title": "谷歌发布Gemini Helium轻量模型，编程成本降20%-30%",
+      "url": "https://www.qbitai.com/2026/12/517989.html"
     },
     {
       "category": "technology",
-      "title": "Hugging Face开源SmolSwarm多智能体协作方案",
-      "url": "https://huggingface.co/blog/smolswarm"
+      "title": "哈工大提出AES，压缩R1蒸馏模型思维链且提分",
+      "url": "https://www.x-techcon.com/article/219592.html"
     },
     {
       "category": "technology",
-      "title": "语生科学开源Mirabase多智能体共享上下文底座",
-      "url": "https://www.donews.com/news/detail/4/6803105.html"
+      "title": "Thinking Machines发布Inkling交互模型",
+      "url": "https://zhidx.com/p/621714.html"
     }
   ],
   "confirmed_sent_events": []

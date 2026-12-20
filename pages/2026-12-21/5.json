@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-21",
+  "page": 5,
+  "total_pages": 11,
+  "text1": "kFM\n- **新闻概要：**12月18日，据Feedzai披露，该公司首次公开发布面向金融风险的表格基础模型RiskFM，用于欺诈检测与反洗钱，采用自监督预训",
+  "text2": "练并结合多机构标注数据后训练，基于NVIDIA Gated DeltaNet-2架构，测试中单笔交易评分p99延迟13毫秒。在一家金融机构为期四个月的早期测试中",
+  "text3": "，按金额计其识别欺诈多于该行现有生产模型。\n- **新闻链接：**[Feedzai](https://www.feedzai.com/blog/riskfm-f",
+  "text4": "inancial-risk-foundation-model/)\n\n### 3. Kyriba智能体AI产品TAI商用，面向司库决策\n- **新闻概要：**12"
+}

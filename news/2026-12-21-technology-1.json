@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "谷歌发布Gemini Helium轻量模型，编程成本降20%-30%",
+  "url": "https://www.qbitai.com/2026/12/517989.html",
+  "source": "量子位",
+  "facts": [
+    "谷歌发布新Flash模型Gemini Helium（氦）。",
+    "默认思考档位下，Helium智能水平追平上一代满血版，输出Token减少超过40%。",
+    "内部编程测试中，Helium在medium档预估成本降低20%～30%，xhigh档单轮编程速度最高达上一代的2倍。",
+    "Artificial Analysis智能指数Intelligence Index v5.1上，Helium由上一代50分升至55分。",
+    "Code Arena WebDev榜单中，Helium提升56分，并成为榜单前十中速度最快的模型。",
+    "Helium具备100万Token上下文窗口，API定价为每百万输入Token 1.50美元、每百万输出Token 7.50美元。",
+    "Zapier的AutomationBench v1.5上，Helium多步工作流能力取得52.0%的分数。",
+    "Helium可独立完成局部代码修改、Bug修复、后端PR、UI迭代和代码库调查等日常开发任务。",
+    "SWE-sweep测试中，使用Antigravity CLI并配合并行Subagent，Helium成绩由13.5%升至18.9%。",
+    "面对已有代码库，Helium被约束得更克制，倾向精准修改目标代码并避免重写无关逻辑。",
+    "谷歌内部评测显示，相比Hydrogen，Helium未经要求擅自执行的操作减少一半以上，凭空捏造的说法减少近一半。",
+    "内部真实编程环境中，Helium重复读取文件次数减少54%，开发者取消或回滚AI修改的频率降低40%。",
+    "HLE-Diamond成绩由58.8%升至64.7%；Agents' Last Exam成绩由67.3%升至74.3%。",
+    "GraphWalks的256K～1M Token极长文本测试区间中，Helium成绩由58.5%升至86.8%，提高近30个百分点。",
+    "谷歌应开发者要求，加回此前的minimal（最低）思考档位。",
+    "Agent Arena Index测试中，Helium得分由1265升至1284，耗时中位数降低43%，单任务成本中位数降低17%，速度居榜单第二。"
+  ],
+  "retrieved_at": "2026-12-20T17:24:49.945607+00:00",
+  "source_title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-21",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. 谷歌发布新Flash模型Gemini Helium（氦）。\n2. 默认思考档位下，Helium智能水平追平上一代满血版，输出Token减少超过40%。\n3. 内部编程测试中，Helium在medium档预估成本降低20%～30%，xhigh档单轮编程速度最高达上一代的2倍。\n4. Artificial Analysis智能指数Intelligence Index v5.1上，Helium由上一代50分升至55分。\n5. Code Arena WebDev榜单中，Helium提升56分，并成为榜单前十中速度最快的模型。\n6. Helium具备100万Token上下文窗口，API定价为每百万输入Token 1.50美元、每百万输出Token 7.50美元。\n7. Zapier的AutomationBench v1.5上，Helium多步工作流能力取得52.0%的分数。\n8. Helium可独立完成局部代码修改、Bug修复、后端PR、UI迭代和代码库调查等日常开发任务。\n9. SWE-sweep测试中，使用Antigravity CLI并配合并行Subagent，Helium成绩由13.5%升至18.9%。\n10. 面对已有代码库，Helium被约束得更克制，倾向精准修改目标代码并避免重写无关逻辑。\n11. 谷歌内部评测显示，相比Hydrogen，Helium未经要求擅自执行的操作减少一半以上，凭空捏造的说法减少近一半。\n12. 内部真实编程环境中，Helium重复读取文件次数减少54%，开发者取消或回滚AI修改的频率降低40%。\n13. HLE-Diamond成绩由58.8%升至64.7%；Agents' Last Exam成绩由67.3%升至74.3%。\n14. GraphWalks的256K～1M Token极长文本测试区间中，Helium成绩由58.5%升至86.8%，提高近30个百分点。\n15. 谷歌应开发者要求，加回此前的minimal（最低）思考档位。\n16. Agent Arena Index测试中，Helium得分由1265升至1284，耗时中位数降低43%，单任务成本中位数降低17%，速度居榜单第二。"
+}

@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-21",
+  "events": [
+    {
+      "category": "market",
+      "title": "工商银行董事会审议通过集团人工智能应用管理办法",
+      "summary": "中国工商银行董事会审议通过《集团人工智能应用管理办法（2026年版）》等议案。公告显示，该人工智能应用管理办法议案获全票同意；董事会同时审议向中国互联网投资基金出资、提名独立董事候选人及聘任高级业务总监等事项。",
+      "url": "https://www1.cfi.net.cn/p20261218001188.html",
+      "source": "中财网",
+      "company": "工商银行",
+      "published_at": "2026-12-18 00:00"
+    },
+    {
+      "category": "market",
+      "title": "建设银行安徽省分行二次征集公积金智能助报大模型供应商",
+      "summary": "中国建设银行安徽省分行就宣城市住房公积金管理中心建设服务大模型（智能助报场景）项目第二次公开征集候选供应商。征集截至12月25日，要求供应商近三年至少具有1项与住房公积金用户单位相关的项目合作案例，且不接受联合体报名。",
+      "url": "http://www.ahtba.org.cn/site/trade/affiche/detail/020612f5-fabf-11f1-b7f6-00163e1f3e9b",
+      "source": "安徽省招标投标信息网",
+      "company": "建设银行安徽省分行",
+      "published_at": "2026-12-18 00:00"
+    },
+    {
+      "category": "market",
+      "title": "中银理财采购200个企业智能体账号及大模型算力",
+      "summary": "中银理财有限责任公司就大模型词元及工具采购项目公开采购，拟采购200个企业智能体（Agent）账号及可控额度的大模型算力，服务期均为12个月。按Kimi K3.1 Pro标准版官网输出价折算，算力交付下限为6,982,352,941个等效Token；合同授予供应商不超过1家，采购人可按承诺服务价格续签后3年合同。",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=1c19168580d44bf6b3f57eae20cf570b",
+      "source": "中招国际招标有限公司",
+      "company": "中银理财",
+      "published_at": "2026-12-18 00:00"
+    },
+    {
+      "category": "industry",
+      "title": "金融壹账通采用亚马逊云科技云与AI拓展海外金融交付",
+      "summary": "金融壹账通将采用亚马逊云科技的基础设施、云服务与AI技术，为全球金融机构交付智能核心银行、支付与财富管理方案。双方正探索由软件许可、云环境、运维托管与AI服务组成的四层交付模式，并计划构建统一AI服务、开发金融AI应用与智能体。据披露，其业务覆盖21个国家和地区、服务240家金融机构，已用RAG打造AI理财助手。",
+      "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions",
+      "source": "AboutAmazon.com",
+      "company": "金融壹账通",
+      "published_at": "2026-12-18 17:00"
+    },
+    {
+      "category": "industry",
+      "title": "Feedzai发布金融风险基础模型RiskFM",
+      "summary": "据Feedzai披露，该公司首次公开发布面向金融风险的表格基础模型RiskFM，用于欺诈检测与反洗钱，采用自监督预训练并结合多机构标注数据后训练，基于NVIDIA Gated DeltaNet-2架构，测试中单笔交易评分p99延迟13毫秒。在一家金融机构为期四个月的早期测试中，按金额计其识别欺诈多于该行现有生产模型。",
+      "url": "https://www.feedzai.com/blog/riskfm-financial-risk-foundation-model/",
+      "source": "Feedzai",
+      "company": "Feedzai",
+      "published_at": "2026-12-18 16:55"
+    },
+    {
+      "category": "industry",
+      "title": "Kyriba智能体AI产品TAI商用，面向司库决策",
+      "summary": "Kyriba宣布其智能体AI产品TAI正式商用，嵌入Kyriba平台，面向CFO与司库团队处理流动性、支付与风险相关决策。据该公司介绍，TAI每条建议展示推理逻辑与数据来源，支持从提示到工具调用的全程审计日志，敏感操作需人工审批，并遵循既有角色权限与职责分离；在司库场景中汇总银行余额、预测与应付数据，支持差异解释、外汇敞口洞察与流动性测算。",
+      "url": "https://qifukexue.com/news/66621.html",
+      "source": "qifukexue.com",
+      "company": "Kyriba",
+      "published_at": "2026-12-19 05:27"
+    },
+    {
+      "category": "technology",
+      "title": "谷歌发布Gemini Helium轻量模型，编程成本降20%-30%",
+      "summary": "谷歌发布新一代轻量级模型Gemini Helium，默认思考档位达到上一代Gemini Hydrogen最高档智能水平，输出Token减少40%以上。模型支持100万Token上下文，API输入、输出定价分别为每百万Token 1.5美元和7.5美元；据谷歌披露，内部编程测试成本降低20%-30%，单轮编程速度最高翻倍。",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "source": "量子位",
+      "company": "谷歌",
+      "published_at": "2026-12-19 08:38"
+    },
+    {
+      "category": "technology",
+      "title": "哈工大提出AES，压缩R1蒸馏模型思维链且提分",
+      "summary": "哈尔滨工业大学（深圳）SMULL实验室在NeurIPS 2026提出Adaptive Entropy-Sparing（AES）方法，用token级条件熵定位思维链中的高熵转折点，并对较长正确轨迹的后缀高熵位置削减优势值。论文称，经AES后训练的DeepSeek-R1-Distill-Qwen-1.5B平均输出从6467降至3048个Token，数学基准平均准确率从64.9%升至68.7%。",
+      "url": "https://www.x-techcon.com/article/219592.html",
+      "source": "x-techcon.com",
+      "company": "哈尔滨工业大学（深圳）SMULL实验室",
+      "published_at": "2026-12-20 13:00"
+    },
+    {
+      "category": "technology",
+      "title": "Thinking Machines发布Inkling交互模型",
+      "summary": "Thinking Machines Lab发布Inkling Interaction公开预览版，为约410B总参数、11.6B激活参数的MoE模型，可同时处理语音、视频与画面输入。模型采用200毫秒微回合与分叉并行解码，主对话不中断即可在后台调用工具或启动多个Agent分支；美国用户可免费使用网页版，Interaction API面向首批设计合作伙伴内测并开放开发者候补名单。",
+      "url": "https://zhidx.com/p/621714.html",
+      "source": "智东西",
+      "company": "Thinking Machines Lab",
+      "published_at": "2026-12-17"
+    }
+  ],
+  "sources": [
+    {
+      "title": "工商银行董事会审议通过集团人工智能应用管理办法",
+      "url": "https://www1.cfi.net.cn/p20261218001188.html"
+    },
+    {
+      "title": "建设银行安徽省分行二次征集公积金智能助报大模型供应商",
+      "url": "http://www.ahtba.org.cn/site/trade/affiche/detail/020612f5-fabf-11f1-b7f6-00163e1f3e9b"
+    },
+    {
+      "title": "中银理财采购200个企业智能体账号及大模型算力",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=1c19168580d44bf6b3f57eae20cf570b"
+    },
+    {
+      "title": "金融壹账通采用亚马逊云科技云与AI拓展海外金融交付",
+      "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions"
+    },
+    {
+      "title": "Feedzai发布金融风险基础模型RiskFM",
+      "url": "https://www.feedzai.com/blog/riskfm-financial-risk-foundation-model/"
+    },
+    {
+      "title": "Kyriba智能体AI产品TAI商用，面向司库决策",
+      "url": "https://qifukexue.com/news/66621.html"
+    },
+    {
+      "title": "谷歌发布Gemini Helium轻量模型，编程成本降20%-30%",
+      "url": "https://www.qbitai.com/2026/12/517989.html"
+    },
+    {
+      "title": "哈工大提出AES，压缩R1蒸馏模型思维链且提分",
+      "url": "https://www.x-techcon.com/article/219592.html"
+    },
+    {
+      "title": "Thinking Machines发布Inkling交互模型",
+      "url": "https://zhidx.com/p/621714.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}
