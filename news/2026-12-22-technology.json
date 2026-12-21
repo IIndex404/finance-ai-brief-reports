@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-22",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "OpenAI推出Voyager，GPT-Ada吞吐量达参考核5倍",
+      "summary": "OpenAI公布Voyager计划，首个模型GPT-Ada面向芯片设计与内核优化等方向。官方称在RISC-V CPU核设计中，最高推理强度下90%设计满足全部三项标准，合格设计平均估算吞吐量为参考核5.0倍；GDPx芯片设计持续模式得分37.1。该计划向少数企业与研究机构开放尚未广泛开放的前沿能力，GPT-Ada可在Codex、API及合作平台使用，模型尚未公开发布。",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "published_at": "2026-12-21 22:00"
+    },
+    {
+      "category": "technology",
+      "title": "港大MMLab联合Meta发布统一多模态模型Fuxi",
+      "summary": "香港大学MMLab与Meta研究团队发布统一多模态模型Fuxi，用一个共享骨干同时完成图像理解、生成与编辑，论文与代码已公开。模型设Fuxi-Base（基座Qwen2.5-1.5B，总参数11B、激活4B）与Fuxi-Pro（基座Qwen3.5-9B，总参数48B、激活19B），另有视频版本。",
+      "url": "https://www.tokendh.com/news/ebee3fe173",
+      "source": "Token导航",
+      "company": "香港大学MMLab与Meta",
+      "published_at": "2026-12-21 20:08"
+    },
+    {
+      "category": "technology",
+      "title": "英伟达开源智能体安全框架NOCA，提供五种模型外管控机制",
+      "summary": "英伟达开源电脑操作智能体研究框架NVIDIA OpenComputerAgent（NOCA），以Apache License 2.0分发，供研究人员测试五种模型之外的管控机制。框架将智能体放入OpenShell沙箱运行，机制包括权限分离、操作与观察结果绑定、核实执行结果、按调用逐项审批及基于证据判定任务完成。NOCA未内置模型权重，需接入兼容OpenAI API的模型服务端点，定位为实验性工具包。",
+      "url": "https://aizws.net/news/detail/15705",
+      "source": "AI 中文社区",
+      "company": "英伟达",
+      "published_at": "2026-12-21 00:00"
+    }
+  ]
+}

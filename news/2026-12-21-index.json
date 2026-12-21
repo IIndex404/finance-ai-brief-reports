@@ -5,8 +5,8 @@
     "industry": 3,
     "technology": 3
   },
-  "all_parts_sent": false,
-  "exact_sent_copy": false,
+  "all_parts_sent": true,
+  "exact_sent_copy": true,
   "headlines": [
     {
       "category": "market",
@@ -54,5 +54,60 @@
       "url": "https://zhidx.com/p/621714.html"
     }
   ],
-  "confirmed_sent_events": []
+  "confirmed_sent_events": [
+    {
+      "part": 1,
+      "category": "market",
+      "title": "建设银行安徽省分行二次征集公积金智能助报大模型供应商",
+      "url": "http://www.ahtba.org.cn/site/trade/affiche/detail/020612f5-fabf-11f1-b7f6-00163e1f3e9b"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "中银理财采购200个企业智能体账号及大模型算力",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=1c19168580d44bf6b3f57eae20cf570b"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "Feedzai发布金融风险基础模型RiskFM",
+      "url": "https://www.feedzai.com/blog/riskfm-financial-risk-foundation-model/"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "金融壹账通采用亚马逊云科技云与AI拓展海外金融交付",
+      "url": "https://press.aboutamazon.com/aws/2026/12/oneconnect-selects-aws-to-deliver-core-banking-and-ai-to-financial-institutions"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "谷歌发布Gemini Helium轻量模型，编程成本降20%-30%",
+      "url": "https://www.qbitai.com/2026/12/517989.html"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "Kyriba智能体AI产品TAI商用，面向司库决策",
+      "url": "https://qifukexue.com/news/66621.html"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "工商银行董事会审议通过集团人工智能应用管理办法",
+      "url": "https://www1.cfi.net.cn/p20261218001188.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "哈工大提出AES，压缩R1蒸馏模型思维链且提分",
+      "url": "https://www.x-techcon.com/article/219592.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "Thinking Machines发布Inkling交互模型",
+      "url": "https://zhidx.com/p/621714.html"
+    }
+  ]
 }

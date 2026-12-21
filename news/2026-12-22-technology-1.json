@@ -1,0 +1,31 @@
+{
+  "found": true,
+  "title": "OpenAI推出Voyager，GPT-Ada吞吐量达参考核5倍",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI News",
+  "facts": [
+    "GPT-Ada受托设计更复杂的高性能64位RISC-V CPU核。",
+    "该核心须正确执行标准RISC-V RV64GC指令集。",
+    "模型90%的设计满足全部三项标准。",
+    "模型通过设计的平均估计吞吐量为参考核的5.0倍。",
+    "GDPx基准由SemiAnalysis开发，用于衡量AI识别设计缺陷的能力。",
+    "GPT-6.3 Astra在Codex中的吞吐量提高30%以上，延迟相当。",
+    "在NVIDIA GB300 NVL72（每机架72块GPU）上测试Moonshot AI的Kimi K3.1-Pro。",
+    "相同流量下，硬件账单可从1亿美元降至最低2800万美元。",
+    "在AMD GPU上，模型编写的MI355x代码按每美元计表现更优。",
+    "下一代模型将面向AMD MI455X和Nvidia Vera Rubin平台编写内核。",
+    "Voyager候选模型用Blender构建湿森林公路上拉力赛车的3D场景。",
+    "OpenAI小团队与CRITTERZ团队用GPT-Ada在Unreal Engine中将CRITTERZ Island做成可玩游戏。",
+    "内部基准在相同50项任务上测试机器人控制能力。",
+    "机器人从59个音符漏掉12个提升到20分钟内59个全对。",
+    "与Mazda合作中，候选模型找到使CX-5模拟风阻降低9.3%的设计。",
+    "演示中除音乐外的一切均由模型生成。"
+  ],
+  "retrieved_at": "2026-12-21T17:22:23.418599+00:00",
+  "source_title": "Introducing OpenAI Voyager",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-22",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. GPT-Ada受托设计更复杂的高性能64位RISC-V CPU核。\n2. 该核心须正确执行标准RISC-V RV64GC指令集。\n3. 模型90%的设计满足全部三项标准。\n4. 模型通过设计的平均估计吞吐量为参考核的5.0倍。\n5. GDPx基准由SemiAnalysis开发，用于衡量AI识别设计缺陷的能力。\n6. GPT-6.3 Astra在Codex中的吞吐量提高30%以上，延迟相当。\n7. 在NVIDIA GB300 NVL72（每机架72块GPU）上测试Moonshot AI的Kimi K3.1-Pro。\n8. 相同流量下，硬件账单可从1亿美元降至最低2800万美元。\n9. 在AMD GPU上，模型编写的MI355x代码按每美元计表现更优。\n10. 下一代模型将面向AMD MI455X和Nvidia Vera Rubin平台编写内核。\n11. Voyager候选模型用Blender构建湿森林公路上拉力赛车的3D场景。\n12. OpenAI小团队与CRITTERZ团队用GPT-Ada在Unreal Engine中将CRITTERZ Island做成可玩游戏。\n13. 内部基准在相同50项任务上测试机器人控制能力。\n14. 机器人从59个音符漏掉12个提升到20分钟内59个全对。\n15. 与Mazda合作中，候选模型找到使CX-5模拟风阻降低9.3%的设计。\n16. 演示中除音乐外的一切均由模型生成。"
+}
