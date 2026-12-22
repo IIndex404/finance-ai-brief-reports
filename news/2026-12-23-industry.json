@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-23",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "联易融beedo必办上架WorkBuddy，覆盖五类对公任务",
+      "summary": "联易融旗下面向金融从业者的智能体“beedo必办”正式上架通用工作台WorkBuddy，用户可在平台“发现应用”中搜索调用，也可通过微信小程序使用。产品覆盖客户尽调、授信方案与汇报、对公信贷、贷后管理、数据填报五类对公任务，尽调报告可按行内模板生成并附信息溯源定位。据联易融介绍，产品落地后业务产能提升3至10倍，处理时长缩短70%至95%。",
+      "url": "https://www.zqbao.com.cn/news/27770.html",
+      "source": "zqbao.com.cn",
+      "company": "联易融",
+      "published_at": "2026-12-22"
+    },
+    {
+      "category": "industry",
+      "title": "腾讯混元披露Hy4金融场景进展，南方基金完成398题内测",
+      "summary": "腾讯混元披露Hy4金融场景应用进展：该模型围绕基金、证券等六大领域设计上万项训练任务，在Finance Agent v2.1的449道金融分析题中得分64.70%；混元联合腾讯金融科技组织213位专家开展金融众测，579个真实金融任务结果显示其综合表现居开源模型第一（据腾讯混元披露）。南方基金已用398道题对Hy4做内部测试，覆盖市场行情与投资规划。",
+      "url": "https://m.21jingji.com/article/20261222/herald/a36a44610e4066ab57a303cbb2f25913.html",
+      "source": "21世纪经济报道",
+      "company": "腾讯",
+      "published_at": "2026-12-22 16:47"
+    },
+    {
+      "category": "industry",
+      "title": "Infinite推出合规智能体，向金融科技与金融机构开放",
+      "summary": "Infinite宣布向金融科技公司与金融机构开放其合规智能体Infinite Agents，智能体运行于合规治理层Compliance OS，可筛查新企业、监控支付并调查异常活动。据该公司披露，智能体已处理其自身约83%的合规警报，将企业开户时长从约8天缩短至约1天；平台今年服务超560家企业、处理支付金额超20亿美元。",
+      "url": "https://www.tmcnet.com/usubmit/-infinite-launches-infinite-agents-ai-workforce-fintechs-financial-/2026/12/22/10499175.htm",
+      "source": "TMCnet",
+      "company": "Infinite",
+      "published_at": "2026-12-22"
+    }
+  ]
+}

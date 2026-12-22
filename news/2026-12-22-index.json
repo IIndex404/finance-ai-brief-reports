@@ -5,8 +5,8 @@
     "industry": 3,
     "technology": 3
   },
-  "all_parts_sent": false,
-  "exact_sent_copy": false,
+  "all_parts_sent": true,
+  "exact_sent_copy": true,
   "headlines": [
     {
       "category": "market",
@@ -54,5 +54,60 @@
       "url": "https://aizws.net/news/detail/15705"
     }
   ],
-  "confirmed_sent_events": []
+  "confirmed_sent_events": [
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "英伟达开源智能体安全框架NOCA，提供五种模型外管控机制",
+      "url": "https://aizws.net/news/detail/15705"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "深信服混合算力平台入选IDC核心厂商，省级农信降本2000万",
+      "url": "https://www.guandian.hk/article/20261221/10104412.html"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "重庆银行招标AI应用知识库及高质量数据集建设，预算350万元",
+      "url": "https://www.mpaypass.com.cn/news/202612/21091301.html"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "中国银联上线智能体支付专区并启动开放合作计划",
+      "url": "https://www.mpaypass.com.cn/news/202612/21163506.html"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "OpenAI推出Voyager，GPT-Ada吞吐量达参考核5倍",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "纬谦科技主权AI算力平台上线，金融大模型获20家银行采用",
+      "url": "https://statementdog.com/news/18399"
+    },
+    {
+      "part": 1,
+      "category": "industry",
+      "title": "百度库库企业版披露南华期货、国联人寿等投研AI实践",
+      "url": "http://stock.10jqka.com.cn/hks/20261221/c683089701.shtml"
+    },
+    {
+      "part": 1,
+      "category": "market",
+      "title": "韩国友利银行：企业信贷37个流程中23个引入AI智能体",
+      "url": "https://tfmedia.co.kr/mobile/article.html?no=209917"
+    },
+    {
+      "part": 1,
+      "category": "technology",
+      "title": "港大MMLab联合Meta发布统一多模态模型Fuxi",
+      "url": "https://www.tokendh.com/news/ebee3fe173"
+    }
+  ]
 }

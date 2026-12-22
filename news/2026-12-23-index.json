@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-23",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "浦发银行AI算力服务器扩容采购公示中标结果",
+      "url": "https://zsdodo.com/computingCenter/16639.html"
+    },
+    {
+      "category": "market",
+      "title": "人民银行内蒙古分行公示5项人工智能金融创新应用",
+      "url": "https://huhehaote.pbc.gov.cn/huhehaote/129793/2026122211061984218/index.html"
+    },
+    {
+      "category": "market",
+      "title": "东方资产招标业务智能场景及个人智能体平台建设",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=216ced085c6a459e973d55f63f2eab05"
+    },
+    {
+      "category": "industry",
+      "title": "联易融beedo必办上架WorkBuddy，覆盖五类对公任务",
+      "url": "https://www.zqbao.com.cn/news/27770.html"
+    },
+    {
+      "category": "industry",
+      "title": "腾讯混元披露Hy4金融场景进展，南方基金完成398题内测",
+      "url": "https://m.21jingji.com/article/20261222/herald/a36a44610e4066ab57a303cbb2f25913.html"
+    },
+    {
+      "category": "industry",
+      "title": "Infinite推出合规智能体，向金融科技与金融机构开放",
+      "url": "https://www.tmcnet.com/usubmit/-infinite-launches-infinite-agents-ai-workforce-fintechs-financial-/2026/12/22/10499175.htm"
+    },
+    {
+      "category": "technology",
+      "title": "月之暗面发布Kimi K3.2 Flash，支持百万上下文",
+      "url": "https://zhuanlan.zhihu.com/p/2118654310594757308"
+    },
+    {
+      "category": "technology",
+      "title": "Einsia联合高校开源ProgramBench Pro基准",
+      "url": "https://www.163.com/dy/article/LEOTDDLS05568W0A.html"
+    },
+    {
+      "category": "technology",
+      "title": "Anthropic发布Opus 5.6与Sonnet 5.6",
+      "url": "https://jigou.jiqizhixin.com/articles/2026-12-22"
+    }
+  ],
+  "confirmed_sent_events": []
+}

@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-23",
+  "events": [
+    {
+      "category": "market",
+      "title": "浦发银行AI算力服务器扩容采购公示中标结果",
+      "summary": "上海浦东发展银行公示2026年第二批人工智能算力服务器扩容建设项目之算力服务器采购中标结果：包件一由北京融港银控科技有限公司中标，含税价223,055,220元；包件二由北京神州新桥科技有限公司中标，含税价146,866,100元，均含服务器产品、实施服务及6年原厂7×24×4维保。项目按最低评标价法评标，公示期内无异议将确定上述中标人。",
+      "url": "https://zsdodo.com/computingCenter/16639.html",
+      "source": "zsdodo.com",
+      "company": "浦发银行",
+      "published_at": "2026-12-21"
+    },
+    {
+      "category": "market",
+      "title": "人民银行内蒙古分行公示5项人工智能金融创新应用",
+      "summary": "中国人民银行内蒙古自治区分行公示拟纳入内蒙古自治区“人工智能”主题金融科技创新监管工具的5项创新应用，申请机构为浦发银行呼和浩特分行、华夏银行呼和浩特分行、邮储银行内蒙古自治区分行、平安银行呼和浩特分行和交通银行内蒙古自治区分行，应用方向分别覆盖银行客户营销管理、信息科技合规质效监督、信贷服务、警银协同反诈和数字化农业综合金融服务，现对外征求意见。",
+      "url": "https://huhehaote.pbc.gov.cn/huhehaote/129793/2026122211061984218/index.html",
+      "source": "中国人民银行",
+      "company": "中国人民银行内蒙古自治区分行",
+      "published_at": "2026-12-22"
+    },
+    {
+      "category": "market",
+      "title": "东方资产招标业务智能场景及个人智能体平台建设",
+      "summary": "中国东方资产管理股份有限公司就2026年AI应用场景建设项目中的业务智能场景及个人智能体平台建设项目公开招标。项目拟打造面向全员的个人智能体平台作为智能化应用统一入口，提供资料整理、检索分析、材料撰写、任务执行等辅助，并建设信息抽取、财务分析、报告编制、审查四个场景平台，贯通“抽取—分析—编制—审查”业务链路，推动成果反哺知识库与智能体能力，服务不良资产业务。",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=216ced085c6a459e973d55f63f2eab05",
+      "source": "中招国际招标有限公司",
+      "company": "中国东方资产管理股份有限公司",
+      "published_at": "2026-12-22"
+    },
+    {
+      "category": "industry",
+      "title": "联易融beedo必办上架WorkBuddy，覆盖五类对公任务",
+      "summary": "联易融旗下面向金融从业者的智能体“beedo必办”正式上架通用工作台WorkBuddy，用户可在平台“发现应用”中搜索调用，也可通过微信小程序使用。产品覆盖客户尽调、授信方案与汇报、对公信贷、贷后管理、数据填报五类对公任务，尽调报告可按行内模板生成并附信息溯源定位。据联易融介绍，产品落地后业务产能提升3至10倍，处理时长缩短70%至95%。",
+      "url": "https://www.zqbao.com.cn/news/27770.html",
+      "source": "zqbao.com.cn",
+      "company": "联易融",
+      "published_at": "2026-12-22"
+    },
+    {
+      "category": "industry",
+      "title": "腾讯混元披露Hy4金融场景进展，南方基金完成398题内测",
+      "summary": "腾讯混元披露Hy4金融场景应用进展：该模型围绕基金、证券等六大领域设计上万项训练任务，在Finance Agent v2.1的449道金融分析题中得分64.70%；混元联合腾讯金融科技组织213位专家开展金融众测，579个真实金融任务结果显示其综合表现居开源模型第一（据腾讯混元披露）。南方基金已用398道题对Hy4做内部测试，覆盖市场行情与投资规划。",
+      "url": "https://m.21jingji.com/article/20261222/herald/a36a44610e4066ab57a303cbb2f25913.html",
+      "source": "21世纪经济报道",
+      "company": "腾讯",
+      "published_at": "2026-12-22 16:47"
+    },
+    {
+      "category": "industry",
+      "title": "Infinite推出合规智能体，向金融科技与金融机构开放",
+      "summary": "Infinite宣布向金融科技公司与金融机构开放其合规智能体Infinite Agents，智能体运行于合规治理层Compliance OS，可筛查新企业、监控支付并调查异常活动。据该公司披露，智能体已处理其自身约83%的合规警报，将企业开户时长从约8天缩短至约1天；平台今年服务超560家企业、处理支付金额超20亿美元。",
+      "url": "https://www.tmcnet.com/usubmit/-infinite-launches-infinite-agents-ai-workforce-fintechs-financial-/2026/12/22/10499175.htm",
+      "source": "TMCnet",
+      "company": "Infinite",
+      "published_at": "2026-12-22"
+    },
+    {
+      "category": "technology",
+      "title": "月之暗面发布Kimi K3.2 Flash，支持百万上下文",
+      "summary": "月之暗面发布首个Flash模型Kimi K3.2 Flash，拥有100万tokens上下文并原生支持图片和视频输入，在华为昇腾950DT、平头哥真武890等国产芯片上完成推理适配。模型即日起陆续上线Kimi.com、Kimi App、Kimi Work与Kimi Code，API未来几周开放，定价为每百万token输入2元、输出8元；权重也将在未来几周开放。",
+      "url": "https://zhuanlan.zhihu.com/p/2118654310594757308",
+      "source": "知乎专栏",
+      "company": "月之暗面",
+      "published_at": "2026-12-22 00:00"
+    },
+    {
+      "category": "technology",
+      "title": "Einsia联合高校开源ProgramBench Pro基准",
+      "summary": "Einsia AI旗下Navers Lab联合清华、北大等11所高校开源长程黑盒软件复现基准ProgramBench Pro，覆盖37款成熟开源软件和3,756个使用场景。团队让11款前沿模型在断网黑盒中限时8小时从零重建软件，共跑777次测试，最高分69.1分，Claude Sonnet 5.5（max）居首但单题平均成本580.1美元。",
+      "url": "https://www.163.com/dy/article/LEOTDDLS05568W0A.html",
+      "source": "网易",
+      "company": "Einsia AI",
+      "published_at": "2026-12-22 15:04"
+    },
+    {
+      "category": "technology",
+      "title": "Anthropic发布Opus 5.6与Sonnet 5.6",
+      "summary": "Anthropic发布Claude Opus 5.6和Claude Sonnet 5.6，两款模型API每Token定价与上一代持平，Sonnet 5.6成为Claude免费版默认模型。Anthropic称Opus 5.6在视觉与空间理解、电脑操作和编程上提升，FrontierCode 2.0 Main得分57.6%，并推出可用自然语言生成和修改3D模型的Claude 3D Builds。",
+      "url": "https://jigou.jiqizhixin.com/articles/2026-12-22",
+      "source": "机器之心",
+      "company": "Anthropic",
+      "published_at": "2026-12-21"
+    }
+  ],
+  "sources": [
+    {
+      "title": "浦发银行AI算力服务器扩容采购公示中标结果",
+      "url": "https://zsdodo.com/computingCenter/16639.html"
+    },
+    {
+      "title": "人民银行内蒙古分行公示5项人工智能金融创新应用",
+      "url": "https://huhehaote.pbc.gov.cn/huhehaote/129793/2026122211061984218/index.html"
+    },
+    {
+      "title": "东方资产招标业务智能场景及个人智能体平台建设",
+      "url": "http://www.cntcitc.com.cn/more.html?chanType=3&chanId=12&contentId=216ced085c6a459e973d55f63f2eab05"
+    },
+    {
+      "title": "联易融beedo必办上架WorkBuddy，覆盖五类对公任务",
+      "url": "https://www.zqbao.com.cn/news/27770.html"
+    },
+    {
+      "title": "腾讯混元披露Hy4金融场景进展，南方基金完成398题内测",
+      "url": "https://m.21jingji.com/article/20261222/herald/a36a44610e4066ab57a303cbb2f25913.html"
+    },
+    {
+      "title": "Infinite推出合规智能体，向金融科技与金融机构开放",
+      "url": "https://www.tmcnet.com/usubmit/-infinite-launches-infinite-agents-ai-workforce-fintechs-financial-/2026/12/22/10499175.htm"
+    },
+    {
+      "title": "月之暗面发布Kimi K3.2 Flash，支持百万上下文",
+      "url": "https://zhuanlan.zhihu.com/p/2118654310594757308"
+    },
+    {
+      "title": "Einsia联合高校开源ProgramBench Pro基准",
+      "url": "https://www.163.com/dy/article/LEOTDDLS05568W0A.html"
+    },
+    {
+      "title": "Anthropic发布Opus 5.6与Sonnet 5.6",
+      "url": "https://jigou.jiqizhixin.com/articles/2026-12-22"
+    }
+  ],
+  "confirmed_sent_events": []
+}
