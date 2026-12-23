@@ -1,0 +1,23 @@
+{
+  "found": true,
+  "title": "智谱开源GLM-5.4模型权重，总参数754B",
+  "url": "https://www.ithome.com/1/046/592.htm",
+  "source": "IT之家",
+  "facts": [
+    "12月23日消息，智谱GLM-5.4模型权重已在Hugging Face和ModelScope两个平台开放，总参数为754B。",
+    "GLM-5.4于11月23日正式发布。",
+    "GLM-5.4的API于12月2日正式上线。",
+    "GLM-5.4是智谱第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。",
+    "特点一：极致的Scaling Loop提升智能上限；采用全新Loop Transformer架构，以更高效的计算实现深层推理。",
+    "特点二：原生多模态，解锁“泛Coding”创作；得益于代码和视觉能力双重提升，GLM-5.4在视频创作、游戏开发、3D建模、机械设计等场景表现突出。",
+    "特点三：自主规划，稳步交付复杂工作流；具备更强任务拆解与自主规划能力，可对复杂跨模态工作流自主编排、持续迭代，并善于发现隐藏需求。",
+    "原文给出两个模型权重链接：Hugging Face为https://huggingface.co/zai-org/GLM-5.4，ModelScope为https://modelscope.cn/models/ZhipuAI/GLM-5.4。"
+  ],
+  "retrieved_at": "2026-12-23T17:23:26.885693+00:00",
+  "source_title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-24",
+  "category": "technology",
+  "number": 3,
+  "evidence_text": "1. 12月23日消息，智谱GLM-5.4模型权重已在Hugging Face和ModelScope两个平台开放，总参数为754B。\n2. GLM-5.4于11月23日正式发布。\n3. GLM-5.4的API于12月2日正式上线。\n4. GLM-5.4是智谱第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。\n5. 特点一：极致的Scaling Loop提升智能上限；采用全新Loop Transformer架构，以更高效的计算实现深层推理。\n6. 特点二：原生多模态，解锁“泛Coding”创作；得益于代码和视觉能力双重提升，GLM-5.4在视频创作、游戏开发、3D建模、机械设计等场景表现突出。\n7. 特点三：自主规划，稳步交付复杂工作流；具备更强任务拆解与自主规划能力，可对复杂跨模态工作流自主编排、持续迭代，并善于发现隐藏需求。\n8. 原文给出两个模型权重链接：Hugging Face为https://huggingface.co/zai-org/GLM-5.4，ModelScope为https://modelscope.cn/models/ZhipuAI/GLM-5.4。"
+}

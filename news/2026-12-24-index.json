@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-24",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "中国互联网金融协会发布金融大模型风险治理等两项团体标准",
+      "url": "https://news.qq.com/rain/a/20261223A0ARTS00?id=20261223A0ARTS00&path=a&app=news&suid=&redirect_pc=1"
+    },
+    {
+      "category": "market",
+      "title": "中原银行招标企业级知识库二期项目",
+      "url": "https://www.mpaypass.com.cn/news/202612/23134457.html"
+    },
+    {
+      "category": "market",
+      "title": "昆山农商行对公客户经营智能体上线并披露成效",
+      "url": "http://field.10jqka.com.cn/20261223/c683172916.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "OpenAI更新金融服务版ChatGPT，接入GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "category": "industry",
+      "title": "寻汇Sunrate发布企业支付智能体Payment Agent",
+      "url": "https://www.mpaypass.com.cn/news/202612/23133634.html"
+    },
+    {
+      "category": "industry",
+      "title": "网易智企中标中移动金融科技金融风控大模型二期",
+      "url": "https://bid.webtrn.cn/tender/6b2b7353aef764164b4c16f4"
+    },
+    {
+      "category": "technology",
+      "title": "智子芯元开源昇腾950DT特化推理方案，峰值吞吐提升26.2%",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082444&idx=1&sn=4be6e683a50e7ccef37051740c871d88"
+    },
+    {
+      "category": "technology",
+      "title": "商汤开源SenseNova Decision 4B决策定位模型",
+      "url": "https://www.ithome.com/1/046/560.htm"
+    },
+    {
+      "category": "technology",
+      "title": "智谱开源GLM-5.4模型权重，总参数754B",
+      "url": "https://www.ithome.com/1/046/592.htm"
+    }
+  ],
+  "confirmed_sent_events": []
+}

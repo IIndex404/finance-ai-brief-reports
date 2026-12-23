@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-24",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "智子芯元开源昇腾950DT特化推理方案，峰值吞吐提升26.2%",
+      "summary": "智子芯元基于自研底座KernelCAT，为昇腾950DT上的DeepSeek-V4.1-Flash设计特化推理方案并完成生产级实测，成果已开源。据该公司披露，方案峰值输出吞吐188.30 Token/s/卡，较DeepSeek开源框架DeepInfer提升26.2%；在线有效吞吐为DeepInfer的3.36倍，B200上在线承载力提升38.7%。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082444&idx=1&sn=4be6e683a50e7ccef37051740c871d88",
+      "source": "机器之心(公众号)",
+      "company": "智子芯元",
+      "published_at": "2026-12-23 12:11"
+    },
+    {
+      "category": "technology",
+      "title": "商汤开源SenseNova Decision 4B决策定位模型",
+      "summary": "商汤科技发布并开源轻量级全模态决策与定位模型SenseNova Decision 4B，权重、代码与评测复现脚本均已公开。据商汤公布，该模型在Decision Index 0.4.1综合得分77.41，视觉决策得分79.02；文本决策中位耗时41毫秒、视觉决策125毫秒，支持256K上下文。同步开源8-bit量化版本，仅需6.2GB显存即可本地部署。",
+      "url": "https://www.ithome.com/1/046/560.htm",
+      "source": "IT之家",
+      "company": "商汤科技",
+      "published_at": "2026-12-23 20:23"
+    },
+    {
+      "category": "technology",
+      "title": "智谱开源GLM-5.4模型权重，总参数754B",
+      "summary": "智谱在Hugging Face与ModelScope开放旗舰模型GLM-5.4权重，总参数754B。该模型于11月23日发布、12月2日API上线，是智谱第一代采用Loop Transformer架构的旗舰模型，原生多模态，强调复杂工作流自主规划；据智谱介绍，其智能水平达到2-3T级模型。",
+      "url": "https://www.ithome.com/1/046/592.htm",
+      "source": "IT之家",
+      "company": "智谱",
+      "published_at": "2026-12-23 22:53"
+    }
+  ]
+}

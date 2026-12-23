@@ -1,0 +1,32 @@
+{
+  "found": true,
+  "title": "商汤开源SenseNova Decision 4B决策定位模型",
+  "url": "https://www.ithome.com/1/046/560.htm",
+  "source": "IT之家",
+  "facts": [
+    "商汤科技于12月23日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。",
+    "该模型聚焦信息理解、判断和决策，可依据文本、图像等输入快速输出判断结果、分类选项、目标位置或操作指令。",
+    "核心特点“快”指毫秒级响应，直接给出决策结果，减少冗长文本生成。",
+    "核心特点“准”指具备较强语义理解与判断能力，支持开放语义分类、目标检测等任务。",
+    "核心特点“便宜”指采用4B轻量级模型，可在消费级显卡本地部署，且API调用成本低。",
+    "在Decision Index 0.4.1中，该模型综合得分77.41，视觉决策成绩在同量级模型中全球第一。",
+    "该模型超越 TypeSafe Jev 1.14、Google Gemini Decision 1 与 OpenAI GPT-6 Luna 等国际主流闭源决策模型。",
+    "该模型以更小参数完成对27B–31B模型的跨级超越。",
+    "模型通过专用决策读出头直接输出候选概率分布，定位分支直接回归图像坐标与视频时间区间，无需经历自回归解码，从而降低推理延迟和显存开销。",
+    "该模型期望校准误差（ECE）分别为2.28%和2.64%，可为业务系统提供更可靠的置信度参考，支持自动放行、拦截或转交人工复核等决策流程。",
+    "商汤同步开源16-bit和8-bit量化版本并支持一键部署；模型精度基本持平时，8-bit版本仅需6.2GB显存即可加载。",
+    "在Decision Index 0.4.1公开评测中，综合得分77.41，其中文本决策得分75.80，视觉决策得分79.02。",
+    "在工具与自动化、检索与分类、语言理解、知识与推理四大维度，分别取得90.15、77.28、77.60和65.30分。",
+    "该模型开源4B全量权重与代码仓库、推理代码及官方评测复现脚本；可单卡私有化部署，数据全程不出域并免去公网往返延迟。",
+    "Github开源地址：https://github.com/OpenSenseNova/SenseNova-Decision/tree/main",
+    "Hugging Face开源地址：https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "HF-GGUF开源地址：https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF"
+  ],
+  "retrieved_at": "2026-12-23T17:23:18.333554+00:00",
+  "source_title": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-24",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. 商汤科技于12月23日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。\n2. 该模型聚焦信息理解、判断和决策，可依据文本、图像等输入快速输出判断结果、分类选项、目标位置或操作指令。\n3. 核心特点“快”指毫秒级响应，直接给出决策结果，减少冗长文本生成。\n4. 核心特点“准”指具备较强语义理解与判断能力，支持开放语义分类、目标检测等任务。\n5. 核心特点“便宜”指采用4B轻量级模型，可在消费级显卡本地部署，且API调用成本低。\n6. 在Decision Index 0.4.1中，该模型综合得分77.41，视觉决策成绩在同量级模型中全球第一。\n7. 该模型超越 TypeSafe Jev 1.14、Google Gemini Decision 1 与 OpenAI GPT-6 Luna 等国际主流闭源决策模型。\n8. 该模型以更小参数完成对27B–31B模型的跨级超越。\n9. 模型通过专用决策读出头直接输出候选概率分布，定位分支直接回归图像坐标与视频时间区间，无需经历自回归解码，从而降低推理延迟和显存开销。\n10. 该模型期望校准误差（ECE）分别为2.28%和2.64%，可为业务系统提供更可靠的置信度参考，支持自动放行、拦截或转交人工复核等决策流程。\n11. 商汤同步开源16-bit和8-bit量化版本并支持一键部署；模型精度基本持平时，8-bit版本仅需6.2GB显存即可加载。\n12. 在Decision Index 0.4.1公开评测中，综合得分77.41，其中文本决策得分75.80，视觉决策得分79.02。\n13. 在工具与自动化、检索与分类、语言理解、知识与推理四大维度，分别取得90.15、77.28、77.60和65.30分。\n14. 该模型开源4B全量权重与代码仓库、推理代码及官方评测复现脚本；可单卡私有化部署，数据全程不出域并免去公网往返延迟。\n15. Github开源地址：https://github.com/OpenSenseNova/SenseNova-Decision/tree/main\n16. Hugging Face开源地址：https://huggingface.co/sensenova/SenseNova-Decision-4B\n17. HF-GGUF开源地址：https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF"
+}

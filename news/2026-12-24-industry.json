@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-24",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "OpenAI更新金融服务版ChatGPT，接入GPT-6.3 Astra",
+      "summary": "OpenAI更新金融服务版ChatGPT，接入GPT-6.3 Astra模型，新增公司筛选器与更精准的金融检索，并引入伦敦证券交易所集团一致预期和Grata Intelligence非上市公司数据。据OpenAI披露，在其内部56项投行任务测试中，GPT-6.3 Astra平均得分50.9%，高于Claude Fable 5.2的46.8%，单任务成本约低70%。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "published_at": "2026-12-23 03:00"
+    },
+    {
+      "category": "industry",
+      "title": "寻汇Sunrate发布企业支付智能体Payment Agent",
+      "summary": "寻汇Sunrate推出Sunrate.AI智能体矩阵核心产品Payment Agent，面向全球企业支付场景，在企业授权范围内自主完成从交易核验、支付执行到结算对账的全流程。该产品以业务本体、上下文工程、持续记忆、智能体编排、连接器与工具、智能体安全为技术底座，可联动外汇与合规智能体，并已通过API、MCP及Agent-to-Agent机制开放金融能力。",
+      "url": "https://www.mpaypass.com.cn/news/202612/23133634.html",
+      "source": "移动支付网",
+      "company": "寻汇Sunrate",
+      "published_at": "2026-12-23 13:36"
+    },
+    {
+      "category": "industry",
+      "title": "网易智企中标中移动金融科技金融风控大模型二期",
+      "summary": "中移动金融科技有限公司公示金融风控大模型二期开发项目中选结果，标包1中选人为杭州网易智企科技有限公司。该项目为金融风控大模型的二期开发，公示未完整披露预算金额与采购方式，代理机构为北京诚公管理咨询有限公司。",
+      "url": "https://bid.webtrn.cn/tender/6b2b7353aef764164b4c16f4",
+      "source": "webtrn.cn",
+      "company": "网易智企",
+      "published_at": "2026-12-23 13:41"
+    }
+  ]
+}

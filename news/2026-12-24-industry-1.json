@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "OpenAI更新金融服务版ChatGPT，接入GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source": "OpenAI News",
+  "facts": [
+    "GPT-6.3 Astra在金融推理与判断方面有显著提升。",
+    "该模型还经过训练，更有效地使用金融搜索工具。",
+    "推出ChatGPT金融服务版更新。",
+    "新增LSEG共识预期和Grata Intelligence私营公司数据。",
+    "OpenAI与领先金融机构和投资公司合作。",
+    "在56项内部投资银行任务中评估GPT-6.3 Astra。",
+    "GPT-6.3 Astra平均得分50.9%，Claude Fable 5.2为46.8%。",
+    "每项任务成本约低70%。",
+    "搜索索引使用与ChatGPT网页搜索相同的基础设施。",
+    "还训练GPT-6.3 Astra更有效搜索其金融索引。",
+    "GPT-6.3 Astra在新索引下全部五个推理强度级别得分更高。",
+    "公司筛选器让投资者快速建立公司短名单。",
+    "可转发贷款方原始和修订条款清单，并获得并排比较。",
+    "Excel、Word和PowerPoint加载项支持共享ChatGPT历史、技能和插件。",
+    "财报电话与直播活动功能让股票研究人员从一行跳转。",
+    "ChatGPT金融服务版今日向包括银行和资产管理公司在内的金融机构提供。",
+    "企业业务数据在传输和存储时加密。",
+    "默认不使用企业业务数据训练模型。"
+  ],
+  "retrieved_at": "2026-12-23T17:22:17.550765+00:00",
+  "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-24",
+  "category": "industry",
+  "number": 1,
+  "evidence_text": "1. GPT-6.3 Astra在金融推理与判断方面有显著提升。\n2. 该模型还经过训练，更有效地使用金融搜索工具。\n3. 推出ChatGPT金融服务版更新。\n4. 新增LSEG共识预期和Grata Intelligence私营公司数据。\n5. OpenAI与领先金融机构和投资公司合作。\n6. 在56项内部投资银行任务中评估GPT-6.3 Astra。\n7. GPT-6.3 Astra平均得分50.9%，Claude Fable 5.2为46.8%。\n8. 每项任务成本约低70%。\n9. 搜索索引使用与ChatGPT网页搜索相同的基础设施。\n10. 还训练GPT-6.3 Astra更有效搜索其金融索引。\n11. GPT-6.3 Astra在新索引下全部五个推理强度级别得分更高。\n12. 公司筛选器让投资者快速建立公司短名单。\n13. 可转发贷款方原始和修订条款清单，并获得并排比较。\n14. Excel、Word和PowerPoint加载项支持共享ChatGPT历史、技能和插件。\n15. 财报电话与直播活动功能让股票研究人员从一行跳转。\n16. ChatGPT金融服务版今日向包括银行和资产管理公司在内的金融机构提供。\n17. 企业业务数据在传输和存储时加密。\n18. 默认不使用企业业务数据训练模型。"
+}
