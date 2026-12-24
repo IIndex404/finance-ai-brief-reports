@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "腾讯混元开源Hy4.1 flash，电脑操作成功率74.9%",
+  "url": "https://www.sysgeek.cn/hy4-1-flash/",
+  "source": "系统极客",
+  "facts": [
+    "腾讯混元发布并开源Hy4.1 flash，将其定位为“又快又好的生产力模型”。",
+    "该模型为价格不变的常规迭代，重点增强办公与电脑操作，WorkBuddy、元宝、ima等用户可直接切换。",
+    "总参数220B（含64B Engram参数），每token激活约12B，原生支持文本和图像输入，最长上下文窗口1M tokens。",
+    "已接入WorkBuddy（限免至2027年1月31日）、元宝、ima、企业微信智能助理大圆、QQ、Marvis、腾讯新闻和腾讯云ADP。",
+    "API同步上线腾讯云TokenHub、OpenRouter、OpenCode和Hermes Agent等平台。",
+    "办公场景3类提升任务之一：PPT编辑，相比Hy4 flash提升明显。",
+    "办公场景3类提升任务之一：Word文档处理，相比Hy4 flash提升明显。",
+    "办公场景3类提升任务之一：表格处理，相比Hy4 flash提升明显。",
+    "前端4类任务之一：SVG，在上述任务中表现超过旗舰Hy4。",
+    "前端4类任务之一：2D动画，在上述任务中表现超过旗舰Hy4。",
+    "前端4类任务之一：Code2Img（代码转图片），表现超过旗舰Hy4。",
+    "前端4类任务之一：视觉设计，在上述任务中表现超过旗舰Hy4。",
+    "架构3处变化之一：混合注意力，IndexPool稀疏注意力与滑动窗口注意力（SWA）按1:3交替排布。",
+    "架构3处变化之一：LatentMoE，路由专家在低维潜空间计算，每token激活512个路由专家中的16个，另加1个共享专家。",
+    "架构3处变化之一：Engram n-gram embedding，学习bigram与trigram表示，通过多头哈希查表检索。",
+    "自动电脑操作已在WorkBuddy上线，OSWorld 2.1任务成功率达74.9%，比Hy4 flash提升6.8个百分点。",
+    "腾讯混元开源Hy4.1 flash和Hy4.1 flash-INT4两份权重，托管于Hugging Face、ModelScope和Github。",
+    "模型卡注明采用腾讯混元自定义Tencent Hy License，而非Apache 2.0或MIT等宽松许可。"
+  ],
+  "retrieved_at": "2026-12-24T17:22:28.206961+00:00",
+  "source_title": "Hy4.1 flash 发布并开源，强化日常办公与电脑操作",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-25",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. 腾讯混元发布并开源Hy4.1 flash，将其定位为“又快又好的生产力模型”。\n2. 该模型为价格不变的常规迭代，重点增强办公与电脑操作，WorkBuddy、元宝、ima等用户可直接切换。\n3. 总参数220B（含64B Engram参数），每token激活约12B，原生支持文本和图像输入，最长上下文窗口1M tokens。\n4. 已接入WorkBuddy（限免至2027年1月31日）、元宝、ima、企业微信智能助理大圆、QQ、Marvis、腾讯新闻和腾讯云ADP。\n5. API同步上线腾讯云TokenHub、OpenRouter、OpenCode和Hermes Agent等平台。\n6. 办公场景3类提升任务之一：PPT编辑，相比Hy4 flash提升明显。\n7. 办公场景3类提升任务之一：Word文档处理，相比Hy4 flash提升明显。\n8. 办公场景3类提升任务之一：表格处理，相比Hy4 flash提升明显。\n9. 前端4类任务之一：SVG，在上述任务中表现超过旗舰Hy4。\n10. 前端4类任务之一：2D动画，在上述任务中表现超过旗舰Hy4。\n11. 前端4类任务之一：Code2Img（代码转图片），表现超过旗舰Hy4。\n12. 前端4类任务之一：视觉设计，在上述任务中表现超过旗舰Hy4。\n13. 架构3处变化之一：混合注意力，IndexPool稀疏注意力与滑动窗口注意力（SWA）按1:3交替排布。\n14. 架构3处变化之一：LatentMoE，路由专家在低维潜空间计算，每token激活512个路由专家中的16个，另加1个共享专家。\n15. 架构3处变化之一：Engram n-gram embedding，学习bigram与trigram表示，通过多头哈希查表检索。\n16. 自动电脑操作已在WorkBuddy上线，OSWorld 2.1任务成功率达74.9%，比Hy4 flash提升6.8个百分点。\n17. 腾讯混元开源Hy4.1 flash和Hy4.1 flash-INT4两份权重，托管于Hugging Face、ModelScope和Github。\n18. 模型卡注明采用腾讯混元自定义Tencent Hy License，而非Apache 2.0或MIT等宽松许可。"
+}
