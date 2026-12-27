@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-28",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "蚂蚁百灵开源Ling-3.3-flash，智能指数升至41分",
+      "summary": "蚂蚁百灵发布并开源Ling-3.3-flash，延续560B总参数、25B激活参数和1M上下文，Artificial Analysis智能指数从30分升至41分。据其披露，模型跨应用任务平均目标完成度从54.5%提升至78.7%，128K至256K代码生成吞吐量为上一代2.75倍，已完成平头哥真武芯片适配并在Hugging Face开源。",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "量子位",
+      "company": "蚂蚁集团",
+      "published_at": "2026-12-26 19:41"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开放图片搜索API，千次收费5元",
+      "summary": "DeepSeek更新官方文档，向开发者开放图片搜索接口，支持以文搜图、以图搜图和指定局部区域搜图，每1000次成功请求收费5元，与文本搜索同价。开发者可跳过对话环节，直接用图片发起检索；此前DeepSeek已开放自研搜索引擎，并配套联网搜索、文件解析等工具供智能体调用。",
+      "url": "https://k.sina.cn/article_1887344341_707e96d502001zbu1.html?from=sports&subch=osport",
+      "source": "手机新浪网",
+      "company": "DeepSeek",
+      "published_at": "2026-12-25"
+    },
+    {
+      "category": "technology",
+      "title": "面壁智能发布MiniCPM-o 5.5全双工全模态智能体",
+      "summary": "面壁智能在TECHDAY 2026发布MiniCPM-o 5.5，35B参数、每次激活约3B，支持256K上下文，并在一台M4芯片iPad上跑通本地全双工全模态实时交互。据其披露，模型在全双工视听评测Omni-StreamingEval和FDB v1.5分别获75.1分、88.3分，刷新开源SOTA。",
+      "url": "https://www.zhidx.com/p/623948.html",
+      "source": "智东西",
+      "company": "面壁智能",
+      "published_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-28",
+  "events": [
+    {
+      "category": "market",
+      "title": "中共北京市委金融委员会印发十五五金融业规划",
+      "summary": "中共北京市委金融委员会印发《北京市“十五五”时期金融业发展规划》，提出系统推进金融机构数智化转型，鼓励在金融领域稳妥、安全地应用人工智能和区块链等数字技术，探索量子技术的金融应用场景，支持全栈式信创解决方案在金融领域开放应用场景。规划还提出稳步推进数字人民币应用，开展数字金融创新和项目孵化，深化金融科技创新监管工具运用，推进资本市场金融科技创新试点和“数据要素×资本市场”专项试点。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6679985.shtml.md",
+      "source": "新浪财经",
+      "company": "中共北京市委金融委员会",
+      "published_at": "2026-12-25"
+    },
+    {
+      "category": "market",
+      "title": "邮储银行披露研发测试数据安全治理试点成效",
+      "summary": "邮储银行搭建“1+2+1+N”研发测试数据安全治理体系，以测试数据管理平台和日志脱敏检测平台联动，并接入大模型实现规则与模型协同筛查。测试数据管理平台服务试点团队近800人，累计使用近2万次，托管测试数据2.5万余条，拦截各类数据安全风险超千项；日志脱敏检测平台在50余个自研业务系统试点，扫描日志超70万行，人工核查时长从数天压缩至小时级。",
+      "url": "https://www.mpaypass.com.cn/news/202612/26175944.html",
+      "source": "移动支付网",
+      "company": "邮储银行",
+      "published_at": "2026-12-26 17:59"
+    },
+    {
+      "category": "market",
+      "title": "南京银行镇江分行披露对公智能体灵犀光年成效",
+      "summary": "南京银行镇江分行依托总行自研的对公智能体“灵犀光年”开展对公客户经营，该智能体自上线以来全行点击量突破8万次，覆盖信息查询、商情风险预警、商机挖掘、财报智能转换、企业画像分析等七大场景。客户经理可一句话生成“访前一页纸”并在20分钟内完成业务流程推送；财报智能转换支持PDF、图片、Excel等格式，一次性配平成功率达80%。",
+      "url": "https://www.jsw.com.cn/2026/1227/1978194.shtml",
+      "source": "金山网",
+      "company": "南京银行",
+      "published_at": "2026-12-27"
+    },
+    {
+      "category": "industry",
+      "title": "南天信息“南小天”手机银行智能体落地国有大行80余场景",
+      "summary": "南天信息基于开源智能体平台openJiuwen打造的“南小天”手机银行超级智能体，已在某国有大型银行手机银行智能化升级项目中覆盖80余个智能业务场景。据南天信息提供的项目数据，AI任务准确率可达95%以上，AI场景研发效率提升50%至100%。系统采用“1个超级智能体+2种执行模式+N个业务智能体”架构，设规则闸、人工闸、审计闸，资金转出仍须客户本人授权。",
+      "url": "https://ai.it168.com/a2026/1227/6969/000006969057.shtml",
+      "source": "IT168",
+      "company": "南天信息",
+      "published_at": "2026-12-27 18:36"
+    },
+    {
+      "category": "industry",
+      "title": "用友金融签约兴业银行财务数智千万级项目，融合AI审核",
+      "summary": "用友金融与兴业银行签约新一代财务管理千万级项目，将完成现有财务管理系统信创重构，覆盖预算、报销、资产管理、应收应付、租赁、薪酬、总账等核心模块，并新建财务共享平台。据用友金融披露，新平台将融合OCR影像识别、AI智能审核与智能任务路由分派，并配置风险监控引擎实现预警拦截，同时完成全量历史数据迁移。",
+      "url": "http://stock.10jqka.com.cn/20261225/c683266781.shtml",
+      "source": "同花顺",
+      "company": "用友金融",
+      "published_at": "2026-12-25"
+    },
+    {
+      "category": "industry",
+      "title": "蓝芯算力与中行、建行、招行深圳分行达成算力合作",
+      "summary": "蓝芯算力近日与银行签署战略合作协议，建行、招行、中行三家大型银行深圳分行的战略合作至此全部达成，此前两次签约分别在11月13日和11月20日。据协议，双方将围绕综合金融业务、国际业务及产品适配试用持续协同，推进基于RISC-V与AI的服务器CPU芯片及相关算力产品在金融业务场景开展适配测试与落地应用。",
+      "url": "https://news.qq.com/rain/a/20261225A0AH0C00",
+      "source": "QQ News",
+      "company": "蓝芯算力",
+      "published_at": "2026-12-25 13:33"
+    },
+    {
+      "category": "technology",
+      "title": "蚂蚁百灵开源Ling-3.3-flash，智能指数升至41分",
+      "summary": "蚂蚁百灵发布并开源Ling-3.3-flash，延续560B总参数、25B激活参数和1M上下文，Artificial Analysis智能指数从30分升至41分。据其披露，模型跨应用任务平均目标完成度从54.5%提升至78.7%，128K至256K代码生成吞吐量为上一代2.75倍，已完成平头哥真武芯片适配并在Hugging Face开源。",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "量子位",
+      "company": "蚂蚁集团",
+      "published_at": "2026-12-26 19:41"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开放图片搜索API，千次收费5元",
+      "summary": "DeepSeek更新官方文档，向开发者开放图片搜索接口，支持以文搜图、以图搜图和指定局部区域搜图，每1000次成功请求收费5元，与文本搜索同价。开发者可跳过对话环节，直接用图片发起检索；此前DeepSeek已开放自研搜索引擎，并配套联网搜索、文件解析等工具供智能体调用。",
+      "url": "https://k.sina.cn/article_1887344341_707e96d502001zbu1.html?from=sports&subch=osport",
+      "source": "手机新浪网",
+      "company": "DeepSeek",
+      "published_at": "2026-12-25"
+    },
+    {
+      "category": "technology",
+      "title": "面壁智能发布MiniCPM-o 5.5全双工全模态智能体",
+      "summary": "面壁智能在TECHDAY 2026发布MiniCPM-o 5.5，35B参数、每次激活约3B，支持256K上下文，并在一台M4芯片iPad上跑通本地全双工全模态实时交互。据其披露，模型在全双工视听评测Omni-StreamingEval和FDB v1.5分别获75.1分、88.3分，刷新开源SOTA。",
+      "url": "https://www.zhidx.com/p/623948.html",
+      "source": "智东西",
+      "company": "面壁智能",
+      "published_at": "2026-12-23"
+    }
+  ],
+  "sources": [
+    {
+      "title": "中共北京市委金融委员会印发十五五金融业规划",
+      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6679985.shtml.md"
+    },
+    {
+      "title": "邮储银行披露研发测试数据安全治理试点成效",
+      "url": "https://www.mpaypass.com.cn/news/202612/26175944.html"
+    },
+    {
+      "title": "南京银行镇江分行披露对公智能体灵犀光年成效",
+      "url": "https://www.jsw.com.cn/2026/1227/1978194.shtml"
+    },
+    {
+      "title": "南天信息“南小天”手机银行智能体落地国有大行80余场景",
+      "url": "https://ai.it168.com/a2026/1227/6969/000006969057.shtml"
+    },
+    {
+      "title": "用友金融签约兴业银行财务数智千万级项目，融合AI审核",
+      "url": "http://stock.10jqka.com.cn/20261225/c683266781.shtml"
+    },
+    {
+      "title": "蓝芯算力与中行、建行、招行深圳分行达成算力合作",
+      "url": "https://news.qq.com/rain/a/20261225A0AH0C00"
+    },
+    {
+      "title": "蚂蚁百灵开源Ling-3.3-flash，智能指数升至41分",
+      "url": "https://www.qbitai.com/2026/12/519715.html"
+    },
+    {
+      "title": "DeepSeek开放图片搜索API，千次收费5元",
+      "url": "https://k.sina.cn/article_1887344341_707e96d502001zbu1.html?from=sports&subch=osport"
+    },
+    {
+      "title": "面壁智能发布MiniCPM-o 5.5全双工全模态智能体",
+      "url": "https://www.zhidx.com/p/623948.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}

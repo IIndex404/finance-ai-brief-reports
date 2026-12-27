@@ -1,0 +1,58 @@
+{
+  "report_date": "2026-12-28",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "中共北京市委金融委员会印发十五五金融业规划",
+      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6679985.shtml.md"
+    },
+    {
+      "category": "market",
+      "title": "邮储银行披露研发测试数据安全治理试点成效",
+      "url": "https://www.mpaypass.com.cn/news/202612/26175944.html"
+    },
+    {
+      "category": "market",
+      "title": "南京银行镇江分行披露对公智能体灵犀光年成效",
+      "url": "https://www.jsw.com.cn/2026/1227/1978194.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "南天信息“南小天”手机银行智能体落地国有大行80余场景",
+      "url": "https://ai.it168.com/a2026/1227/6969/000006969057.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "用友金融签约兴业银行财务数智千万级项目，融合AI审核",
+      "url": "http://stock.10jqka.com.cn/20261225/c683266781.shtml"
+    },
+    {
+      "category": "industry",
+      "title": "蓝芯算力与中行、建行、招行深圳分行达成算力合作",
+      "url": "https://news.qq.com/rain/a/20261225A0AH0C00"
+    },
+    {
+      "category": "technology",
+      "title": "蚂蚁百灵开源Ling-3.3-flash，智能指数升至41分",
+      "url": "https://www.qbitai.com/2026/12/519715.html"
+    },
+    {
+      "category": "technology",
+      "title": "DeepSeek开放图片搜索API，千次收费5元",
+      "url": "https://k.sina.cn/article_1887344341_707e96d502001zbu1.html?from=sports&subch=osport"
+    },
+    {
+      "category": "technology",
+      "title": "面壁智能发布MiniCPM-o 5.5全双工全模态智能体",
+      "url": "https://www.zhidx.com/p/623948.html"
+    }
+  ],
+  "confirmed_sent_events": []
+}
