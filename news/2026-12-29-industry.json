@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-29",
+  "category": "industry",
+  "count": 3,
+  "events": [
+    {
+      "category": "industry",
+      "title": "360发布金融行业专项AI安全方案，起底AI“打金”攻击",
+      "summary": "360依托“仪天阵”“破阵子”等AI安全能力，追踪到一起利用AI自动化渗透平台攻击50余家第三方支付机构银企直连系统的事件，并发布面向金融机构的专项AI安全解决方案。该方案覆盖风险发现、攻击阻断、攻击诱捕、攻击溯源与应急处置等环节，其中“仪天阵”AI蜜罐用于模拟真实业务环境诱捕自动化攻击行为。",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "source": "量子位",
+      "company": "360",
+      "published_at": "2026-12-28 11:59"
+    },
+    {
+      "category": "industry",
+      "title": "南天信息中标兴业消费金融标签中心及智能体项目",
+      "summary": "云南南天电子信息产业股份有限公司（南天信息）中标兴业消费金融股份公司标签中心2.0及相关智能体采购项目，中标金额226.18万元。该结果出自兴业消费金融发布的《标签中心2.0及相关智能体采购项目成交结果公告》，项目标的为标签中心升级及智能体相关建设。",
+      "url": "https://tongbicapital.com/article/detail?id=1546785",
+      "source": "同壁财经",
+      "company": "南天信息",
+      "published_at": "2026-12-28"
+    },
+    {
+      "category": "industry",
+      "title": "ICE向房贷机构开放MCP连接器接入AI工具",
+      "summary": "ICE宣布对其Encompass贷款发放系统和MSP抵押贷款服务系统的MCP连接器进行受控发布，允许抵押贷款机构和贷款服务商通过AI应用访问数据并构建自定义智能体和工作流。首批连接器开放Encompass贷款管道与文档数据，以及MSP贷款、还款和托管数据，基于现有API和权限控制；ICE称已有数家客户接入自有AI工具。",
+      "url": "https://mymortgagemindset.com/ice-allows-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools/",
+      "source": "PROGRESS in Lending",
+      "company": "ICE",
+      "published_at": "2026-12-28 03:54"
+    }
+  ]
+}

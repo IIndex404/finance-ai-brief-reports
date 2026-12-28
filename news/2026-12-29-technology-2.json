@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Uspace发布原生多模态模型，统一流式空间推理与3D重建",
+  "url": "https://huggingface.co/papers/2612.41456",
+  "source": "HF Daily Papers",
+  "facts": [
+    "Uspace将流式空间推理与3D重建统一起来。",
+    "它从隐藏状态解码每帧深度和相机位姿。",
+    "模型凭借同一隐藏状态回答空间问题，并决定何时回应。",
+    "Uspace使用名为StreamLink的时间视觉编码器。",
+    "在针对输入视频的单次因果前向过程中完成处理。",
+    "预测头解码逐帧稠密深度与相机位姿。",
+    "Uspace因此无需外部几何模块。",
+    "MLLM自身充当在线3D重建器。",
+    "StreamLink在视觉编码器中加入早期时间建模。",
+    "每帧的token进入LLM前，StreamLink会将该帧与过去帧关联。",
+    "Uspace在几何与空间指令数据的混合集上训练。",
+    "几何监督反过来提升空间推理能力。",
+    "Uspace-4B在Co3Dv2位姿上匹配流式重建模型CUT3R。",
+    "Uspace-4B在KITTI视频深度上超过CUT3R。",
+    "在VSI-Bench上达到74.2，为所比较空间MLLM中的最佳。",
+    "在Stream3D-Bench上回答时机准确率为96.1%。",
+    "在单块GPU上每帧流式处理耗时约33毫秒。",
+    "对象离开视野后，Uspace仍能记住其位置。"
+  ],
+  "retrieved_at": "2026-12-28T17:25:35.076803+00:00",
+  "source_title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-29",
+  "category": "technology",
+  "number": 2,
+  "evidence_text": "1. Uspace将流式空间推理与3D重建统一起来。\n2. 它从隐藏状态解码每帧深度和相机位姿。\n3. 模型凭借同一隐藏状态回答空间问题，并决定何时回应。\n4. Uspace使用名为StreamLink的时间视觉编码器。\n5. 在针对输入视频的单次因果前向过程中完成处理。\n6. 预测头解码逐帧稠密深度与相机位姿。\n7. Uspace因此无需外部几何模块。\n8. MLLM自身充当在线3D重建器。\n9. StreamLink在视觉编码器中加入早期时间建模。\n10. 每帧的token进入LLM前，StreamLink会将该帧与过去帧关联。\n11. Uspace在几何与空间指令数据的混合集上训练。\n12. 几何监督反过来提升空间推理能力。\n13. Uspace-4B在Co3Dv2位姿上匹配流式重建模型CUT3R。\n14. Uspace-4B在KITTI视频深度上超过CUT3R。\n15. 在VSI-Bench上达到74.2，为所比较空间MLLM中的最佳。\n16. 在Stream3D-Bench上回答时机准确率为96.1%。\n17. 在单块GPU上每帧流式处理耗时约33毫秒。\n18. 对象离开视野后，Uspace仍能记住其位置。"
+}

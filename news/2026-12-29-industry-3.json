@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "ICE向房贷机构开放MCP连接器接入AI工具",
+  "url": "https://mymortgagemindset.com/ice-allows-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools/",
+  "source": "PROGRESS in Lending",
+  "facts": [
+    "洲际交易所（Intercontinental Exchange, ICE，纽交所代码NYSE: ICE）宣布以受控方式发布模型上下文协议（MCP）连接器。",
+    "这些连接器面向ICE的Encompass贷款发起系统和MSP抵押贷款服务系统。",
+    "连接器使抵押贷款发放机构与贷款服务商可以通过AI应用访问自身数据，从而构建贴合自身业务的定制代理和工作流。",
+    "MCP是由Agentic AI Foundation管理的开放标准，用于将大语言模型（LLM）和AI应用与企业数据系统连接起来。",
+    "Kiran Sahota担任ICE抵押贷款技术业务的AI战略副总裁。",
+    "Sahota表示，ICE提供一条经许可的路径，把Encompass和MSP接入客户自选的AI应用。",
+    "首批开放的数据范围包括Encompass的贷款流程数据与文件数据，以及MSP的贷款、还款和托管（escrow）数据。",
+    "连接器基于ICE现有的API与访问控制构建。",
+    "连接器的设计目标是在不打乱现有集成的前提下支持新增的AI能力。",
+    "连接器把AI应用可以取用的信息限制在个别用户获授权查看的范围内。",
+    "Bob Hart是ICE抵押贷款技术业务总裁。",
+    "Hart表示，客户可以自由选择使用ICE开发的AI能力，或自行构建AI应用。",
+    "已有数家客户通过MCP连接器把自有AI工具接入ICE平台。",
+    "ICE表示，明年将向Encompass和MSP引入更多原生AI能力，供偏好开箱即用功能的客户使用。此处“开箱即用”的说法与原文一致。",
+    "ICE的整体战略是支持负责任的AI应用，为处于不同AI成熟阶段的客户提供多种选择。",
+    "今年早些时候，ICE推出了面向抵押贷款服务业务的AI语音代理与聊天代理。",
+    "ICE计划在2027年推出更多原生AI能力。",
+    "MCP连接器与ICE上述AI产品形成互补，使客户能够灵活开发和自行管理AI应用。"
+  ],
+  "retrieved_at": "2026-12-28T17:25:24.059403+00:00",
+  "source_title": "ICE Allows Lenders And Servicers To Connect Encompass And MSP To AI Tools",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-29",
+  "category": "industry",
+  "number": 3,
+  "evidence_text": "1. 洲际交易所（Intercontinental Exchange, ICE，纽交所代码NYSE: ICE）宣布以受控方式发布模型上下文协议（MCP）连接器。\n2. 这些连接器面向ICE的Encompass贷款发起系统和MSP抵押贷款服务系统。\n3. 连接器使抵押贷款发放机构与贷款服务商可以通过AI应用访问自身数据，从而构建贴合自身业务的定制代理和工作流。\n4. MCP是由Agentic AI Foundation管理的开放标准，用于将大语言模型（LLM）和AI应用与企业数据系统连接起来。\n5. Kiran Sahota担任ICE抵押贷款技术业务的AI战略副总裁。\n6. Sahota表示，ICE提供一条经许可的路径，把Encompass和MSP接入客户自选的AI应用。\n7. 首批开放的数据范围包括Encompass的贷款流程数据与文件数据，以及MSP的贷款、还款和托管（escrow）数据。\n8. 连接器基于ICE现有的API与访问控制构建。\n9. 连接器的设计目标是在不打乱现有集成的前提下支持新增的AI能力。\n10. 连接器把AI应用可以取用的信息限制在个别用户获授权查看的范围内。\n11. Bob Hart是ICE抵押贷款技术业务总裁。\n12. Hart表示，客户可以自由选择使用ICE开发的AI能力，或自行构建AI应用。\n13. 已有数家客户通过MCP连接器把自有AI工具接入ICE平台。\n14. ICE表示，明年将向Encompass和MSP引入更多原生AI能力，供偏好开箱即用功能的客户使用。此处“开箱即用”的说法与原文一致。\n15. ICE的整体战略是支持负责任的AI应用，为处于不同AI成熟阶段的客户提供多种选择。\n16. 今年早些时候，ICE推出了面向抵押贷款服务业务的AI语音代理与聊天代理。\n17. ICE计划在2027年推出更多原生AI能力。\n18. MCP连接器与ICE上述AI产品形成互补，使客户能够灵活开发和自行管理AI应用。"
+}

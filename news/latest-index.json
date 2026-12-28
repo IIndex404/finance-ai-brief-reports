@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-28",
+  "report_date": "2026-12-29",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "中共北京市委金融委员会印发十五五金融业规划",
-      "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfminr6679985.shtml.md"
+      "title": "全国人大常委会三审银行业监督管理法修订草案",
+      "url": "http://www.npc.gov.cn/c2/c30834/202612/t20261228_459524.html"
     },
     {
       "category": "market",
-      "title": "邮储银行披露研发测试数据安全治理试点成效",
-      "url": "https://www.mpaypass.com.cn/news/202612/26175944.html"
+      "title": "光大证券招标6台AI算力服务器，限价2576万元",
+      "url": "https://www.gxzbcg.com.cn/fwcgzb/760713.html"
     },
     {
       "category": "market",
-      "title": "南京银行镇江分行披露对公智能体灵犀光年成效",
-      "url": "https://www.jsw.com.cn/2026/1227/1978194.shtml"
+      "title": "浙商保险询比采购智能体中台二期三大标段",
+      "url": "https://zjzsco2.zjgzzc.com/cms/default/webfile/2ywgg1/20261228/1322182174102781952.html"
     },
     {
       "category": "industry",
-      "title": "南天信息“南小天”手机银行智能体落地国有大行80余场景",
-      "url": "https://ai.it168.com/a2026/1227/6969/000006969057.shtml"
+      "title": "360发布金融行业专项AI安全方案，起底AI“打金”攻击",
+      "url": "https://www.qbitai.com/2026/12/519893.html"
     },
     {
       "category": "industry",
-      "title": "用友金融签约兴业银行财务数智千万级项目，融合AI审核",
-      "url": "http://stock.10jqka.com.cn/20261225/c683266781.shtml"
+      "title": "南天信息中标兴业消费金融标签中心及智能体项目",
+      "url": "https://tongbicapital.com/article/detail?id=1546785"
     },
     {
       "category": "industry",
-      "title": "蓝芯算力与中行、建行、招行深圳分行达成算力合作",
-      "url": "https://news.qq.com/rain/a/20261225A0AH0C00"
+      "title": "ICE向房贷机构开放MCP连接器接入AI工具",
+      "url": "https://mymortgagemindset.com/ice-allows-lenders-and-servicers-to-connect-encompass-and-msp-to-ai-tools/"
     },
     {
       "category": "technology",
-      "title": "蚂蚁百灵开源Ling-3.3-flash，智能指数升至41分",
-      "url": "https://www.qbitai.com/2026/12/519715.html"
+      "title": "腾讯混元发布物理世界智能体Hypa，复用编程智能体框架",
+      "url": "https://www.ithome.com/1/048/787.htm"
     },
     {
       "category": "technology",
-      "title": "DeepSeek开放图片搜索API，千次收费5元",
-      "url": "https://k.sina.cn/article_1887344341_707e96d502001zbu1.html?from=sports&subch=osport"
+      "title": "Uspace发布原生多模态模型，统一流式空间推理与3D重建",
+      "url": "https://huggingface.co/papers/2612.41456"
     },
     {
       "category": "technology",
-      "title": "面壁智能发布MiniCPM-o 5.5全双工全模态智能体",
-      "url": "https://www.zhidx.com/p/623948.html"
+      "title": "谷歌DeepMind为Gemini增设密码分析安全护栏",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     }
   ],
   "confirmed_sent_events": []
