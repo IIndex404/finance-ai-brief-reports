@@ -1,0 +1,34 @@
+{
+  "report_date": "2026-12-30",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "华为openPangu开源五份昇腾训练推理技术报告",
+      "summary": "华为 openPangu 团队把在昇腾平台上训练、推理、强化学习、沙箱与算子五个方向的生产实践整理成五份技术报告，相关代码陆续在 openPangu 社区开源。报告称 5050 亿参数模型在 512K 长序列训练中所需芯片减少约 36%、集群总吞吐提高约 120%，办公创作场景首词元等待从 2504 毫秒降至 460 毫秒，重写算子最高提速约 3.5 倍。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
+      "source": "新智元(公众号)",
+      "company": "华为",
+      "published_at": "2026-12-29 12:28"
+    },
+    {
+      "category": "technology",
+      "title": "Sand.ai开源MAGI-2视频生成模型，4820亿参数",
+      "summary": "Sand.ai 向全球开发者开放视频生成模型 MAGI-2 的基础权重与推理代码，采用混合专家架构，总参数 4820 亿、每 Token 激活约 270 亿，支持全注意力与 16 步采样，可输出 540p 或 720p 有声视频。开源权重约 965GB，官方给出 8 张 GPU 的参考部署配置，vLLM、SGLang、摩尔线程等已在发布当天完成适配。",
+      "url": "https://www.zhidx.com/p/624454.html",
+      "source": "智东西",
+      "company": "Sand.ai",
+      "published_at": "2026-12-28 20:47"
+    },
+    {
+      "category": "technology",
+      "title": "南科大与滴普科技发布科研智能体评测基准",
+      "summary": "南方科技大学 AgentOS OpenLab 与滴普科技联合实验室发布 AutoResearch Arena，按多种原生科研工作流评测从零实现的 AI 科研任务，同时给出最终结果、数值进展轨迹和六维过程评分。评测覆盖 8 个科研智能体框架、5 项任务与 4 种模型配置，保留 134 个有效结果，结果显示没有任何框架在所有条件下持续领先。",
+      "url": "https://www.ithome.com/1/049/070.htm",
+      "source": "IT之家",
+      "company": "南方科技大学",
+      "published_at": "2026-12-29"
+    }
+  ]
+}

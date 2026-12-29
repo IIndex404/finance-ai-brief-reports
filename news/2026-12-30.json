@@ -1,0 +1,125 @@
+{
+  "report_date": "2026-12-30",
+  "events": [
+    {
+      "category": "market",
+      "title": "广发银行总行招标采购大模型智算服务器I",
+      "summary": "广发银行总行发布大模型算力购置（智算服务器I）采购公告，拟通过公开招标选定1家供应商提供智算服务器。公告要求供应商2023年以来具备国内金融行业昇腾910系列或950系列芯片服务器销售案例，须为产品原厂或原厂授权合作伙伴，并提交20万元投标保证金。投标文件递交截止时间为2027年1月12日。",
+      "url": "https://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=3791030",
+      "source": "chinabiding.cn",
+      "company": "广发银行",
+      "published_at": "2026-12-29"
+    },
+    {
+      "category": "market",
+      "title": "广州农商银行招标大模型安全围栏系统",
+      "summary": "广州农商银行发布大模型安全围栏系统项目招标公告，采购系统应用软件及相关技术服务，项目限价189万元，最终确定1名中标人。项目旨在构建统一的大模型安全接入入口，对各类调用请求实施集中化、标准化管控，并设置POC测试环节。招标文件获取时间为2026年12月29日至2027年1月7日。",
+      "url": "https://m.yfbzb.com/inviteBid/detail/20261229_661762493.html",
+      "source": "乙方宝招标官网",
+      "company": "广州农商银行",
+      "published_at": "2026-12-29"
+    },
+    {
+      "category": "market",
+      "title": "公安部刑侦局提示银企直联遭AI攻击风险",
+      "summary": "公安部刑侦局发文提示，近日黑客借助AI攻击全球金融系统，多家机构银企直联业务端口遭入侵，已有企业账户资金被盗。黑客批量扫描企业OA、ERP系统漏洞，获取控制权限后伪造付款指令；公安机关要求企事业单位发现异常划款或怀疑入侵时立即断开网络、停用证书和直联通道、联系银行止付并报警，保留操作日志。",
+      "url": "https://www.mpaypass.com.cn/news/202612/29172131.html",
+      "source": "移动支付网",
+      "company": "公安部刑侦局",
+      "published_at": "2026-12-29 17:21"
+    },
+    {
+      "category": "industry",
+      "title": "腾讯WorkBuddy近百家金融机构上线Buddy应用",
+      "summary": "据披露，易方达、中信建投、广发证券、东方财富、万得等近百家金融机构和伙伴已在腾讯WorkBuddy上线Buddy应用；通达信Buddy应用上线3个月累计调用量突破6200万次，带来30万新增用户。WorkBuddy的Buddy应用已覆盖55个专业场景、30多个垂直领域。腾讯金融科技即将发布的金融数据底座AlphaClue也将上线Buddy应用。",
+      "url": "https://news.qq.com/rain/a/20261229A0DAMD00",
+      "source": "QQ News",
+      "company": "腾讯",
+      "published_at": "2026-12-29 15:51"
+    },
+    {
+      "category": "industry",
+      "title": "金融壹账通与亚马逊云科技合作推进海外金融AI落地",
+      "summary": "金融壹账通宣布全面采用亚马逊云科技的全球基础设施、云服务与AI技术，为中国香港、东南亚、非洲等地区金融机构提供智能核心银行、支付及财富管理方案，并计划基于AWS建设统一AI工作台、通过AWS Marketplace拓展海外分发。该公司称境外业务已覆盖21个国家和地区，累计服务240家境外金融机构；其财富管理AI智能中枢融合大模型、可溯源知识检索与170多项业务技能。",
+      "url": "https://news.pedaily.cn/20261228/146603.shtml",
+      "source": "投资界",
+      "company": "金融壹账通",
+      "published_at": "2026-12-28 16:17"
+    },
+    {
+      "category": "industry",
+      "title": "火山引擎免费开放三项AI安全运营服务",
+      "summary": "火山引擎安全运营智能体宣布免费开放三项AI安全服务，称可帮助企业发现和验证未知安全漏洞、梳理互联网资产以减少暴露面，并在AI攻击后进行全面排查和应急止损。北京商报在报道中将该动作置于AI攻击延伸至支付接口、银企直联和企业财务系统的背景下。",
+      "url": "https://www.bbtnews.com.cn/2026/1229/615705.shtml",
+      "source": "北京商报",
+      "company": "火山引擎",
+      "published_at": "2026-12-29"
+    },
+    {
+      "category": "technology",
+      "title": "华为openPangu开源五份昇腾训练推理技术报告",
+      "summary": "华为 openPangu 团队把在昇腾平台上训练、推理、强化学习、沙箱与算子五个方向的生产实践整理成五份技术报告，相关代码陆续在 openPangu 社区开源。报告称 5050 亿参数模型在 512K 长序列训练中所需芯片减少约 36%、集群总吞吐提高约 120%，办公创作场景首词元等待从 2504 毫秒降至 460 毫秒，重写算子最高提速约 3.5 倍。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
+      "source": "新智元(公众号)",
+      "company": "华为",
+      "published_at": "2026-12-29 12:28"
+    },
+    {
+      "category": "technology",
+      "title": "Sand.ai开源MAGI-2视频生成模型，4820亿参数",
+      "summary": "Sand.ai 向全球开发者开放视频生成模型 MAGI-2 的基础权重与推理代码，采用混合专家架构，总参数 4820 亿、每 Token 激活约 270 亿，支持全注意力与 16 步采样，可输出 540p 或 720p 有声视频。开源权重约 965GB，官方给出 8 张 GPU 的参考部署配置，vLLM、SGLang、摩尔线程等已在发布当天完成适配。",
+      "url": "https://www.zhidx.com/p/624454.html",
+      "source": "智东西",
+      "company": "Sand.ai",
+      "published_at": "2026-12-28 20:47"
+    },
+    {
+      "category": "technology",
+      "title": "南科大与滴普科技发布科研智能体评测基准",
+      "summary": "南方科技大学 AgentOS OpenLab 与滴普科技联合实验室发布 AutoResearch Arena，按多种原生科研工作流评测从零实现的 AI 科研任务，同时给出最终结果、数值进展轨迹和六维过程评分。评测覆盖 8 个科研智能体框架、5 项任务与 4 种模型配置，保留 134 个有效结果，结果显示没有任何框架在所有条件下持续领先。",
+      "url": "https://www.ithome.com/1/049/070.htm",
+      "source": "IT之家",
+      "company": "南方科技大学",
+      "published_at": "2026-12-29"
+    }
+  ],
+  "sources": [
+    {
+      "title": "广发银行总行招标采购大模型智算服务器I",
+      "url": "https://chinabiding.cn/bid/detail?tab=1&announcement_type=0&id=3791030"
+    },
+    {
+      "title": "广州农商银行招标大模型安全围栏系统",
+      "url": "https://m.yfbzb.com/inviteBid/detail/20261229_661762493.html"
+    },
+    {
+      "title": "公安部刑侦局提示银企直联遭AI攻击风险",
+      "url": "https://www.mpaypass.com.cn/news/202612/29172131.html"
+    },
+    {
+      "title": "腾讯WorkBuddy近百家金融机构上线Buddy应用",
+      "url": "https://news.qq.com/rain/a/20261229A0DAMD00"
+    },
+    {
+      "title": "金融壹账通与亚马逊云科技合作推进海外金融AI落地",
+      "url": "https://news.pedaily.cn/20261228/146603.shtml"
+    },
+    {
+      "title": "火山引擎免费开放三项AI安全运营服务",
+      "url": "https://www.bbtnews.com.cn/2026/1229/615705.shtml"
+    },
+    {
+      "title": "华为openPangu开源五份昇腾训练推理技术报告",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda"
+    },
+    {
+      "title": "Sand.ai开源MAGI-2视频生成模型，4820亿参数",
+      "url": "https://www.zhidx.com/p/624454.html"
+    },
+    {
+      "title": "南科大与滴普科技发布科研智能体评测基准",
+      "url": "https://www.ithome.com/1/049/070.htm"
+    }
+  ],
+  "confirmed_sent_events": []
+}
