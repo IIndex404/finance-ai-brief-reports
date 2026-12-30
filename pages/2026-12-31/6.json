@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-31",
+  "page": 6,
+  "total_pages": 11,
+  "text1": " **新闻链接：**[同花顺](http://yuanchuang.10jqka.com.cn/20261228/c683350592.shtml)\n\n## 三",
+  "text2": "、看技术：大模型、智能体与开源成果\n\n### 1. Anthropic发布Claude 5.6，空间推理91.4%\n- **新闻概要：**12月30日，Anth",
+  "text3": "ropic发布Claude Opus 5.6与Claude Sonnet 5.6，前者在BenchCAD 2.1视觉空间推理评测中得分由65.3%升至91.4%",
+  "text4": "，RoboDojo Sim得分由39.4%升至82.2%。两款模型采用始终开启的Adaptive Thinking，并提供Task Budget与Preserv"
+}

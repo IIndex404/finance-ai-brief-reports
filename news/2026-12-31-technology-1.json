@@ -1,0 +1,33 @@
+{
+  "found": true,
+  "title": "Anthropic发布Claude 5.6，空间推理91.4%",
+  "url": "https://www.sohu.com/a/1121926498_114877?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.49.1798622355386cXz1mNw_7746",
+  "source": "Sohu",
+  "facts": [
+    "Anthropic一次性发布Claude Opus 5.6与Claude Sonnet 5.6两款模型。",
+    "Anthropic将Sonnet 5.6设为免费用户默认模型。",
+    "两款新模型API价格不变；符合条件的付费用户在假期可享最高2倍使用额度。",
+    "在无参考图拼图测试中，Opus 5.5五次均失败，Opus 5.6五次均完成，每次耗时13至17分钟。",
+    "Opus 5.6在视觉空间推理评测BenchCAD 2.1得分由65.3%升至91.4%。",
+    "无专用图像/视频生成模型参与时，Opus 5.6可编写流体模拟器和光线渲染器，制作逼真糖浆流动广告。",
+    "Anthropic所述Agent执行三个核心问题之一：如何根据环境变化持续决策。",
+    "Anthropic所述Agent执行三个核心问题之一：如何分配整个任务的推理算力。",
+    "Anthropic所述Agent执行三个核心问题之一：如何避免已完成的推理工作在长程任务中丢失。",
+    "Anthropic所述Agent三项完成实际工作的能力之一：看得懂环境。",
+    "Anthropic所述Agent三项完成实际工作的能力之一：算得清成本。",
+    "Anthropic所述Agent三项完成实际工作的能力之一：接得住之前的思路。",
+    "Anthropic用Adaptive Thinking与Interleaved Thinking处理单次交互推理算力投入问题。",
+    "Claude 5.6两款模型均始终开启Adaptive Thinking；开发者可用Effort参数调节推理强度。",
+    "Anthropic API提供Task Budget，把模型思考、工具调用、工具返回和最终输出纳入完整执行循环的预算范围。",
+    "FrontierCode 2.0评测中，Medium推理强度下Opus 5.6得分从31%升至56%，单次任务成本反而下降。",
+    "模型生成的Thinking Block可通过API存入会话历史，并在后续请求重传，以继承此前推理信息。",
+    "Sonnet 5.6生成的推理块可由Opus 5.6读取；反向切换不支持同样的推理继承。"
+  ],
+  "retrieved_at": "2026-12-30T17:25:29.192227+00:00",
+  "source_title": "一边 DeClaude，一边真香：Claude 5.6 到底强在哪？",
+  "message": "基于原文的辅助事实摘要，回答时保留原文链接。",
+  "report_date": "2026-12-31",
+  "category": "technology",
+  "number": 1,
+  "evidence_text": "1. Anthropic一次性发布Claude Opus 5.6与Claude Sonnet 5.6两款模型。\n2. Anthropic将Sonnet 5.6设为免费用户默认模型。\n3. 两款新模型API价格不变；符合条件的付费用户在假期可享最高2倍使用额度。\n4. 在无参考图拼图测试中，Opus 5.5五次均失败，Opus 5.6五次均完成，每次耗时13至17分钟。\n5. Opus 5.6在视觉空间推理评测BenchCAD 2.1得分由65.3%升至91.4%。\n6. 无专用图像/视频生成模型参与时，Opus 5.6可编写流体模拟器和光线渲染器，制作逼真糖浆流动广告。\n7. Anthropic所述Agent执行三个核心问题之一：如何根据环境变化持续决策。\n8. Anthropic所述Agent执行三个核心问题之一：如何分配整个任务的推理算力。\n9. Anthropic所述Agent执行三个核心问题之一：如何避免已完成的推理工作在长程任务中丢失。\n10. Anthropic所述Agent三项完成实际工作的能力之一：看得懂环境。\n11. Anthropic所述Agent三项完成实际工作的能力之一：算得清成本。\n12. Anthropic所述Agent三项完成实际工作的能力之一：接得住之前的思路。\n13. Anthropic用Adaptive Thinking与Interleaved Thinking处理单次交互推理算力投入问题。\n14. Claude 5.6两款模型均始终开启Adaptive Thinking；开发者可用Effort参数调节推理强度。\n15. Anthropic API提供Task Budget，把模型思考、工具调用、工具返回和最终输出纳入完整执行循环的预算范围。\n16. FrontierCode 2.0评测中，Medium推理强度下Opus 5.6得分从31%升至56%，单次任务成本反而下降。\n17. 模型生成的Thinking Block可通过API存入会话历史，并在后续请求重传，以继承此前推理信息。\n18. Sonnet 5.6生成的推理块可由Opus 5.6读取；反向切换不支持同样的推理继承。"
+}
