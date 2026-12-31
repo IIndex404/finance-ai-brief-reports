@@ -1,0 +1,34 @@
+{
+  "report_date": "2027-01-01",
+  "category": "technology",
+  "count": 3,
+  "events": [
+    {
+      "category": "technology",
+      "title": "月之暗面发布K3.2 Flash，支持百万token上下文",
+      "summary": "月之暗面发布其首款Flash模型K3.2 Flash，支持100万token上下文，原生支持图片和视频输入，国内API定价每百万token输入2元、输出8元。模型当天起在Kimi Work、Kimi Code等产品端陆续上线，API与模型权重未来几周开放。",
+      "url": "https://news.mydrivers.com/1/1177/1177391.htm?ref=",
+      "source": "驱动之家",
+      "company": "月之暗面",
+      "published_at": "2026-12-31"
+    },
+    {
+      "category": "technology",
+      "title": "华为昇腾Atlas 650E单卡解码突破5000 tokens/s",
+      "summary": "华为计算官微宣布Atlas 650E适配DeepInfer算子库，完成DeepSeek-V4.1-Flash部署与推理优化，128K上下文、1K输出场景下双机16卡架构单卡纯解码吞吐达5078 tokens/s。华为称相比vLLM-Ascend v0.34.0rc，16K输入场景纯解码吞吐提升81.4%；单机8卡开启Engram主机内存卸载后可支持1M上下文。",
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "source": "IT之家",
+      "company": "华为",
+      "published_at": "2026-12-31 23:33"
+    },
+    {
+      "category": "technology",
+      "title": "晰见科技发布XeeAGI时空稀疏视觉大模型",
+      "summary": "孵化自清华大学类脑计算研究中心的晰见科技发布时空稀疏视觉大模型XeeAGI-Vision，并推出实时电脑操作智能体XeeAGI-Xeedive。据披露，XeeAGI-Vision（9B）在21项视频能力评测中综合66.6分，列总榜第二、开源模型第一；4K稀疏视觉方案较720p稠密输入减少89.5%的视觉token。",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31?source=rss",
+      "source": "机器之心",
+      "company": "晰见科技",
+      "published_at": "2026-12-31"
+    }
+  ]
+}

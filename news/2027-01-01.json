@@ -1,0 +1,125 @@
+{
+  "report_date": "2027-01-01",
+  "events": [
+    {
+      "category": "market",
+      "title": "人民银行雄安新区分行推动工商银行落地大模型信贷防控",
+      "summary": "中国人民银行雄安新区分行指导工商银行河北雄安分行与国网征信，依托电力数据构建“基于大模型与Agent智能体的智能信贷防控服务”体系，已为某塑料软包装企业发放信用贷款980万元，实现雄安新区该类贷款模式零的突破。该体系贯通大模型、智能体与检索增强生成技术，覆盖贷前获客、贷中贸易背景核验和贷后风险监测，并以可信数据空间、隐私计算保障数据合规流转。",
+      "url": "https://shijiazhuang.pbc.gov.cn/shijiazhuang/131440/2026123115353422970/index.html",
+      "source": "中国人民银行",
+      "company": "工商银行",
+      "published_at": "2026-12-31"
+    },
+    {
+      "category": "market",
+      "title": "邮储银行发布“U链智融”数智化金融服务体系",
+      "summary": "邮储银行发布“U链智融”数智化金融服务体系，行长芦苇表示该体系旨在破解信用看不见、服务够不着及链上企业“各自为战”等供应链金融痛点。据记者了解，邮储银行供应链贷款累计投放1.2万亿元，服务产业链2100多条，触达链上企业约2.9万家。学者宋华认为，AI可通过多维画像、知识图谱与动态监测提升信用管理能力。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqy4714640.shtml",
+      "source": "新浪财经",
+      "company": "邮储银行",
+      "published_at": "2026-12-31 21:48"
+    },
+    {
+      "category": "market",
+      "title": "浦发银行98万元单一来源采购火山引擎智能体创设平台",
+      "summary": "浦发银行公布企业级智能体平台能力建设项目之智能体创设平台产品模块采购成交结果，以单一来源方式采购智能体创设平台软件功能模块一套，中选供应商为北京火山引擎科技有限公司，采购金额98万元。",
+      "url": "https://sh.zhiliaobiaoxun.com/article/126436760",
+      "source": "知了标讯",
+      "company": "浦发银行",
+      "published_at": "2026-12-31 17:49"
+    },
+    {
+      "category": "industry",
+      "title": "众安信科发布本体业务平台“乾策智核”",
+      "summary": "众安信科正式发布本体业务平台“乾策智核”，作为XK-QianAI基座的业务认知核心，为销售、核保、理赔等岗位的QianNexus AI超级助理提供共同业务依据。据众安信科介绍，平台把保单、保障责任和历次变更关联，智能体可按出险时间查找合同约定，并在关键记录缺失时提示经办人员核实；平台还提供版本追溯和操作留痕能力。",
+      "url": "https://www.cet.com.cn/cms/show-10692389.html",
+      "source": "中国经济新闻网",
+      "company": "众安信科",
+      "published_at": "2026-12-31 12:54"
+    },
+    {
+      "category": "industry",
+      "title": "京北方披露银企直联事件应对并布局AI代码安全测试",
+      "summary": "京北方在投资者关系活动记录中披露，针对银企直联渠道安全事件，已向相关客户提供事件原因咨询、链路问题定位、同业应对措施调研及整改建议，并配合提出企业白名单、网银二次复核等业务控制建议。公司称，银行安全预算中的业务系统集成与应用系统安全改造加固是其直接承接环节；随着AI用于研发，公司正拓展针对AI生成代码和智能体输出结果的安全验证测试能力。",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761366.PDF",
+      "source": "巨潮资讯·上市公司公告",
+      "company": "京北方",
+      "published_at": "2026-12-31"
+    },
+    {
+      "category": "industry",
+      "title": "恒生启金首席科学家王磊博士复盘黑客借助AI攻击银企直联事件",
+      "summary": "恒生启金首席科学家王磊博士在澎湃新闻专访中指出，在黑客发起的网络攻击中，AI正从辅助工具逐步转变为攻击任务的执行者，攻击可在几分钟内推进，银行修复漏洞却往往需要数天甚至数周。他强调，银企直联付款指令即使通过验签，也可能未经企业授权。他呼吁企业将银企直联作为资金通道管理，管好系统入口、权限、密钥、付款和应急处置五个环节，保留对关键付款的人工复核和最终授权。",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811493",
+      "source": "澎湃新闻",
+      "company": "恒生启金",
+      "published_at": "2026-12-30"
+    },
+    {
+      "category": "technology",
+      "title": "月之暗面发布K3.2 Flash，支持百万token上下文",
+      "summary": "月之暗面发布其首款Flash模型K3.2 Flash，支持100万token上下文，原生支持图片和视频输入，国内API定价每百万token输入2元、输出8元。模型当天起在Kimi Work、Kimi Code等产品端陆续上线，API与模型权重未来几周开放。",
+      "url": "https://news.mydrivers.com/1/1177/1177391.htm?ref=",
+      "source": "驱动之家",
+      "company": "月之暗面",
+      "published_at": "2026-12-31"
+    },
+    {
+      "category": "technology",
+      "title": "华为昇腾Atlas 650E单卡解码突破5000 tokens/s",
+      "summary": "华为计算官微宣布Atlas 650E适配DeepInfer算子库，完成DeepSeek-V4.1-Flash部署与推理优化，128K上下文、1K输出场景下双机16卡架构单卡纯解码吞吐达5078 tokens/s。华为称相比vLLM-Ascend v0.34.0rc，16K输入场景纯解码吞吐提升81.4%；单机8卡开启Engram主机内存卸载后可支持1M上下文。",
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "source": "IT之家",
+      "company": "华为",
+      "published_at": "2026-12-31 23:33"
+    },
+    {
+      "category": "technology",
+      "title": "晰见科技发布XeeAGI时空稀疏视觉大模型",
+      "summary": "孵化自清华大学类脑计算研究中心的晰见科技发布时空稀疏视觉大模型XeeAGI-Vision，并推出实时电脑操作智能体XeeAGI-Xeedive。据披露，XeeAGI-Vision（9B）在21项视频能力评测中综合66.6分，列总榜第二、开源模型第一；4K稀疏视觉方案较720p稠密输入减少89.5%的视觉token。",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31?source=rss",
+      "source": "机器之心",
+      "company": "晰见科技",
+      "published_at": "2026-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "title": "人民银行雄安新区分行推动工商银行落地大模型信贷防控",
+      "url": "https://shijiazhuang.pbc.gov.cn/shijiazhuang/131440/2026123115353422970/index.html"
+    },
+    {
+      "title": "邮储银行发布“U链智融”数智化金融服务体系",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqy4714640.shtml"
+    },
+    {
+      "title": "浦发银行98万元单一来源采购火山引擎智能体创设平台",
+      "url": "https://sh.zhiliaobiaoxun.com/article/126436760"
+    },
+    {
+      "title": "众安信科发布本体业务平台“乾策智核”",
+      "url": "https://www.cet.com.cn/cms/show-10692389.html"
+    },
+    {
+      "title": "京北方披露银企直联事件应对并布局AI代码安全测试",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761366.PDF"
+    },
+    {
+      "title": "恒生启金首席科学家王磊博士复盘黑客借助AI攻击银企直联事件",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811493"
+    },
+    {
+      "title": "月之暗面发布K3.2 Flash，支持百万token上下文",
+      "url": "https://news.mydrivers.com/1/1177/1177391.htm?ref="
+    },
+    {
+      "title": "华为昇腾Atlas 650E单卡解码突破5000 tokens/s",
+      "url": "https://www.ithome.com/1/050/668.htm"
+    },
+    {
+      "title": "晰见科技发布XeeAGI时空稀疏视觉大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31?source=rss"
+    }
+  ],
+  "confirmed_sent_events": []
+}

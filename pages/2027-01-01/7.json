@@ -1,0 +1,9 @@
+{
+  "date": "2027-01-01",
+  "page": 7,
+  "total_pages": 11,
+  "text1": "ash，支持100万token上下文，原生支持图片和视频输入，国内API定价每百万token输入2元、输出8元。模型当天起在Kimi Work、Kimi Cod",
+  "text2": "e等产品端陆续上线，API与模型权重未来几周开放。\n- **新闻链接：**[驱动之家](https://news.mydrivers.com/1/1177/11",
+  "text3": "77391.htm?ref=)\n\n### 2. 华为昇腾Atlas 650E单卡解码突破5000 tokens/s\n- **新闻概要：**2026年12月31日",
+  "text4": "，华为计算官微宣布Atlas 650E适配DeepInfer算子库，完成DeepSeek-V4.1-Flash部署与推理优化，128K上下文、1K输出场景下双机"
+}

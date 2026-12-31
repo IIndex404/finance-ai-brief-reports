@@ -1,0 +1,9 @@
+{
+  "date": "2027-01-01",
+  "page": 8,
+  "total_pages": 11,
+  "text1": "16卡架构单卡纯解码吞吐达5078 tokens/s。华为称相比vLLM-Ascend v0.34.0rc，16K输入场景纯解码吞吐提升81.4%；单机8卡开启",
+  "text2": "Engram主机内存卸载后可支持1M上下文。\n- **新闻链接：**[IT之家](https://www.ithome.com/1/050/668.htm)\n\n",
+  "text3": "### 3. 晰见科技发布XeeAGI时空稀疏视觉大模型\n- **新闻概要：**2026年12月31日，孵化自清华大学类脑计算研究中心的晰见科技发布时空稀疏视觉",
+  "text4": "大模型XeeAGI-Vision，并推出实时电脑操作智能体XeeAGI-Xeedive。据披露，XeeAGI-Vision（9B）在21项视频能力评测中综合66"
+}

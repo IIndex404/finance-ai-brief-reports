@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "counts": {
     "market": 3,
     "industry": 3,
@@ -10,48 +10,48 @@
   "headlines": [
     {
       "category": "market",
-      "title": "民生银行董事会通过人工智能管理办法议案",
-      "url": "https://hk.stockstar.com/IG2026123000041153.shtml"
+      "title": "人民银行雄安新区分行推动工商银行落地大模型信贷防控",
+      "url": "https://shijiazhuang.pbc.gov.cn/shijiazhuang/131440/2026123115353422970/index.html"
     },
     {
       "category": "market",
-      "title": "四川农商联合银行1698.6万元智能算力采购公布中标结果",
-      "url": "https://gt.china-tender.com.cn/jghw/155979.jhtml"
+      "title": "邮储银行发布“U链智融”数智化金融服务体系",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqy4714640.shtml"
     },
     {
       "category": "market",
-      "title": "中银消费金融二次招标企业级人工智能研发平台",
-      "url": "https://www.gxzbcg.com.cn/syhgxx/770108.html"
+      "title": "浦发银行98万元单一来源采购火山引擎智能体创设平台",
+      "url": "https://sh.zhiliaobiaoxun.com/article/126436760"
     },
     {
       "category": "industry",
-      "title": "火山引擎中选华西证券AI智能体平台项目",
-      "url": "https://www.toubiaoke.cn/notice/2026/12/30/24323.html"
+      "title": "众安信科发布本体业务平台“乾策智核”",
+      "url": "https://www.cet.com.cn/cms/show-10692389.html"
     },
     {
       "category": "industry",
-      "title": "宇信科技向银行客户发出银企直联AI攻击风险告知函",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756552.PDF"
+      "title": "京北方披露银企直联事件应对并布局AI代码安全测试",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761366.PDF"
     },
     {
       "category": "industry",
-      "title": "科蓝软件推出PowerAgent企业级大模型应用平台",
-      "url": "http://yuanchuang.10jqka.com.cn/20261228/c683350592.shtml"
+      "title": "恒生启金首席科学家王磊博士复盘黑客借助AI攻击银企直联事件",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811493"
     },
     {
       "category": "technology",
-      "title": "Anthropic发布Claude 5.6，空间推理91.4%",
-      "url": "https://www.sohu.com/a/1121926498_114877?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.49.1798622355386cXz1mNw_7746"
+      "title": "月之暗面发布K3.2 Flash，支持百万token上下文",
+      "url": "https://news.mydrivers.com/1/1177/1177391.htm?ref="
     },
     {
       "category": "technology",
-      "title": "阿里发布Qwen-Audio-4，语音合成盲测第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html"
+      "title": "华为昇腾Atlas 650E单卡解码突破5000 tokens/s",
+      "url": "https://www.ithome.com/1/050/668.htm"
     },
     {
       "category": "technology",
-      "title": "中科院软件所发布Yuan-Solver元求解器",
-      "url": "https://www.ithome.com/1/049/998.htm"
+      "title": "晰见科技发布XeeAGI时空稀疏视觉大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31?source=rss"
     }
   ],
   "confirmed_sent_events": []

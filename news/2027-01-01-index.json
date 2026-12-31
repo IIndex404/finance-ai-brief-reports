@@ -1,0 +1,58 @@
+{
+  "report_date": "2027-01-01",
+  "counts": {
+    "market": 3,
+    "industry": 3,
+    "technology": 3
+  },
+  "all_parts_sent": false,
+  "exact_sent_copy": false,
+  "headlines": [
+    {
+      "category": "market",
+      "title": "人民银行雄安新区分行推动工商银行落地大模型信贷防控",
+      "url": "https://shijiazhuang.pbc.gov.cn/shijiazhuang/131440/2026123115353422970/index.html"
+    },
+    {
+      "category": "market",
+      "title": "邮储银行发布“U链智融”数智化金融服务体系",
+      "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzuqy4714640.shtml"
+    },
+    {
+      "category": "market",
+      "title": "浦发银行98万元单一来源采购火山引擎智能体创设平台",
+      "url": "https://sh.zhiliaobiaoxun.com/article/126436760"
+    },
+    {
+      "category": "industry",
+      "title": "众安信科发布本体业务平台“乾策智核”",
+      "url": "https://www.cet.com.cn/cms/show-10692389.html"
+    },
+    {
+      "category": "industry",
+      "title": "京北方披露银企直联事件应对并布局AI代码安全测试",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761366.PDF"
+    },
+    {
+      "category": "industry",
+      "title": "恒生启金首席科学家王磊博士复盘黑客借助AI攻击银企直联事件",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811493"
+    },
+    {
+      "category": "technology",
+      "title": "月之暗面发布K3.2 Flash，支持百万token上下文",
+      "url": "https://news.mydrivers.com/1/1177/1177391.htm?ref="
+    },
+    {
+      "category": "technology",
+      "title": "华为昇腾Atlas 650E单卡解码突破5000 tokens/s",
+      "url": "https://www.ithome.com/1/050/668.htm"
+    },
+    {
+      "category": "technology",
+      "title": "晰见科技发布XeeAGI时空稀疏视觉大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31?source=rss"
+    }
+  ],
+  "confirmed_sent_events": []
+}
